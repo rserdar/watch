@@ -1,0 +1,29 @@
+---
+import { Icon } from 'astro-icon/components';
+---
+
+<template id="card-template">
+  <article class="card relative min-w-0 rounded-[0.85rem] border border-edge bg-panel transition-colors hover:border-accent/40">
+    <button
+      type="button"
+      class="open-card flex h-full w-full flex-col rounded-[inherit] border-0 bg-transparent p-0 text-start text-inherit"
+    >
+      <span class="preview aspect-[1.18] rounded-t-[0.8rem]"></span>
+      <span class="card-copy grid w-full content-start gap-[0.25rem] px-[0.63rem] pt-[0.63rem] pb-[0.77rem]">
+        <span class="tag text-[0.64rem] font-semibold text-muted"></span>
+        <span class="card-title [overflow-wrap:anywhere] text-[0.83rem] leading-[1.25] font-semibold"></span>
+      </span>
+    </button>
+    <button
+      type="button"
+      class="star group absolute top-[0.3rem] right-[0.3rem] grid h-11 w-11 place-items-center rounded-full border border-edge bg-[#101418df] text-ink transition-colors hover:border-accent/60"
+      aria-pressed="false"
+    >
+      <Icon
+        name="lucide:star"
+        aria-hidden="true"
+        class="h-4 w-4 transition-colors group-aria-[pressed=true]:fill-[#f6ce79] group-aria-[pressed=true]:text-[#f6ce79]"
+      />
+    </button>
+  </article>
+</template>

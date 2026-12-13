@@ -1,0 +1,56 @@
+---
+import { Icon } from 'astro-icon/components';
+---
+
+<dialog
+  id="detail"
+  aria-labelledby="detail-title"
+  class="fixed m-auto w-[min(calc(100%-2rem),460px)] rounded-2xl border border-edge bg-panel p-0 text-ink shadow-[0_2rem_5rem_#0007]"
+>
+  <div class="relative p-4">
+    <button
+      type="button"
+      id="close-detail"
+      aria-label="Kapat"
+      autofocus
+      class="absolute top-[1.3rem] right-[1.3rem] grid h-11 w-11 place-items-center rounded-full border border-edge bg-[#101418df] text-ink transition-colors hover:border-accent/60"
+    >
+      <Icon name="lucide:x" aria-hidden="true" class="h-5 w-5" />
+    </button>
+
+    <div class="detail-dial mb-[0.8rem] aspect-[1.7] rounded-[0.7rem]" id="detail-dial"></div>
+
+    <span class="text-[0.64rem] font-semibold text-muted" id="detail-tag"></span>
+    <h2
+      id="detail-title"
+      class="my-[0.28rem] [overflow-wrap:anywhere] text-[clamp(1.25rem,5vw,1.65rem)] font-semibold"
+    ></h2>
+    <p id="detail-note" class="my-3 text-[0.82rem] text-muted"></p>
+
+    <div class="flex flex-wrap gap-[0.45rem]">
+      <a
+        id="play-link"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="inline-flex min-h-[44px] items-center gap-1.5 rounded-[0.6rem] border border-edge bg-accent px-[0.85rem] py-[0.7rem] text-[0.8rem] font-bold text-accent-ink no-underline transition-opacity hover:opacity-90"
+      >
+        <span id="play-link-label"></span>
+        <Icon name="lucide:external-link" aria-hidden="true" class="h-4 w-4 shrink-0" />
+      </a>
+
+      <button
+        type="button"
+        id="detail-favorite"
+        class="group inline-flex min-h-[44px] items-center gap-1.5 rounded-[0.6rem] border border-edge bg-panel px-[0.85rem] py-[0.7rem] text-[0.8rem] font-bold text-ink transition-colors hover:border-accent/60"
+        aria-pressed="false"
+      >
+        <Icon
+          name="lucide:star"
+          aria-hidden="true"
+          class="h-4 w-4 shrink-0 transition-colors group-aria-[pressed=true]:fill-[#f6ce79] group-aria-[pressed=true]:text-[#f6ce79]"
+        />
+        <span id="detail-favorite-label">Favorile</span>
+      </button>
+    </div>
+  </div>
+</dialog>

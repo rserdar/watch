@@ -1,0 +1,46 @@
+---
+interface Props {
+  total: number;
+  direct: number;
+  apps?: number;
+  archived?: number;
+}
+
+const { total, direct, apps = 0, archived = 0 } = Astro.props;
+const numberFormat = new Intl.NumberFormat('tr-TR');
+---
+
+<header class="mx-auto w-[min(calc(100%-2rem),1260px)] pt-[clamp(2.15rem,6vw,5rem)] pb-[1.9rem]">
+  <p class="m-0 mb-[0.65rem] text-[0.69rem] font-bold tracking-[0.21em] text-accent">
+    <span class="mr-[0.45rem] inline-block h-[0.43rem] w-[0.43rem] rounded-full bg-accent align-[0.08rem]"></span>
+    SERDAR’IN KOLEKSİYONU
+  </p>
+  <h1 class="m-0 font-display text-[clamp(2.4rem,8vw,5.8rem)] leading-[0.98] font-medium tracking-[-0.062em]">
+    Saat Tema <em class="font-normal text-accent">Galerisi</em>
+  </h1>
+  <p class="my-4 text-[0.95rem] text-[#bccec6]">
+    Aradığın kadranı bul, beğendiklerini ayır.
+  </p>
+  <div class="flex flex-wrap gap-x-[0.6rem] gap-y-[0.4rem] text-[0.74rem]">
+    <span class="rounded-full border border-edge bg-[#11171bb3] px-[0.64rem] py-[0.32rem] text-muted">
+      <b id="total" class="text-ink">{numberFormat.format(total)}</b> tema ve uygulama
+    </span>
+    <span class="rounded-full border border-edge bg-[#11171bb3] px-[0.64rem] py-[0.32rem] text-muted">
+      <b id="direct-total" class="text-ink">{numberFormat.format(direct)}</b> doğrudan Play bağlantısı
+    </span>
+    {
+      apps > 0 && (
+        <span class="rounded-full border border-edge bg-[#11171bb3] px-[0.64rem] py-[0.32rem] text-muted">
+          <b id="apps-total" class="text-ink">{numberFormat.format(apps)}</b> uygulama
+        </span>
+      )
+    }
+    {
+      archived > 0 && (
+        <span class="rounded-full border border-edge bg-[#11171bb3] px-[0.64rem] py-[0.32rem] text-muted">
+          <b id="archived-total" class="text-ink">{numberFormat.format(archived)}</b> adaya veda eden
+        </span>
+      )
+    }
+  </div>
+</header>

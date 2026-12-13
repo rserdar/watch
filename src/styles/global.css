@@ -1,0 +1,170 @@
+@import "tailwindcss";
+
+@theme {
+  --color-canvas: #101418;
+  --color-panel: #161c21;
+  --color-edge: #2b353c;
+  --color-ink: #f0f3f1;
+  --color-muted: #a3b1b8;
+  --color-accent: #aee3cb;
+  --color-accent-ink: #151e1b;
+  --font-display: Georgia, "Times New Roman", serif;
+}
+
+@layer base {
+  :root {
+    color-scheme: dark;
+  }
+
+  body {
+    margin: 0;
+    background: radial-gradient(ellipse at 87% 1%, #21352f 0, transparent 32rem),
+      var(--color-canvas);
+    color: var(--color-ink);
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+      sans-serif;
+    line-height: 1.45;
+  }
+
+  button,
+  input,
+  select {
+    font: inherit;
+  }
+
+  button {
+    cursor: pointer;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-accent);
+    outline-offset: 3px;
+  }
+}
+
+/* Watch dial placeholder tones & geometry */
+.preview,
+.detail-dial {
+  --tone: #a6d6c0;
+  --bg-tone: #20372e;
+  display: grid;
+  place-items: center;
+  justify-items: center;
+  align-content: center;
+  gap: 0.35rem;
+  width: 100%;
+  background: radial-gradient(
+    ellipse at 45% 36%,
+    var(--bg-tone),
+    #141d23 75%
+  );
+}
+
+[data-tone="1"] {
+  --tone: #e2c498;
+  --bg-tone: #3b3027;
+}
+
+[data-tone="2"] {
+  --tone: #accae7;
+  --bg-tone: #29334a;
+}
+
+[data-tone="3"] {
+  --tone: #d3b9db;
+  --bg-tone: #3b2c40;
+}
+
+[data-tone="4"] {
+  --tone: #d7d6a1;
+  --bg-tone: #353523;
+}
+
+.dial {
+  position: relative;
+  display: block;
+  width: min(48%, 7rem);
+  aspect-ratio: 1;
+  border: 1px solid var(--tone);
+  border-radius: 50%;
+  color: var(--tone);
+  opacity: 0.75;
+}
+
+.detail-dial .dial {
+  width: min(48%, 10rem);
+}
+
+.ring {
+  position: absolute;
+  inset: 8%;
+  border: 1px solid currentColor;
+  opacity: 0.4;
+  border-radius: 50%;
+}
+
+.tick,
+.hand,
+.pivot {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform-origin: left center;
+  border-radius: 2px;
+  background: currentColor;
+}
+
+.tick {
+  width: 7%;
+  height: 1px;
+}
+
+.tick.top {
+  left: 50%;
+  top: 17%;
+  transform: rotate(-90deg);
+}
+
+.tick.bottom {
+  left: 50%;
+  top: 83%;
+  transform: rotate(90deg);
+}
+
+.tick.left {
+  left: 17%;
+  transform: rotate(180deg);
+}
+
+.tick.right {
+  left: 83%;
+}
+
+.hand {
+  width: 27%;
+  height: 1px;
+  transform: rotate(-66deg);
+}
+
+.hand.hour {
+  width: 18%;
+  height: 2px;
+  transform: rotate(212deg);
+}
+
+.pivot {
+  width: 5%;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  transform: translate(-50%, -45%);
+}
+
+.preview-caption {
+  color: var(--tone);
+  opacity: 0.86;
+  font-size: 0.6rem;
+}
+
+dialog::backdrop {
+  background: #070a0bd9;
+}

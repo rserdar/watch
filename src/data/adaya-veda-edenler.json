@@ -1,0 +1,2103 @@
+{
+  "meta": {
+    "total": 262
+  },
+  "faces": [
+    {
+      "key": "com.watchfacestudio.racunod_cts02",
+      "title": "com.watchfacestudio.racunod_cts02",
+      "confidence": "strong",
+      "linkType": "direct",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.racunod_cts02",
+      "status": 404
+    },
+    {
+      "key": "com.watchfacestudio.spraklus_cts04",
+      "title": "com.watchfacestudio.spraklus_cts04",
+      "confidence": "strong",
+      "linkType": "direct",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.spraklus_cts04",
+      "status": 404
+    },
+    {
+      "key": "com.watchfacestudio.rudumak_cts05",
+      "title": "com.watchfacestudio.rudumak_cts05",
+      "confidence": "strong",
+      "linkType": "direct",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.rudumak_cts05",
+      "status": 404
+    },
+    {
+      "key": "com.watchfacestudio.lakrinom_cts06",
+      "title": "com.watchfacestudio.lakrinom_cts06",
+      "confidence": "strong",
+      "linkType": "direct",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.lakrinom_cts06",
+      "status": 404
+    },
+    {
+      "key": "com.watchfacestudio.canvas_cts07",
+      "title": "com.watchfacestudio.canvas_cts07",
+      "confidence": "strong",
+      "linkType": "direct",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.canvas_cts07",
+      "status": 404
+    },
+    {
+      "key": "com.watchfacestudio.berquin_cts08",
+      "title": "com.watchfacestudio.berquin_cts08",
+      "confidence": "strong",
+      "linkType": "direct",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.berquin_cts08",
+      "status": 404
+    },
+    {
+      "key": "com.watchfacestudio.rafnotod_cts09",
+      "title": "com.watchfacestudio.rafnotod_cts09",
+      "confidence": "strong",
+      "linkType": "direct",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.rafnotod_cts09",
+      "status": 404
+    },
+    {
+      "key": "com.watchfacestudio.werdal_cts10",
+      "title": "com.watchfacestudio.werdal_cts10",
+      "confidence": "strong",
+      "linkType": "direct",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.werdal_cts10",
+      "status": 404
+    },
+    {
+      "key": "com.watchfacestudio.tropila_cts11",
+      "title": "com.watchfacestudio.tropila_cts11",
+      "confidence": "strong",
+      "linkType": "direct",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.tropila_cts11",
+      "status": 404
+    },
+    {
+      "key": "com.watchfacestudio.undora_cts12",
+      "title": "com.watchfacestudio.undora_cts12",
+      "confidence": "strong",
+      "linkType": "direct",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.undora_cts12",
+      "status": 404
+    },
+    {
+      "key": "com.watchfacestudio.bratado_cts13",
+      "title": "com.watchfacestudio.bratado_cts13",
+      "confidence": "strong",
+      "linkType": "direct",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.bratado_cts13",
+      "status": 404
+    },
+    {
+      "key": "com.watchfacestudio.hybridramed_cts14",
+      "title": "com.watchfacestudio.hybridramed_cts14",
+      "confidence": "strong",
+      "linkType": "direct",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.hybridramed_cts14",
+      "status": 404
+    },
+    {
+      "key": "com.watchfacestudio.scartak_cts15",
+      "title": "com.watchfacestudio.scartak_cts15",
+      "confidence": "strong",
+      "linkType": "direct",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.scartak_cts15",
+      "status": 404
+    },
+    {
+      "key": "com.watchfacestudio.zardoman_cts16",
+      "title": "com.watchfacestudio.zardoman_cts16",
+      "confidence": "strong",
+      "linkType": "direct",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.zardoman_cts16",
+      "status": 404
+    },
+    {
+      "key": "com.watchfacestudio.ramanol_cts03",
+      "title": "com.watchfacestudio.ramanol_cts03",
+      "confidence": "strong",
+      "linkType": "direct",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.ramanol_cts03",
+      "status": 404
+    },
+    {
+      "key": "com.watchfacestudio.cronolaris",
+      "title": "com.watchfacestudio.cronolaris",
+      "confidence": "strong",
+      "linkType": "direct",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.cronolaris",
+      "status": 404
+    },
+    {
+      "key": "com.watchfacestudio.cb09",
+      "title": "com.watchfacestudio.cb09",
+      "confidence": "strong",
+      "linkType": "direct",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.cb09",
+      "status": 404
+    },
+    {
+      "key": "com.watchfacestudio.egoist_floral",
+      "title": "com.watchfacestudio.egoist_floral",
+      "confidence": "strong",
+      "linkType": "direct",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.egoist_floral",
+      "status": 404
+    },
+    {
+      "key": "com.watchfacestudio.alx21analog",
+      "title": "com.watchfacestudio.alx21analog",
+      "confidence": "strong",
+      "linkType": "direct",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.alx21analog",
+      "status": 404
+    },
+    {
+      "key": "com.watchfacestudio.alx20analog",
+      "title": "com.watchfacestudio.alx20analog",
+      "confidence": "strong",
+      "linkType": "direct",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.alx20analog",
+      "status": 404
+    },
+    {
+      "key": "com.watchfacestudio.alx09hybrid",
+      "title": "com.watchfacestudio.alx09hybrid",
+      "confidence": "strong",
+      "linkType": "direct",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.alx09hybrid",
+      "status": 404
+    },
+    {
+      "key": "com.wearmaster.wmd1",
+      "title": "com.wearmaster.wmd1",
+      "confidence": "strong",
+      "linkType": "direct",
+      "url": "https://play.google.com/store/apps/details?id=com.wearmaster.wmd1",
+      "status": 404
+    },
+    {
+      "key": "com.wearmaster.wmd9",
+      "title": "com.wearmaster.wmd9",
+      "confidence": "strong",
+      "linkType": "direct",
+      "url": "https://play.google.com/store/apps/details?id=com.wearmaster.wmd9",
+      "status": 404
+    },
+    {
+      "key": "com.wearmaster.wmd3",
+      "title": "com.wearmaster.wmd3",
+      "confidence": "strong",
+      "linkType": "direct",
+      "url": "https://play.google.com/store/apps/details?id=com.wearmaster.wmd3",
+      "status": 404
+    },
+    {
+      "key": "com.wearmaster.wmd4",
+      "title": "com.wearmaster.wmd4",
+      "confidence": "strong",
+      "linkType": "direct",
+      "url": "https://play.google.com/store/apps/details?id=com.wearmaster.wmd4",
+      "status": 404
+    },
+    {
+      "key": "com.watchfacestudio.alx24lcd",
+      "title": "com.watchfacestudio.alx24lcd",
+      "confidence": "strong",
+      "linkType": "direct",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.alx24lcd",
+      "status": 404
+    },
+    {
+      "key": "com.watchfacestudio.alx15analog",
+      "title": "com.watchfacestudio.alx15analog",
+      "confidence": "strong",
+      "linkType": "direct",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.alx15analog",
+      "status": 404
+    },
+    {
+      "key": "com.watchfacestudio.night23",
+      "title": "com.watchfacestudio.night23",
+      "confidence": "strong",
+      "linkType": "direct",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.night23",
+      "status": 404
+    },
+    {
+      "key": "com.watchfacestudio.o_minimal_black",
+      "title": "com.watchfacestudio.o_minimal_black",
+      "confidence": "strong",
+      "linkType": "direct",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.o_minimal_black",
+      "status": 404
+    },
+    {
+      "key": "com.watchfacestudio.XL10Digital",
+      "title": "com.watchfacestudio.XL10Digital",
+      "confidence": "strong",
+      "linkType": "direct",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.XL10Digital",
+      "status": 404
+    },
+    {
+      "key": "com.watchfacestudio.oneuseriwf",
+      "title": "com.watchfacestudio.oneuseriwf",
+      "confidence": "strong",
+      "linkType": "direct",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.oneuseriwf",
+      "status": 404
+    },
+    {
+      "key": "com.watchfacestudio.o_orix_sport",
+      "title": "com.watchfacestudio.o_orix_sport",
+      "confidence": "strong",
+      "linkType": "direct",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.o_orix_sport",
+      "status": 404
+    },
+    {
+      "key": "com.watchfacestudio.vs073",
+      "title": "com.watchfacestudio.vs073",
+      "confidence": "strong",
+      "linkType": "direct",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.vs073",
+      "status": 404
+    },
+    {
+      "key": "com.watchfacestudio.o_sport_bit",
+      "title": "com.watchfacestudio.o_sport_bit",
+      "confidence": "strong",
+      "linkType": "direct",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.o_sport_bit",
+      "status": 404
+    },
+    {
+      "key": "com.watchfacestudio.q_carbon",
+      "title": "com.watchfacestudio.q_carbon",
+      "confidence": "strong",
+      "linkType": "direct",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.q_carbon",
+      "status": 404
+    },
+    {
+      "key": "com.watchfacestudio.XL_03",
+      "title": "com.watchfacestudio.XL_03",
+      "confidence": "strong",
+      "linkType": "direct",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.XL_03",
+      "status": 404
+    },
+    {
+      "key": "com.watchfacestudio.alx04color",
+      "title": "com.watchfacestudio.alx04color",
+      "confidence": "strong",
+      "linkType": "direct",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.alx04color",
+      "status": 404
+    },
+    {
+      "key": "com.watchfacestudio.XL_01",
+      "title": "com.watchfacestudio.XL_01",
+      "confidence": "strong",
+      "linkType": "direct",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.XL_01",
+      "status": 404
+    },
+    {
+      "key": "com.watchfacestudio.sport_kumi",
+      "title": "com.watchfacestudio.sport_kumi",
+      "confidence": "strong",
+      "linkType": "direct",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.sport_kumi",
+      "status": 404
+    },
+    {
+      "key": "com.watchfacestudio.skeleton01",
+      "title": "com.watchfacestudio.skeleton01",
+      "confidence": "strong",
+      "linkType": "direct",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.skeleton01",
+      "status": 404
+    },
+    {
+      "key": "com.watchfacestudio.alx05calendar",
+      "title": "com.watchfacestudio.alx05calendar",
+      "confidence": "strong",
+      "linkType": "direct",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.alx05calendar",
+      "status": 404
+    },
+    {
+      "key": "com.watchfacestudio.vs043",
+      "title": "com.watchfacestudio.vs043",
+      "confidence": "strong",
+      "linkType": "direct",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.vs043",
+      "status": 404
+    },
+    {
+      "key": "com.watchfacestudio.nightzen",
+      "title": "com.watchfacestudio.nightzen",
+      "confidence": "strong",
+      "linkType": "direct",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.nightzen",
+      "status": 404
+    },
+    {
+      "key": "com.watchfacestudio.beecolor",
+      "title": "com.watchfacestudio.beecolor",
+      "confidence": "strong",
+      "linkType": "direct",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.beecolor",
+      "status": 404
+    },
+    {
+      "key": "com.watchfacestudio.beelcd9",
+      "title": "com.watchfacestudio.beelcd9",
+      "confidence": "strong",
+      "linkType": "direct",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.beelcd9",
+      "status": 404
+    },
+    {
+      "key": "com.watchfacestudio.nightyminimal05",
+      "title": "com.watchfacestudio.nightyminimal05",
+      "confidence": "strong",
+      "linkType": "direct",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.nightyminimal05",
+      "status": 404
+    },
+    {
+      "key": "com.watchfacestudio.beerol",
+      "title": "com.watchfacestudio.beerol",
+      "confidence": "strong",
+      "linkType": "direct",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.beerol",
+      "status": 404
+    },
+    {
+      "key": "com.watchfacestudio.beelcd5",
+      "title": "com.watchfacestudio.beelcd5",
+      "confidence": "strong",
+      "linkType": "direct",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.beelcd5",
+      "status": 404
+    },
+    {
+      "key": "com.watchfacestudio.outernight",
+      "title": "com.watchfacestudio.outernight",
+      "confidence": "strong",
+      "linkType": "direct",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.outernight",
+      "status": 404
+    },
+    {
+      "key": "com.watchfacestudio.nightyanalog03",
+      "title": "com.watchfacestudio.nightyanalog03",
+      "confidence": "strong",
+      "linkType": "direct",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.nightyanalog03",
+      "status": 404
+    },
+    {
+      "key": "com.watchfacestudio.nightyminimal04",
+      "title": "com.watchfacestudio.nightyminimal04",
+      "confidence": "strong",
+      "linkType": "direct",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.nightyminimal04",
+      "status": 404
+    },
+    {
+      "key": "com.watchfacestudio.nightyminimal03",
+      "title": "com.watchfacestudio.nightyminimal03",
+      "confidence": "strong",
+      "linkType": "direct",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.nightyminimal03",
+      "status": 404
+    },
+    {
+      "key": "com.watchfacestudio.mw_001",
+      "title": "com.watchfacestudio.mw_001",
+      "confidence": "strong",
+      "linkType": "direct",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.mw_001",
+      "status": 404
+    },
+    {
+      "key": "com.watchfacestudio.beeanalog",
+      "title": "com.watchfacestudio.beeanalog",
+      "confidence": "strong",
+      "linkType": "direct",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.beeanalog",
+      "status": 404
+    },
+    {
+      "key": "com.watchfacestudio.weather02",
+      "title": "com.watchfacestudio.weather02",
+      "confidence": "strong",
+      "linkType": "direct",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.weather02",
+      "status": 404
+    },
+    {
+      "key": "com.watchfacestudio.FirstClass04",
+      "title": "com.watchfacestudio.FirstClass04",
+      "confidence": "strong",
+      "linkType": "direct",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.FirstClass04",
+      "status": 404
+    },
+    {
+      "key": "com.watchfacestudio.rolex01",
+      "title": "com.watchfacestudio.rolex01",
+      "confidence": "strong",
+      "linkType": "direct",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.rolex01",
+      "status": 404
+    },
+    {
+      "key": "com.watchfacestudio.tothemoon2",
+      "title": "com.watchfacestudio.tothemoon2",
+      "confidence": "strong",
+      "linkType": "direct",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.tothemoon2",
+      "status": 404
+    },
+    {
+      "key": "com.watchfacestudio.analogmod4",
+      "title": "com.watchfacestudio.analogmod4",
+      "confidence": "strong",
+      "linkType": "direct",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.analogmod4",
+      "status": 404
+    },
+    {
+      "key": "com.watchfacestudio.illuminator409",
+      "title": "com.watchfacestudio.illuminator409",
+      "confidence": "strong",
+      "linkType": "direct",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.illuminator409",
+      "status": 404
+    },
+    {
+      "key": "com.watchfacestudio.avionic",
+      "title": "com.watchfacestudio.avionic",
+      "confidence": "strong",
+      "linkType": "direct",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.avionic",
+      "status": 404
+    },
+    {
+      "key": "com.watchfacestudio.gts2minimal",
+      "title": "com.watchfacestudio.gts2minimal",
+      "confidence": "strong",
+      "linkType": "direct",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.gts2minimal",
+      "status": 404
+    },
+    {
+      "key": "com.watchfacestudio.wiwanalogpilot",
+      "title": "com.watchfacestudio.wiwanalogpilot",
+      "confidence": "strong",
+      "linkType": "direct",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.wiwanalogpilot",
+      "status": 404
+    },
+    {
+      "key": "com.watchfacestudio.lowbit",
+      "title": "com.watchfacestudio.lowbit",
+      "confidence": "strong",
+      "linkType": "direct",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.lowbit",
+      "status": 404
+    },
+    {
+      "key": "com.watchfacestudio.digital2",
+      "title": "com.watchfacestudio.digital2",
+      "confidence": "strong",
+      "linkType": "direct",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.digital2",
+      "status": 404
+    },
+    {
+      "key": "com.watchfacestudio.rotary",
+      "title": "com.watchfacestudio.rotary",
+      "confidence": "strong",
+      "linkType": "direct",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.rotary",
+      "status": 404
+    },
+    {
+      "key": "com.watchfacestudio.kangerarab",
+      "title": "com.watchfacestudio.kangerarab",
+      "confidence": "strong",
+      "linkType": "direct",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.kangerarab",
+      "status": 404
+    },
+    {
+      "key": "com.watchfacestudio.wiwanalog10",
+      "title": "com.watchfacestudio.wiwanalog10",
+      "confidence": "strong",
+      "linkType": "direct",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.wiwanalog10",
+      "status": 404
+    },
+    {
+      "key": "com.watchfacestudio.rolex_oyster",
+      "title": "com.watchfacestudio.rolex_oyster",
+      "confidence": "strong",
+      "linkType": "direct",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.rolex_oyster",
+      "status": 404
+    },
+    {
+      "key": "com.watchfacestudio.wiwdigitallcd16",
+      "title": "com.watchfacestudio.wiwdigitallcd16",
+      "confidence": "strong",
+      "linkType": "direct",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.wiwdigitallcd16",
+      "status": 404
+    },
+    {
+      "key": "com.watchfacestudio.wiwdigitallcd15",
+      "title": "com.watchfacestudio.wiwdigitallcd15",
+      "confidence": "strong",
+      "linkType": "direct",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.wiwdigitallcd15",
+      "status": 404
+    },
+    {
+      "key": "com.watchfacestudio.wiwanalogrolex3",
+      "title": "com.watchfacestudio.wiwanalogrolex3",
+      "confidence": "strong",
+      "linkType": "direct",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.wiwanalogrolex3",
+      "status": 404
+    },
+    {
+      "key": "com.watchfacestudio.wiwdigitallcd14",
+      "title": "com.watchfacestudio.wiwdigitallcd14",
+      "confidence": "strong",
+      "linkType": "direct",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.wiwdigitallcd14",
+      "status": 404
+    },
+    {
+      "key": "com.watchfacestudio.wiwdigitallcd8",
+      "title": "com.watchfacestudio.wiwdigitallcd8",
+      "confidence": "strong",
+      "linkType": "direct",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.wiwdigitallcd8",
+      "status": 404
+    },
+    {
+      "key": "com.watchfacestudio.wiwdigitallcd11",
+      "title": "com.watchfacestudio.wiwdigitallcd11",
+      "confidence": "strong",
+      "linkType": "direct",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.wiwdigitallcd11",
+      "status": 404
+    },
+    {
+      "key": "com.watchfacestudio.wiwdigitallcd10",
+      "title": "com.watchfacestudio.wiwdigitallcd10",
+      "confidence": "strong",
+      "linkType": "direct",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.wiwdigitallcd10",
+      "status": 404
+    },
+    {
+      "key": "com.watchfacestudio.cat",
+      "title": "com.watchfacestudio.cat",
+      "confidence": "strong",
+      "linkType": "direct",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.cat",
+      "status": 404
+    },
+    {
+      "key": "com.watchfacestudio.wiwdigitallcd7",
+      "title": "com.watchfacestudio.wiwdigitallcd7",
+      "confidence": "strong",
+      "linkType": "direct",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.wiwdigitallcd7",
+      "status": 404
+    },
+    {
+      "key": "com.watchfacestudio.wiwdigitallcd9",
+      "title": "com.watchfacestudio.wiwdigitallcd9",
+      "confidence": "strong",
+      "linkType": "direct",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.wiwdigitallcd9",
+      "status": 404
+    },
+    {
+      "key": "com.watchfacestudio.wiwdigitalsea",
+      "title": "com.watchfacestudio.wiwdigitalsea",
+      "confidence": "strong",
+      "linkType": "direct",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.wiwdigitalsea",
+      "status": 404
+    },
+    {
+      "key": "com.watchfacestudio.wiwdigitallcd6",
+      "title": "com.watchfacestudio.wiwdigitallcd6",
+      "confidence": "strong",
+      "linkType": "direct",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.wiwdigitallcd6",
+      "status": 404
+    },
+    {
+      "key": "com.watchfacestudio.phantasma",
+      "title": "com.watchfacestudio.phantasma",
+      "confidence": "strong",
+      "linkType": "direct",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.phantasma",
+      "status": 404
+    },
+    {
+      "key": "com.watchfacestudio.wiwdigitallcd5",
+      "title": "com.watchfacestudio.wiwdigitallcd5",
+      "confidence": "strong",
+      "linkType": "direct",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.wiwdigitallcd5",
+      "status": 404
+    },
+    {
+      "key": "com.watchfacestudio.wiwanalogdisk3",
+      "title": "com.watchfacestudio.wiwanalogdisk3",
+      "confidence": "strong",
+      "linkType": "direct",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.wiwanalogdisk3",
+      "status": 404
+    },
+    {
+      "key": "com.watchfacestudio.wiwanalogdisk12",
+      "title": "com.watchfacestudio.wiwanalogdisk12",
+      "confidence": "strong",
+      "linkType": "direct",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.wiwanalogdisk12",
+      "status": 404
+    },
+    {
+      "key": "com.watchfacestudio.wiwanalogdg",
+      "title": "com.watchfacestudio.wiwanalogdg",
+      "confidence": "strong",
+      "linkType": "direct",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.wiwanalogdg",
+      "status": 404
+    },
+    {
+      "key": "com.watchfacestudio.wiwdigitalgas4",
+      "title": "com.watchfacestudio.wiwdigitalgas4",
+      "confidence": "strong",
+      "linkType": "direct",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.wiwdigitalgas4",
+      "status": 404
+    },
+    {
+      "key": "com.digitalwings.minimalwatchtwo",
+      "title": "com.digitalwings.minimalwatchtwo",
+      "confidence": "strong",
+      "linkType": "direct",
+      "url": "https://play.google.com/store/apps/details?id=com.digitalwings.minimalwatchtwo",
+      "status": 404
+    },
+    {
+      "key": "com.digitalwings.digitalwatch",
+      "title": "com.digitalwings.digitalwatch",
+      "confidence": "strong",
+      "linkType": "direct",
+      "url": "https://play.google.com/store/apps/details?id=com.digitalwings.digitalwatch",
+      "status": 404
+    },
+    {
+      "key": "com.digitalwings.minimalwatch",
+      "title": "com.digitalwings.minimalwatch",
+      "confidence": "strong",
+      "linkType": "direct",
+      "url": "https://play.google.com/store/apps/details?id=com.digitalwings.minimalwatch",
+      "status": 404
+    },
+    {
+      "key": "com.digitalwings.colorfulcircle",
+      "title": "com.digitalwings.colorfulcircle",
+      "confidence": "strong",
+      "linkType": "direct",
+      "url": "https://play.google.com/store/apps/details?id=com.digitalwings.colorfulcircle",
+      "status": 404
+    },
+    {
+      "key": "com.watchfacestudio.denhartclass",
+      "title": "com.watchfacestudio.denhartclass",
+      "confidence": "strong",
+      "linkType": "direct",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.denhartclass",
+      "status": 404
+    },
+    {
+      "key": "com.digitalwings.digitalsporty",
+      "title": "com.digitalwings.digitalsporty",
+      "confidence": "strong",
+      "linkType": "direct",
+      "url": "https://play.google.com/store/apps/details?id=com.digitalwings.digitalsporty",
+      "status": 404
+    },
+    {
+      "key": "com.watchfacestudio.plastetica",
+      "title": "com.watchfacestudio.plastetica",
+      "confidence": "strong",
+      "linkType": "direct",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.plastetica",
+      "status": 404
+    },
+    {
+      "key": "com.watchfacestudio.meteora",
+      "title": "com.watchfacestudio.meteora",
+      "confidence": "strong",
+      "linkType": "direct",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.meteora",
+      "status": 404
+    },
+    {
+      "key": "com.watchfacestudio.chromehue",
+      "title": "com.watchfacestudio.chromehue",
+      "confidence": "strong",
+      "linkType": "direct",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.chromehue",
+      "status": 404
+    },
+    {
+      "key": "com.watchfacestudio.wiwdigital365",
+      "title": "com.watchfacestudio.wiwdigital365",
+      "confidence": "strong",
+      "linkType": "direct",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.wiwdigital365",
+      "status": 404
+    },
+    {
+      "key": "com.watchfacestudio.mwdxtc",
+      "title": "com.watchfacestudio.mwdxtc",
+      "confidence": "strong",
+      "linkType": "direct",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.mwdxtc",
+      "status": 404
+    },
+    {
+      "key": "com.watchfacestudio.alx04analog",
+      "title": "com.watchfacestudio.alx04analog",
+      "confidence": "strong",
+      "linkType": "direct",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.alx04analog",
+      "status": 404
+    },
+    {
+      "key": "com.watchfacestudio.endurancere",
+      "title": "com.watchfacestudio.endurancere",
+      "confidence": "strong",
+      "linkType": "direct",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.endurancere",
+      "status": 404
+    },
+    {
+      "key": "com.watchfacestudio.minia",
+      "title": "com.watchfacestudio.minia",
+      "confidence": "strong",
+      "linkType": "direct",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.minia",
+      "status": 404
+    },
+    {
+      "key": "com.watchfacestudio.v12",
+      "title": "com.watchfacestudio.v12",
+      "confidence": "strong",
+      "linkType": "direct",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.v12",
+      "status": 404
+    },
+    {
+      "key": "title:digital watch mb415",
+      "title": "Digital Watch MB415",
+      "confidence": "candidate",
+      "linkType": "search",
+      "url": "https://play.google.com/store/search?q=Digital+Watch+MB415&c=apps",
+      "reason": "no-image"
+    },
+    {
+      "key": "title:carpe diem wearos saat arayüzü",
+      "title": "Carpe Diem WearOS saat arayüzü",
+      "confidence": "candidate",
+      "linkType": "search",
+      "url": "https://play.google.com/store/search?q=Carpe+Diem+WearOS+saat+aray%C3%BCz%C3%BC&c=apps",
+      "reason": "no-image"
+    },
+    {
+      "key": "title:mj138 elegant analog",
+      "title": "MJ138 Elegant Analog",
+      "confidence": "candidate",
+      "linkType": "search",
+      "url": "https://play.google.com/store/search?q=MJ138+Elegant+Analog&c=apps",
+      "reason": "no-image"
+    },
+    {
+      "key": "title:mj116 the big one",
+      "title": "MJ116 The Big One",
+      "confidence": "candidate",
+      "linkType": "search",
+      "url": "https://play.google.com/store/search?q=MJ116+The+Big+One&c=apps",
+      "reason": "no-image"
+    },
+    {
+      "key": "title:analog classic 23 wear os 4+",
+      "title": "Analog Classic 23 Wear OS 4+",
+      "confidence": "candidate",
+      "linkType": "search",
+      "url": "https://play.google.com/store/search?q=Analog+Classic+23+Wear+OS+4%2B&c=apps",
+      "reason": "no-image"
+    },
+    {
+      "key": "title:w6 gradient style wear os 4+",
+      "title": "W6 Gradient Style Wear OS 4+",
+      "confidence": "candidate",
+      "linkType": "search",
+      "url": "https://play.google.com/store/search?q=W6+Gradient+Style+Wear+OS+4%2B&c=apps",
+      "reason": "no-image"
+    },
+    {
+      "key": "title:hybrid sport v5",
+      "title": "Hybrid Sport V5",
+      "confidence": "candidate",
+      "linkType": "search",
+      "url": "https://play.google.com/store/search?q=Hybrid+Sport+V5&c=apps",
+      "reason": "no-image"
+    },
+    {
+      "key": "title:gündüz gece saat yüzü",
+      "title": "Gündüz Gece Saat Yüzü",
+      "confidence": "strong",
+      "linkType": "search",
+      "url": "https://play.google.com/store/search?q=G%C3%BCnd%C3%BCz+Gece+Saat+Y%C3%BCz%C3%BC&c=apps",
+      "reason": "no-image"
+    },
+    {
+      "key": "title:night 138 - analog watch face",
+      "title": "Night 138 - Analog Watch Face",
+      "confidence": "strong",
+      "linkType": "search",
+      "url": "https://play.google.com/store/search?q=Night+138+-+Analog+Watch+Face&c=apps",
+      "reason": "no-image"
+    },
+    {
+      "key": "title:night 128 - digital watch face",
+      "title": "Night 128 - Digital Watch Face",
+      "confidence": "strong",
+      "linkType": "search",
+      "url": "https://play.google.com/store/search?q=Night+128+-+Digital+Watch+Face&c=apps",
+      "reason": "no-image"
+    },
+    {
+      "key": "title:night 16d - digital watch face",
+      "title": "Night 16D - Digital Watch Face",
+      "confidence": "strong",
+      "linkType": "search",
+      "url": "https://play.google.com/store/search?q=Night+16D+-+Digital+Watch+Face&c=apps",
+      "reason": "no-image"
+    },
+    {
+      "key": "title:night 07a - digital watch face",
+      "title": "Night 07A - Digital Watch Face",
+      "confidence": "strong",
+      "linkType": "search",
+      "url": "https://play.google.com/store/search?q=Night+07A+-+Digital+Watch+Face&c=apps",
+      "reason": "no-image"
+    },
+    {
+      "key": "title:night 10a - analog watch face",
+      "title": "Night 10A - Analog Watch Face",
+      "confidence": "strong",
+      "linkType": "search",
+      "url": "https://play.google.com/store/search?q=Night+10A+-+Analog+Watch+Face&c=apps",
+      "reason": "no-image"
+    },
+    {
+      "key": "title:night 10d - digital watch face",
+      "title": "Night 10D - Digital Watch Face",
+      "confidence": "strong",
+      "linkType": "search",
+      "url": "https://play.google.com/store/search?q=Night+10D+-+Digital+Watch+Face&c=apps",
+      "reason": "no-image"
+    },
+    {
+      "key": "title:night 06a - analog watch face",
+      "title": "Night 06A - Analog Watch Face",
+      "confidence": "strong",
+      "linkType": "search",
+      "url": "https://play.google.com/store/search?q=Night+06A+-+Analog+Watch+Face&c=apps",
+      "reason": "no-image"
+    },
+    {
+      "key": "title:night 110 - watch face",
+      "title": "Night 110 - watch face",
+      "confidence": "strong",
+      "linkType": "search",
+      "url": "https://play.google.com/store/search?q=Night+110+-+watch+face&c=apps",
+      "reason": "no-image"
+    },
+    {
+      "key": "title:night 111 - watch face",
+      "title": "Night 111 - watch face",
+      "confidence": "strong",
+      "linkType": "search",
+      "url": "https://play.google.com/store/search?q=Night+111+-+watch+face&c=apps",
+      "reason": "no-image"
+    },
+    {
+      "key": "title:night 02d - watch face",
+      "title": "Night 02D - watch face",
+      "confidence": "strong",
+      "linkType": "search",
+      "url": "https://play.google.com/store/search?q=Night+02D+-+watch+face&c=apps",
+      "reason": "no-image"
+    },
+    {
+      "key": "title:night 98 - watch face",
+      "title": "Night 98 - watch face",
+      "confidence": "strong",
+      "linkType": "search",
+      "url": "https://play.google.com/store/search?q=Night+98+-+watch+face&c=apps",
+      "reason": "no-image"
+    },
+    {
+      "key": "title:exd163: bold analog face",
+      "title": "EXD163: Bold Analog Face",
+      "confidence": "strong",
+      "linkType": "search",
+      "url": "https://play.google.com/store/search?q=EXD163%3A+Bold+Analog+Face&c=apps",
+      "reason": "no-image"
+    },
+    {
+      "key": "title:samwatch digital final 6",
+      "title": "SamWatch Digital Final 6",
+      "confidence": "strong",
+      "linkType": "search",
+      "url": "https://play.google.com/store/search?q=SamWatch+Digital+Final+6&c=apps",
+      "reason": "no-image"
+    },
+    {
+      "key": "title:night 93 - watch face",
+      "title": "Night 93 - watch face",
+      "confidence": "strong",
+      "linkType": "search",
+      "url": "https://play.google.com/store/search?q=Night+93+-+watch+face&c=apps",
+      "reason": "no-image"
+    },
+    {
+      "key": "title:nighty digital 49 - watch face",
+      "title": "Nighty Digital 49 - watch face",
+      "confidence": "strong",
+      "linkType": "search",
+      "url": "https://play.google.com/store/search?q=Nighty+Digital+49+-+watch+face&c=apps",
+      "reason": "no-image"
+    },
+    {
+      "key": "title:night 80 - watch face",
+      "title": "Night 80 - watch face",
+      "confidence": "strong",
+      "linkType": "search",
+      "url": "https://play.google.com/store/search?q=Night+80+-+watch+face&c=apps",
+      "reason": "no-image"
+    },
+    {
+      "key": "title:samwatch digital metal wave",
+      "title": "SamWatch Digital Metal Wave",
+      "confidence": "strong",
+      "linkType": "search",
+      "url": "https://play.google.com/store/search?q=SamWatch+Digital+Metal+Wave&c=apps",
+      "reason": "no-image"
+    },
+    {
+      "key": "title:night 82 - watch face",
+      "title": "Night 82 - watch face",
+      "confidence": "strong",
+      "linkType": "search",
+      "url": "https://play.google.com/store/search?q=Night+82+-+watch+face&c=apps",
+      "reason": "no-image"
+    },
+    {
+      "key": "title:nighty analog 22 - watch face",
+      "title": "Nighty Analog 22 - watch face",
+      "confidence": "strong",
+      "linkType": "search",
+      "url": "https://play.google.com/store/search?q=Nighty+Analog+22+-+watch+face&c=apps",
+      "reason": "no-image"
+    },
+    {
+      "key": "title:samwatch military w digital",
+      "title": "SamWatch Military W Digital",
+      "confidence": "strong",
+      "linkType": "search",
+      "url": "https://play.google.com/store/search?q=SamWatch+Military+W+Digital&c=apps",
+      "reason": "no-image"
+    },
+    {
+      "key": "title:night 78 - watch face",
+      "title": "Night 78 - watch face",
+      "confidence": "strong",
+      "linkType": "search",
+      "url": "https://play.google.com/store/search?q=Night+78+-+watch+face&c=apps",
+      "reason": "no-image"
+    },
+    {
+      "key": "title:samwatch shape c",
+      "title": "SamWatch Shape C",
+      "confidence": "strong",
+      "linkType": "search",
+      "url": "https://play.google.com/store/search?q=SamWatch+Shape+C&c=apps",
+      "reason": "no-image"
+    },
+    {
+      "key": "title:samwatch digital final 2 2024",
+      "title": "SamWatch Digital Final 2 2024",
+      "confidence": "strong",
+      "linkType": "search",
+      "url": "https://play.google.com/store/search?q=SamWatch+Digital+Final+2+2024&c=apps",
+      "reason": "no-image"
+    },
+    {
+      "key": "title:samwatch sign v 2024",
+      "title": "SamWatch SIGN V 2024",
+      "confidence": "strong",
+      "linkType": "search",
+      "url": "https://play.google.com/store/search?q=SamWatch+SIGN+V+2024&c=apps",
+      "reason": "no-image"
+    },
+    {
+      "key": "title:samwatch sign i 2024",
+      "title": "SamWatch SIGN I 2024",
+      "confidence": "strong",
+      "linkType": "search",
+      "url": "https://play.google.com/store/search?q=SamWatch+SIGN+I+2024&c=apps",
+      "reason": "no-image"
+    },
+    {
+      "key": "title:samwatch digital khonsu",
+      "title": "SamWatch Digital Khonsu",
+      "confidence": "strong",
+      "linkType": "search",
+      "url": "https://play.google.com/store/search?q=SamWatch+Digital+Khonsu&c=apps",
+      "reason": "no-image"
+    },
+    {
+      "key": "title:exd060: digital watch face",
+      "title": "EXD060: Digital Watch Face",
+      "confidence": "strong",
+      "linkType": "search",
+      "url": "https://play.google.com/store/search?q=EXD060%3A+Digital+Watch+Face&c=apps",
+      "reason": "no-image"
+    },
+    {
+      "key": "title:nighty digital 30 - watch face",
+      "title": "Nighty Digital 30 - watch face",
+      "confidence": "strong",
+      "linkType": "search",
+      "url": "https://play.google.com/store/search?q=Nighty+Digital+30+-+watch+face&c=apps",
+      "reason": "no-image"
+    },
+    {
+      "key": "title:oogly astronaut interactive",
+      "title": "Oogly Astronaut Interactive",
+      "confidence": "strong",
+      "linkType": "search",
+      "url": "https://play.google.com/store/search?q=Oogly+Astronaut+Interactive&c=apps",
+      "reason": "no-image"
+    },
+    {
+      "key": "title:nighty minimal 08 - watch face",
+      "title": "Nighty Minimal 08 - watch face",
+      "confidence": "strong",
+      "linkType": "search",
+      "url": "https://play.google.com/store/search?q=Nighty+Minimal+08+-+watch+face&c=apps",
+      "reason": "no-image"
+    },
+    {
+      "key": "title:samwatch simple tau",
+      "title": "SamWatch Simple Tau",
+      "confidence": "strong",
+      "linkType": "search",
+      "url": "https://play.google.com/store/search?q=SamWatch+Simple+Tau&c=apps",
+      "reason": "no-image"
+    },
+    {
+      "key": "title:samwatch simple delta s fit",
+      "title": "SamWatch Simple Delta S FIT",
+      "confidence": "strong",
+      "linkType": "search",
+      "url": "https://play.google.com/store/search?q=SamWatch+Simple+Delta+S+FIT&c=apps",
+      "reason": "no-image"
+    },
+    {
+      "key": "title:panight - watch face",
+      "title": "Panight - watch face",
+      "confidence": "strong",
+      "linkType": "search",
+      "url": "https://play.google.com/store/search?q=Panight+-+watch+face&c=apps",
+      "reason": "no-image"
+    },
+    {
+      "key": "title:samwatch ad a 2024",
+      "title": "SamWatch AD A 2024",
+      "confidence": "strong",
+      "linkType": "search",
+      "url": "https://play.google.com/store/search?q=SamWatch+AD+A+2024&c=apps",
+      "reason": "no-image"
+    },
+    {
+      "key": "title:exd043l: digital watch face",
+      "title": "EXD043L: Digital Watch Face",
+      "confidence": "strong",
+      "linkType": "search",
+      "url": "https://play.google.com/store/search?q=EXD043L%3A+Digital+Watch+Face&c=apps",
+      "reason": "no-image"
+    },
+    {
+      "key": "title:surface elevation watch face",
+      "title": "Surface elevation watch face",
+      "confidence": "strong",
+      "linkType": "search",
+      "url": "https://play.google.com/store/search?q=Surface+elevation+watch+face&c=apps",
+      "reason": "no-image"
+    },
+    {
+      "key": "title:sh093 saat yüzü",
+      "title": "SH093 Saat Yüzü",
+      "confidence": "strong",
+      "linkType": "search",
+      "url": "https://play.google.com/store/search?q=SH093+Saat+Y%C3%BCz%C3%BC&c=apps",
+      "reason": "no-image"
+    },
+    {
+      "key": "title:nighty hybrid 06 - watch face",
+      "title": "Nighty Hybrid 06 - watch face",
+      "confidence": "strong",
+      "linkType": "search",
+      "url": "https://play.google.com/store/search?q=Nighty+Hybrid+06+-+watch+face&c=apps",
+      "reason": "no-image"
+    },
+    {
+      "key": "title:cc runner 2 watch face",
+      "title": "CC Runner 2 Watch Face",
+      "confidence": "strong",
+      "linkType": "search",
+      "url": "https://play.google.com/store/search?q=CC+Runner+2+Watch+Face&c=apps",
+      "reason": "no-image"
+    },
+    {
+      "key": "title:samwatch simple xi 2024",
+      "title": "SamWatch Simple Xi 2024",
+      "confidence": "strong",
+      "linkType": "search",
+      "url": "https://play.google.com/store/search?q=SamWatch+Simple+Xi+2024&c=apps",
+      "reason": "no-image"
+    },
+    {
+      "key": "title:db032 unity watch face",
+      "title": "DB032 Unity Watch Face",
+      "confidence": "strong",
+      "linkType": "search",
+      "url": "https://play.google.com/store/search?q=DB032+Unity+Watch+Face&c=apps",
+      "reason": "no-image"
+    },
+    {
+      "key": "title:night ver 03 - watch face",
+      "title": "Night ver 03 - watch face",
+      "confidence": "strong",
+      "linkType": "search",
+      "url": "https://play.google.com/store/search?q=Night+ver+03+-+watch+face&c=apps",
+      "reason": "no-image"
+    },
+    {
+      "key": "title:samwatch digital atum",
+      "title": "SamWatch Digital Atum",
+      "confidence": "strong",
+      "linkType": "search",
+      "url": "https://play.google.com/store/search?q=SamWatch+Digital+Atum&c=apps",
+      "reason": "no-image"
+    },
+    {
+      "key": "title:samwatch analog phi 3 2024",
+      "title": "SamWatch Analog Phi 3 2024",
+      "confidence": "strong",
+      "linkType": "search",
+      "url": "https://play.google.com/store/search?q=SamWatch+Analog+Phi+3+2024&c=apps",
+      "reason": "no-image"
+    },
+    {
+      "key": "title:samwatch analog phi 2 2024",
+      "title": "SamWatch Analog Phi 2 2024",
+      "confidence": "strong",
+      "linkType": "search",
+      "url": "https://play.google.com/store/search?q=SamWatch+Analog+Phi+2+2024&c=apps",
+      "reason": "no-image"
+    },
+    {
+      "key": "title:thinight - watch face",
+      "title": "Thinight - watch face",
+      "confidence": "strong",
+      "linkType": "search",
+      "url": "https://play.google.com/store/search?q=Thinight+-+watch+face&c=apps",
+      "reason": "no-image"
+    },
+    {
+      "key": "title:sh073 saat yüzü",
+      "title": "SH073 Saat Yüzü",
+      "confidence": "strong",
+      "linkType": "search",
+      "url": "https://play.google.com/store/search?q=SH073+Saat+Y%C3%BCz%C3%BC&c=apps",
+      "reason": "no-image"
+    },
+    {
+      "key": "title:aquastellar analog watch face",
+      "title": "Aquastellar Analog Watch Face",
+      "confidence": "strong",
+      "linkType": "search",
+      "url": "https://play.google.com/store/search?q=Aquastellar+Analog+Watch+Face&c=apps",
+      "reason": "no-image"
+    },
+    {
+      "key": "title:ia108 hybrid watchface",
+      "title": "IA108 Hybrid Watchface",
+      "confidence": "strong",
+      "linkType": "search",
+      "url": "https://play.google.com/store/search?q=IA108+Hybrid+Watchface&c=apps",
+      "reason": "no-image"
+    },
+    {
+      "key": "title:exd030: minimal watch face",
+      "title": "EXD030: Minimal Watch Face",
+      "confidence": "strong",
+      "linkType": "search",
+      "url": "https://play.google.com/store/search?q=EXD030%3A+Minimal+Watch+Face&c=apps",
+      "reason": "no-image"
+    },
+    {
+      "key": "title:nighty digital 28 - watch face",
+      "title": "Nighty Digital 28 - watch face",
+      "confidence": "strong",
+      "linkType": "search",
+      "url": "https://play.google.com/store/search?q=Nighty+Digital+28+-+watch+face&c=apps",
+      "reason": "no-image"
+    },
+    {
+      "key": "title:samwatch simple sigma ii",
+      "title": "SamWatch Simple Sigma II",
+      "confidence": "strong",
+      "linkType": "search",
+      "url": "https://play.google.com/store/search?q=SamWatch+Simple+Sigma+II&c=apps",
+      "reason": "no-image"
+    },
+    {
+      "key": "title:sh082 watch face, wearos watch",
+      "title": "SH082 Watch Face, WearOS watch",
+      "confidence": "strong",
+      "linkType": "search",
+      "url": "https://play.google.com/store/search?q=SH082+Watch+Face%2C+WearOS+watch&c=apps",
+      "reason": "no-image"
+    },
+    {
+      "key": "title:samwatch digital seth 2023",
+      "title": "SamWatch Digital Seth 2023",
+      "confidence": "strong",
+      "linkType": "search",
+      "url": "https://play.google.com/store/search?q=SamWatch+Digital+Seth+2023&c=apps",
+      "reason": "no-image"
+    },
+    {
+      "key": "title:샘워치 gostop jan renewal",
+      "title": "샘워치 GoStop Jan Renewal",
+      "confidence": "strong",
+      "linkType": "search",
+      "url": "https://play.google.com/store/search?q=%EC%83%98%EC%9B%8C%EC%B9%98+GoStop+Jan+Renewal&c=apps",
+      "reason": "no-image"
+    },
+    {
+      "key": "title:classic analog watchface wear",
+      "title": "Classic Analog Watchface Wear",
+      "confidence": "strong",
+      "linkType": "search",
+      "url": "https://play.google.com/store/search?q=Classic+Analog+Watchface+Wear&c=apps",
+      "reason": "no-image"
+    },
+    {
+      "key": "title:sh080 saat yüzü",
+      "title": "SH080 Saat Yüzü",
+      "confidence": "strong",
+      "linkType": "search",
+      "url": "https://play.google.com/store/search?q=SH080+Saat+Y%C3%BCz%C3%BC&c=apps",
+      "reason": "no-image"
+    },
+    {
+      "key": "title:samwatch simple analog 35",
+      "title": "SamWatch Simple Analog 35",
+      "confidence": "strong",
+      "linkType": "search",
+      "url": "https://play.google.com/store/search?q=SamWatch+Simple+Analog+35&c=apps",
+      "reason": "no-image"
+    },
+    {
+      "key": "title:nighty hybrid 04 - watch face",
+      "title": "Nighty Hybrid 04 - watch face",
+      "confidence": "strong",
+      "linkType": "search",
+      "url": "https://play.google.com/store/search?q=Nighty+Hybrid+04+-+watch+face&c=apps",
+      "reason": "no-image"
+    },
+    {
+      "key": "title:nighty digital 18 - watch face",
+      "title": "Nighty Digital 18 - watch face",
+      "confidence": "strong",
+      "linkType": "search",
+      "url": "https://play.google.com/store/search?q=Nighty+Digital+18+-+watch+face&c=apps",
+      "reason": "no-image"
+    },
+    {
+      "key": "title:samwatch ad wosret 2023",
+      "title": "SamWatch AD Wosret 2023",
+      "confidence": "strong",
+      "linkType": "search",
+      "url": "https://play.google.com/store/search?q=SamWatch+AD+Wosret+2023&c=apps",
+      "reason": "no-image"
+    },
+    {
+      "key": "title:cc milky way watch face",
+      "title": "CC Milky Way Watch Face",
+      "confidence": "strong",
+      "linkType": "search",
+      "url": "https://play.google.com/store/search?q=CC+Milky+Way+Watch+Face&c=apps",
+      "reason": "no-image"
+    },
+    {
+      "key": "title:samwatch simple analog 4 2023",
+      "title": "SamWatch Simple Analog 4 2023",
+      "confidence": "strong",
+      "linkType": "search",
+      "url": "https://play.google.com/store/search?q=SamWatch+Simple+Analog+4+2023&c=apps",
+      "reason": "no-image"
+    },
+    {
+      "key": "title:samwatch digital psi 2023",
+      "title": "SamWatch Digital Psi 2023",
+      "confidence": "strong",
+      "linkType": "search",
+      "url": "https://play.google.com/store/search?q=SamWatch+Digital+Psi+2023&c=apps",
+      "reason": "no-image"
+    },
+    {
+      "key": "title:sh075 saat yüzü",
+      "title": "SH075 Saat Yüzü",
+      "confidence": "strong",
+      "linkType": "search",
+      "url": "https://play.google.com/store/search?q=SH075+Saat+Y%C3%BCz%C3%BC&c=apps",
+      "reason": "no-image"
+    },
+    {
+      "key": "title:samwatch sign alpha 2023",
+      "title": "SamWatch SIGN Alpha 2023",
+      "confidence": "strong",
+      "linkType": "search",
+      "url": "https://play.google.com/store/search?q=SamWatch+SIGN+Alpha+2023&c=apps",
+      "reason": "no-image"
+    },
+    {
+      "key": "title:samwatch digital rhea 2022",
+      "title": "SamWatch Digital Rhea 2022",
+      "confidence": "strong",
+      "linkType": "search",
+      "url": "https://play.google.com/store/search?q=SamWatch+Digital+Rhea+2022&c=apps",
+      "reason": "no-image"
+    },
+    {
+      "key": "title:game map radar watch face",
+      "title": "Game Map Radar Watch Face",
+      "confidence": "strong",
+      "linkType": "search",
+      "url": "https://play.google.com/store/search?q=Game+Map+Radar+Watch+Face&c=apps",
+      "reason": "no-image"
+    },
+    {
+      "key": "title:samwatch simple g 2023",
+      "title": "SamWatch Simple G 2023",
+      "confidence": "strong",
+      "linkType": "search",
+      "url": "https://play.google.com/store/search?q=SamWatch+Simple+G+2023&c=apps",
+      "reason": "no-image"
+    },
+    {
+      "key": "title:samwatch digital thout",
+      "title": "SamWatch Digital Thout",
+      "confidence": "strong",
+      "linkType": "search",
+      "url": "https://play.google.com/store/search?q=SamWatch+Digital+Thout&c=apps",
+      "reason": "no-image"
+    },
+    {
+      "key": "title:samwatch ad j 2023",
+      "title": "SamWatch AD J 2023",
+      "confidence": "strong",
+      "linkType": "search",
+      "url": "https://play.google.com/store/search?q=SamWatch+AD+J+2023&c=apps",
+      "reason": "no-image"
+    },
+    {
+      "key": "title:samwatch analog ii",
+      "title": "SamWatch Analog II",
+      "confidence": "strong",
+      "linkType": "search",
+      "url": "https://play.google.com/store/search?q=SamWatch+Analog+II&c=apps",
+      "reason": "no-image"
+    },
+    {
+      "key": "title:samwatch sign z 2023",
+      "title": "SamWatch SIGN Z 2023",
+      "confidence": "strong",
+      "linkType": "search",
+      "url": "https://play.google.com/store/search?q=SamWatch+SIGN+Z+2023&c=apps",
+      "reason": "no-image"
+    },
+    {
+      "key": "title:samwatch simple analog 38",
+      "title": "SamWatch Simple Analog 38",
+      "confidence": "strong",
+      "linkType": "search",
+      "url": "https://play.google.com/store/search?q=SamWatch+Simple+Analog+38&c=apps",
+      "reason": "no-image"
+    },
+    {
+      "key": "title:sh032 watch face, halloween",
+      "title": "SH032 Watch Face, Halloween",
+      "confidence": "strong",
+      "linkType": "search",
+      "url": "https://play.google.com/store/search?q=SH032+Watch+Face%2C+Halloween&c=apps",
+      "reason": "no-image"
+    },
+    {
+      "key": "title:futorum h5 digital watch face",
+      "title": "Futorum H5 Digital watch face",
+      "confidence": "strong",
+      "linkType": "search",
+      "url": "https://play.google.com/store/search?q=Futorum+H5+Digital+watch+face&c=apps",
+      "reason": "no-image"
+    },
+    {
+      "key": "title:samwatch fit i 2021",
+      "title": "SamWatch FIT I 2021",
+      "confidence": "strong",
+      "linkType": "search",
+      "url": "https://play.google.com/store/search?q=SamWatch+FIT+I+2021&c=apps",
+      "reason": "no-image"
+    },
+    {
+      "key": "title:samwatch pointcolor 2023",
+      "title": "SamWatch PointColor 2023",
+      "confidence": "strong",
+      "linkType": "search",
+      "url": "https://play.google.com/store/search?q=SamWatch+PointColor+2023&c=apps",
+      "reason": "no-image"
+    },
+    {
+      "key": "title:samwatch big a",
+      "title": "SamWatch Big A",
+      "confidence": "strong",
+      "linkType": "search",
+      "url": "https://play.google.com/store/search?q=SamWatch+Big+A&c=apps",
+      "reason": "no-image"
+    },
+    {
+      "key": "title:samwatch digital shu 2023",
+      "title": "SamWatch Digital Shu 2023",
+      "confidence": "strong",
+      "linkType": "search",
+      "url": "https://play.google.com/store/search?q=SamWatch+Digital+Shu+2023&c=apps",
+      "reason": "no-image"
+    },
+    {
+      "key": "title:sh022 saat yüzü",
+      "title": "SH022 Saat Yüzü",
+      "confidence": "strong",
+      "linkType": "search",
+      "url": "https://play.google.com/store/search?q=SH022+Saat+Y%C3%BCz%C3%BC&c=apps",
+      "reason": "no-image"
+    },
+    {
+      "key": "title:samwatch scenery 2023 india",
+      "title": "SamWatch Scenery 2023 India",
+      "confidence": "strong",
+      "linkType": "search",
+      "url": "https://play.google.com/store/search?q=SamWatch+Scenery+2023+India&c=apps",
+      "reason": "no-image"
+    },
+    {
+      "key": "title:tenight - watch face",
+      "title": "Tenight - watch face",
+      "confidence": "strong",
+      "linkType": "search",
+      "url": "https://play.google.com/store/search?q=Tenight+-+watch+face&c=apps",
+      "reason": "no-image"
+    },
+    {
+      "key": "title:night 28 - watch face",
+      "title": "Night 28 - watch face",
+      "confidence": "strong",
+      "linkType": "search",
+      "url": "https://play.google.com/store/search?q=Night+28+-+watch+face&c=apps",
+      "reason": "no-image"
+    },
+    {
+      "key": "title:samwatch scenery 2023 portugal",
+      "title": "SamWatch Scenery 2023 Portugal",
+      "confidence": "strong",
+      "linkType": "search",
+      "url": "https://play.google.com/store/search?q=SamWatch+Scenery+2023+Portugal&c=apps",
+      "reason": "no-image"
+    },
+    {
+      "key": "title:samwatch simple nu 2023",
+      "title": "SamWatch Simple Nu 2023",
+      "confidence": "strong",
+      "linkType": "search",
+      "url": "https://play.google.com/store/search?q=SamWatch+Simple+Nu+2023&c=apps",
+      "reason": "no-image"
+    },
+    {
+      "key": "title:samwatch analog neon 2023",
+      "title": "SamWatch Analog Neon 2023",
+      "confidence": "strong",
+      "linkType": "search",
+      "url": "https://play.google.com/store/search?q=SamWatch+Analog+Neon+2023&c=apps",
+      "reason": "no-image"
+    },
+    {
+      "key": "title:샘워치 simple analog 23 2023",
+      "title": "샘워치 Simple Analog 23 2023",
+      "confidence": "strong",
+      "linkType": "search",
+      "url": "https://play.google.com/store/search?q=%EC%83%98%EC%9B%8C%EC%B9%98+Simple+Analog+23+2023&c=apps",
+      "reason": "no-image"
+    },
+    {
+      "key": "title:samwatch pointcolor 36",
+      "title": "SamWatch PointColor 36",
+      "confidence": "strong",
+      "linkType": "search",
+      "url": "https://play.google.com/store/search?q=SamWatch+PointColor+36&c=apps",
+      "reason": "no-image"
+    },
+    {
+      "key": "title:samwatch ad khonsu",
+      "title": "SamWatch AD Khonsu",
+      "confidence": "strong",
+      "linkType": "search",
+      "url": "https://play.google.com/store/search?q=SamWatch+AD+Khonsu&c=apps",
+      "reason": "no-image"
+    },
+    {
+      "key": "title:samwatch simple analog 25",
+      "title": "SamWatch Simple Analog 25",
+      "confidence": "strong",
+      "linkType": "search",
+      "url": "https://play.google.com/store/search?q=SamWatch+Simple+Analog+25&c=apps",
+      "reason": "no-image"
+    },
+    {
+      "key": "title:key038 digital watch face",
+      "title": "Key038 Digital Watch Face",
+      "confidence": "strong",
+      "linkType": "search",
+      "url": "https://play.google.com/store/search?q=Key038+Digital+Watch+Face&c=apps",
+      "reason": "no-image"
+    },
+    {
+      "key": "title:key036 digital watch face",
+      "title": "Key036 Digital Watch Face",
+      "confidence": "strong",
+      "linkType": "search",
+      "url": "https://play.google.com/store/search?q=Key036+Digital+Watch+Face&c=apps",
+      "reason": "no-image"
+    },
+    {
+      "key": "title:flw020 digital watch face",
+      "title": "FLW020 Digital Watch Face",
+      "confidence": "strong",
+      "linkType": "search",
+      "url": "https://play.google.com/store/search?q=FLW020+Digital+Watch+Face&c=apps",
+      "reason": "no-image"
+    },
+    {
+      "key": "title:boroi027 watchface",
+      "title": "BOROI027 Watchface",
+      "confidence": "strong",
+      "linkType": "search",
+      "url": "https://play.google.com/store/search?q=BOROI027+Watchface&c=apps",
+      "reason": "no-image"
+    },
+    {
+      "key": "title:celest5431 diver watch",
+      "title": "CELEST5431 Diver Watch",
+      "confidence": "strong",
+      "linkType": "search",
+      "url": "https://play.google.com/store/search?q=CELEST5431+Diver+Watch&c=apps",
+      "reason": "no-image"
+    },
+    {
+      "key": "title:celest2100 minimalist watch",
+      "title": "CELEST2100 Minimalist Watch",
+      "confidence": "strong",
+      "linkType": "search",
+      "url": "https://play.google.com/store/search?q=CELEST2100+Minimalist+Watch&c=apps",
+      "reason": "no-image"
+    },
+    {
+      "key": "title:샘워치 big b",
+      "title": "샘워치 Big B",
+      "confidence": "strong",
+      "linkType": "search",
+      "url": "https://play.google.com/store/search?q=%EC%83%98%EC%9B%8C%EC%B9%98+Big+B&c=apps",
+      "reason": "no-image"
+    },
+    {
+      "key": "title:samwatch ad min 2022",
+      "title": "SamWatch AD Min 2022",
+      "confidence": "strong",
+      "linkType": "search",
+      "url": "https://play.google.com/store/search?q=SamWatch+AD+Min+2022&c=apps",
+      "reason": "no-image"
+    },
+    {
+      "key": "title:samwatch simple analog 33",
+      "title": "SamWatch Simple Analog 33",
+      "confidence": "strong",
+      "linkType": "search",
+      "url": "https://play.google.com/store/search?q=SamWatch+Simple+Analog+33&c=apps",
+      "reason": "no-image"
+    },
+    {
+      "key": "title:samwatch digital anubis",
+      "title": "SamWatch Digital Anubis",
+      "confidence": "strong",
+      "linkType": "search",
+      "url": "https://play.google.com/store/search?q=SamWatch+Digital+Anubis&c=apps",
+      "reason": "no-image"
+    },
+    {
+      "key": "title:samwatch simple m 2",
+      "title": "SamWatch Simple M 2",
+      "confidence": "strong",
+      "linkType": "search",
+      "url": "https://play.google.com/store/search?q=SamWatch+Simple+M+2&c=apps",
+      "reason": "no-image"
+    },
+    {
+      "key": "title:mj078 digital watch face",
+      "title": "MJ078 Digital Watch Face",
+      "confidence": "strong",
+      "linkType": "search",
+      "url": "https://play.google.com/store/search?q=MJ078+Digital+Watch+Face&c=apps",
+      "reason": "no-image"
+    },
+    {
+      "key": "title:samwatch ad p 2023",
+      "title": "SamWatch AD P 2023",
+      "confidence": "strong",
+      "linkType": "search",
+      "url": "https://play.google.com/store/search?q=SamWatch+AD+P+2023&c=apps",
+      "reason": "no-image"
+    },
+    {
+      "key": "title:samwatch sign y 2022",
+      "title": "SamWatch SIGN Y 2022",
+      "confidence": "strong",
+      "linkType": "search",
+      "url": "https://play.google.com/store/search?q=SamWatch+SIGN+Y+2022&c=apps",
+      "reason": "no-image"
+    },
+    {
+      "key": "title:samwatch simple xi",
+      "title": "SamWatch Simple Xi",
+      "confidence": "strong",
+      "linkType": "search",
+      "url": "https://play.google.com/store/search?q=SamWatch+Simple+Xi&c=apps",
+      "reason": "no-image"
+    },
+    {
+      "key": "title:samwatch military u",
+      "title": "SamWatch Military U",
+      "confidence": "strong",
+      "linkType": "search",
+      "url": "https://play.google.com/store/search?q=SamWatch+Military+U&c=apps",
+      "reason": "no-image"
+    },
+    {
+      "key": "title:samwatch digital amun 3",
+      "title": "SamWatch Digital Amun 3",
+      "confidence": "strong",
+      "linkType": "search",
+      "url": "https://play.google.com/store/search?q=SamWatch+Digital+Amun+3&c=apps",
+      "reason": "no-image"
+    },
+    {
+      "key": "title:샘워치 ad kronos 2023",
+      "title": "샘워치 AD Kronos 2023",
+      "confidence": "strong",
+      "linkType": "search",
+      "url": "https://play.google.com/store/search?q=%EC%83%98%EC%9B%8C%EC%B9%98+AD+Kronos+2023&c=apps",
+      "reason": "no-image"
+    },
+    {
+      "key": "title:samwatch simple e 2022",
+      "title": "SamWatch Simple E 2022",
+      "confidence": "strong",
+      "linkType": "search",
+      "url": "https://play.google.com/store/search?q=SamWatch+Simple+E+2022&c=apps",
+      "reason": "no-image"
+    },
+    {
+      "key": "title:samwatch digital b 2023",
+      "title": "SamWatch Digital B 2023",
+      "confidence": "strong",
+      "linkType": "search",
+      "url": "https://play.google.com/store/search?q=SamWatch+Digital+B+2023&c=apps",
+      "reason": "no-image"
+    },
+    {
+      "key": "title:samwatch digital rhea",
+      "title": "SamWatch Digital Rhea",
+      "confidence": "strong",
+      "linkType": "search",
+      "url": "https://play.google.com/store/search?q=SamWatch+Digital+Rhea&c=apps",
+      "reason": "no-image"
+    },
+    {
+      "key": "title:samwatch simple i 2023",
+      "title": "SamWatch Simple I 2023",
+      "confidence": "strong",
+      "linkType": "search",
+      "url": "https://play.google.com/store/search?q=SamWatch+Simple+I+2023&c=apps",
+      "reason": "no-image"
+    },
+    {
+      "key": "title:samwatch fit n 2022",
+      "title": "SamWatch FIT N 2022",
+      "confidence": "strong",
+      "linkType": "search",
+      "url": "https://play.google.com/store/search?q=SamWatch+FIT+N+2022&c=apps",
+      "reason": "no-image"
+    },
+    {
+      "key": "title:samwatch analog taweret",
+      "title": "SamWatch Analog Taweret",
+      "confidence": "strong",
+      "linkType": "search",
+      "url": "https://play.google.com/store/search?q=SamWatch+Analog+Taweret&c=apps",
+      "reason": "no-image"
+    },
+    {
+      "key": "title:sh023 saat yüzü",
+      "title": "SH023 Saat Yüzü",
+      "confidence": "strong",
+      "linkType": "search",
+      "url": "https://play.google.com/store/search?q=SH023+Saat+Y%C3%BCz%C3%BC&c=apps",
+      "reason": "no-image"
+    },
+    {
+      "key": "title:samwatch digital seth 2022",
+      "title": "SamWatch Digital Seth 2022",
+      "confidence": "strong",
+      "linkType": "search",
+      "url": "https://play.google.com/store/search?q=SamWatch+Digital+Seth+2022&c=apps",
+      "reason": "no-image"
+    },
+    {
+      "key": "title:samwatch military a 2023",
+      "title": "SamWatch Military A 2023",
+      "confidence": "strong",
+      "linkType": "search",
+      "url": "https://play.google.com/store/search?q=SamWatch+Military+A+2023&c=apps",
+      "reason": "no-image"
+    },
+    {
+      "key": "title:samwatch digital aglaea 2",
+      "title": "SamWatch Digital Aglaea 2",
+      "confidence": "strong",
+      "linkType": "search",
+      "url": "https://play.google.com/store/search?q=SamWatch+Digital+Aglaea+2&c=apps",
+      "reason": "no-image"
+    },
+    {
+      "key": "title:samwatch simple nu",
+      "title": "SamWatch Simple Nu",
+      "confidence": "strong",
+      "linkType": "search",
+      "url": "https://play.google.com/store/search?q=SamWatch+Simple+Nu&c=apps",
+      "reason": "no-image"
+    },
+    {
+      "key": "title:samwatch scenery 2022 uae",
+      "title": "SamWatch Scenery 2022 UAE",
+      "confidence": "strong",
+      "linkType": "search",
+      "url": "https://play.google.com/store/search?q=SamWatch+Scenery+2022+UAE&c=apps",
+      "reason": "no-image"
+    },
+    {
+      "key": "title:samwatch ad i 2022",
+      "title": "SamWatch AD I 2022",
+      "confidence": "strong",
+      "linkType": "search",
+      "url": "https://play.google.com/store/search?q=SamWatch+AD+I+2022&c=apps",
+      "reason": "no-image"
+    },
+    {
+      "key": "title:digital watch face key 002",
+      "title": "Digital Watch Face Key 002",
+      "confidence": "strong",
+      "linkType": "search",
+      "url": "https://play.google.com/store/search?q=Digital+Watch+Face+Key+002&c=apps",
+      "reason": "no-image"
+    },
+    {
+      "key": "title:ia87 digital watchface",
+      "title": "IA87 Digital Watchface",
+      "confidence": "strong",
+      "linkType": "search",
+      "url": "https://play.google.com/store/search?q=IA87+Digital+Watchface&c=apps",
+      "reason": "no-image"
+    },
+    {
+      "key": "title:samwatch d pygmalion 2022",
+      "title": "SamWatch D Pygmalion 2022",
+      "confidence": "strong",
+      "linkType": "search",
+      "url": "https://play.google.com/store/search?q=SamWatch+D+Pygmalion+2022&c=apps",
+      "reason": "no-image"
+    },
+    {
+      "key": "title:samwatch simple analog 9 2023",
+      "title": "SamWatch Simple Analog 9 2023",
+      "confidence": "strong",
+      "linkType": "search",
+      "url": "https://play.google.com/store/search?q=SamWatch+Simple+Analog+9+2023&c=apps",
+      "reason": "no-image"
+    },
+    {
+      "key": "title:nighty digital 02 - watch face",
+      "title": "Nighty Digital 02 - watch face",
+      "confidence": "strong",
+      "linkType": "search",
+      "url": "https://play.google.com/store/search?q=Nighty+Digital+02+-+watch+face&c=apps",
+      "reason": "no-image"
+    },
+    {
+      "key": "title:samwatch ad iota 2023",
+      "title": "SamWatch AD Iota 2023",
+      "confidence": "strong",
+      "linkType": "search",
+      "url": "https://play.google.com/store/search?q=SamWatch+AD+Iota+2023&c=apps",
+      "reason": "no-image"
+    },
+    {
+      "key": "title:samwatch analog g 2021",
+      "title": "SamWatch Analog G 2021",
+      "confidence": "strong",
+      "linkType": "search",
+      "url": "https://play.google.com/store/search?q=SamWatch+Analog+G+2021&c=apps",
+      "reason": "no-image"
+    },
+    {
+      "key": "title:samwatch max 8",
+      "title": "SamWatch Max 8",
+      "confidence": "strong",
+      "linkType": "search",
+      "url": "https://play.google.com/store/search?q=SamWatch+Max+8&c=apps",
+      "reason": "no-image"
+    },
+    {
+      "key": "title:samwatch digital tenth 3",
+      "title": "SamWatch Digital Tenth 3",
+      "confidence": "strong",
+      "linkType": "search",
+      "url": "https://play.google.com/store/search?q=SamWatch+Digital+Tenth+3&c=apps",
+      "reason": "no-image"
+    },
+    {
+      "key": "title:samwatch max 2 2022",
+      "title": "SamWatch Max 2 2022",
+      "confidence": "strong",
+      "linkType": "search",
+      "url": "https://play.google.com/store/search?q=SamWatch+Max+2+2022&c=apps",
+      "reason": "no-image"
+    },
+    {
+      "key": "title:samwatch analog thoth",
+      "title": "SamWatch Analog Thoth",
+      "confidence": "strong",
+      "linkType": "search",
+      "url": "https://play.google.com/store/search?q=SamWatch+Analog+Thoth&c=apps",
+      "reason": "no-image"
+    },
+    {
+      "key": "title:samwatch analog tau 2023",
+      "title": "SamWatch Analog Tau 2023",
+      "confidence": "strong",
+      "linkType": "search",
+      "url": "https://play.google.com/store/search?q=SamWatch+Analog+Tau+2023&c=apps",
+      "reason": "no-image"
+    },
+    {
+      "key": "title:samwatch simple analog 32",
+      "title": "SamWatch Simple Analog 32",
+      "confidence": "strong",
+      "linkType": "search",
+      "url": "https://play.google.com/store/search?q=SamWatch+Simple+Analog+32&c=apps",
+      "reason": "no-image"
+    },
+    {
+      "key": "title:samwatch matte black 2022",
+      "title": "SamWatch Matte Black 2022",
+      "confidence": "strong",
+      "linkType": "search",
+      "url": "https://play.google.com/store/search?q=SamWatch+Matte+Black+2022&c=apps",
+      "reason": "no-image"
+    },
+    {
+      "key": "title:samwatch pointcolor 6 2022",
+      "title": "SamWatch PointColor 6 2022",
+      "confidence": "strong",
+      "linkType": "search",
+      "url": "https://play.google.com/store/search?q=SamWatch+PointColor+6+2022&c=apps",
+      "reason": "no-image"
+    },
+    {
+      "key": "title:samwatch ad seshat",
+      "title": "SamWatch AD Seshat",
+      "confidence": "strong",
+      "linkType": "search",
+      "url": "https://play.google.com/store/search?q=SamWatch+AD+Seshat&c=apps",
+      "reason": "no-image"
+    },
+    {
+      "key": "title:futorum h3 digital watch face",
+      "title": "Futorum H3 Digital watch face",
+      "confidence": "strong",
+      "linkType": "search",
+      "url": "https://play.google.com/store/search?q=Futorum+H3+Digital+watch+face&c=apps",
+      "reason": "no-image"
+    },
+    {
+      "key": "title:samwatch digital shu 4 b",
+      "title": "SamWatch Digital Shu 4 B",
+      "confidence": "strong",
+      "linkType": "search",
+      "url": "https://play.google.com/store/search?q=SamWatch+Digital+Shu+4+B&c=apps",
+      "reason": "no-image"
+    },
+    {
+      "key": "title:samwatch fit e",
+      "title": "SamWatch FIT E",
+      "confidence": "strong",
+      "linkType": "search",
+      "url": "https://play.google.com/store/search?q=SamWatch+FIT+E&c=apps",
+      "reason": "no-image"
+    },
+    {
+      "key": "title:futorum h1 digital watch face",
+      "title": "Futorum H1 Digital watch face",
+      "confidence": "strong",
+      "linkType": "search",
+      "url": "https://play.google.com/store/search?q=Futorum+H1+Digital+watch+face&c=apps",
+      "reason": "no-image"
+    },
+    {
+      "key": "title:celest1730 analog watch",
+      "title": "CELEST1730 Analog Watch",
+      "confidence": "strong",
+      "linkType": "search",
+      "url": "https://play.google.com/store/search?q=CELEST1730+Analog+Watch&c=apps",
+      "reason": "no-image"
+    },
+    {
+      "key": "title:sh004 saat yüzü",
+      "title": "SH004 Saat Yüzü",
+      "confidence": "strong",
+      "linkType": "search",
+      "url": "https://play.google.com/store/search?q=SH004+Saat+Y%C3%BCz%C3%BC&c=apps",
+      "reason": "no-image"
+    },
+    {
+      "key": "title:futorum h13 digital watch face",
+      "title": "Futorum H13 Digital watch face",
+      "confidence": "strong",
+      "linkType": "search",
+      "url": "https://play.google.com/store/search?q=Futorum+H13+Digital+watch+face&c=apps",
+      "reason": "no-image"
+    },
+    {
+      "key": "title:futorum turbo animated",
+      "title": "Futorum TURBO Animated",
+      "confidence": "strong",
+      "linkType": "search",
+      "url": "https://play.google.com/store/search?q=Futorum+TURBO+Animated&c=apps",
+      "reason": "no-image"
+    },
+    {
+      "key": "title:futorum h11 digital watch face",
+      "title": "Futorum H11 Digital watch face",
+      "confidence": "strong",
+      "linkType": "search",
+      "url": "https://play.google.com/store/search?q=Futorum+H11+Digital+watch+face&c=apps",
+      "reason": "no-image"
+    },
+    {
+      "key": "title:futorum h17 hybrid watch face",
+      "title": "Futorum H17 Hybrid watch face",
+      "confidence": "strong",
+      "linkType": "search",
+      "url": "https://play.google.com/store/search?q=Futorum+H17+Hybrid+watch+face&c=apps",
+      "reason": "no-image"
+    },
+    {
+      "key": "title:neon style watch face",
+      "title": "NEON Style Watch Face",
+      "confidence": "strong",
+      "linkType": "search",
+      "url": "https://play.google.com/store/search?q=NEON+Style+Watch+Face&c=apps",
+      "reason": "no-image"
+    },
+    {
+      "key": "title:futorum h15 digital watch face",
+      "title": "Futorum H15 Digital watch face",
+      "confidence": "strong",
+      "linkType": "search",
+      "url": "https://play.google.com/store/search?q=Futorum+H15+Digital+watch+face&c=apps",
+      "reason": "no-image"
+    },
+    {
+      "key": "title:animated stars watch face",
+      "title": "Animated Stars Watch Face",
+      "confidence": "strong",
+      "linkType": "search",
+      "url": "https://play.google.com/store/search?q=Animated+Stars+Watch+Face&c=apps",
+      "reason": "no-image"
+    },
+    {
+      "key": "title:samwatch scenery 2023 kr dokdo",
+      "title": "SamWatch Scenery 2023 KR Dokdo",
+      "confidence": "strong",
+      "linkType": "search",
+      "url": "https://play.google.com/store/search?q=SamWatch+Scenery+2023+KR+Dokdo&c=apps",
+      "reason": "no-image"
+    }
+  ]
+}

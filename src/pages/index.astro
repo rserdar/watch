@@ -1,0 +1,76 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Hero from '../components/Hero.astro';
+import GalleryControls from '../components/GalleryControls.astro';
+import CardTemplate from '../components/CardTemplate.astro';
+import DetailDialog from '../components/DetailDialog.astro';
+import data from '../data/temalar.json';
+import archivedData from '../data/adaya-veda-edenler.json';
+
+const inlineData = JSON.stringify({ ...data, archived: archivedData.faces })
+  .replaceAll('<', '\\u003c')
+  .replaceAll('>', '\\u003e')
+  .replaceAll('&', '\\u0026');
+---
+
+<Layout title="Saat Tema Galerisi">
+  <Hero
+    total={data.meta.total}
+    direct={data.meta.direct}
+    apps={data.meta.apps}
+    archived={archivedData.meta.total}
+  />
+
+  <main class="mx-auto w-[min(calc(100%-2rem),1260px)]">
+    <GalleryControls />
+
+    <p id="data-note" class="mt-[0.55rem] mb-[0.95rem] text-[0.74rem] text-muted">
+      Aktif listedeki tüm temalar gerçek WebP görselleri ve doğrudan Google Play bağlantılarıyla gösterilir; kaldırılan veya görselsiz kayıtlar “Adaya veda edenler” sekmesinde arşivlenir.
+    </p>
+
+    <section
+      id="grid"
+      aria-label="Saat temaları"
+      class="grid grid-cols-2 items-stretch gap-[0.65rem] min-[600px]:grid-cols-3 min-[600px]:gap-[0.9rem] min-[800px]:grid-cols-4 min-[1050px]:grid-cols-5 min-[1290px]:grid-cols-6"
+    ></section>
+
+    <div
+      id="empty"
+      hidden
+      class="rounded-[0.8rem] border border-dashed border-edge px-4 py-8 text-center text-muted"
+    >
+      <h2 class="text-[1.1rem] font-semibold text-ink">Kayıt bulunamadı</h2>
+      <p id="empty-text" class="mt-2 text-sm"></p>
+    </div>
+
+    <div class="py-[1.1rem] text-center">
+      <button
+        type="button"
+        id="more"
+        hidden
+        class="inline-grid min-h-[44px] min-w-[180px] place-items-center rounded-[0.6rem] border border-edge bg-panel px-[0.85rem] py-[0.7rem] text-[0.8rem] font-bold text-ink transition-colors hover:border-accent/60"
+      >
+        24 tema daha göster
+      </button>
+    </div>
+
+    <noscript>
+      <p class="py-4 text-sm text-muted">
+        Temaları görüntülemek için JavaScript’i etkinleştir.
+      </p>
+    </noscript>
+  </main>
+
+  <footer class="mx-auto w-[min(calc(100%-2rem),1260px)] pb-[1.2rem] text-[0.7rem] text-muted">
+    Saat Tema Galerisi
+    <span class="block">Özel çalışma kopyası · Takeout’tan aktarıldı</span>
+  </footer>
+
+  <DetailDialog />
+  <CardTemplate />
+
+  <script type="application/json" id="gallery-data" is:inline set:html={inlineData} />
+  <script>
+    import '../scripts/gallery';
+  </script>
+</Layout>

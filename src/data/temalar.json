@@ -1,0 +1,3339 @@
+{
+  "faces": [
+    {
+      "key": "com.watchfacestudio.per023pro",
+      "title": "PER23 Digital Watch Face",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.per023pro",
+      "thumb": "thumbs/com.watchfacestudio.per023pro.webp"
+    },
+    {
+      "key": "com.watchfacestudio.jjhybrid005",
+      "title": "JJ-Hybrid005 Watch Face",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.jjhybrid005",
+      "thumb": "thumbs/com.watchfacestudio.jjhybrid005.webp"
+    },
+    {
+      "key": "ae.A.AE9",
+      "title": "ACRONIUM Hybrid Watch AE9",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=ae.A.AE9",
+      "thumb": "thumbs/ae.A.AE9.webp"
+    },
+    {
+      "key": "com.tmzvisionary.tactical.hud",
+      "title": "TMZ Tactical HUD Watch Face",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.tmzvisionary.tactical.hud",
+      "thumb": "thumbs/com.tmzvisionary.tactical.hud.webp"
+    },
+    {
+      "key": "ae.A.AE8",
+      "title": "Tactical Watch Digital AE8",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=ae.A.AE8",
+      "thumb": "thumbs/ae.A.AE8.webp"
+    },
+    {
+      "key": "com.sagehuz.a089_glitch_animated",
+      "title": "A089 Glitch Animated WatchFace",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.sagehuz.a089_glitch_animated",
+      "thumb": "thumbs/com.sagehuz.a089_glitch_animated.webp"
+    },
+    {
+      "key": "com.watchfacestudio.hmk_digi_364",
+      "title": "HMKWatch Digital 364",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.hmk_digi_364",
+      "thumb": "thumbs/com.watchfacestudio.hmk_digi_364.webp"
+    },
+    {
+      "key": "com.gw.signature5",
+      "title": "Hybrid Signature 5",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.gw.signature5",
+      "thumb": "thumbs/com.gw.signature5.webp"
+    },
+    {
+      "key": "com.watchfacestudio.db060vortexsportyhybrid",
+      "title": "DB060 Vortex Sporty Hybrid",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.db060vortexsportyhybrid",
+      "thumb": "thumbs/com.watchfacestudio.db060vortexsportyhybrid.webp"
+    },
+    {
+      "key": "com.gphoenix.towerdefensewearos",
+      "title": "Tower Defense for Wear OS",
+      "confidence": "app",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.gphoenix.towerdefensewearos",
+      "thumb": "thumbs/com.gphoenix.towerdefensewearos.webp"
+    },
+    {
+      "key": "com.hanswatch.aureluxgems",
+      "title": "HANSWATCH Aurelux Gems Royale",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.hanswatch.aureluxgems",
+      "thumb": "thumbs/com.hanswatch.aureluxgems.webp"
+    },
+    {
+      "key": "com.hanswatch.metallurg",
+      "title": "HANSWATCH Metallurg",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.hanswatch.metallurg",
+      "thumb": "thumbs/com.hanswatch.metallurg.webp"
+    },
+    {
+      "key": "com.hanswatch.winterbloom",
+      "title": "HANSWATCH Winter Bloom",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.hanswatch.winterbloom",
+      "thumb": "thumbs/com.hanswatch.winterbloom.webp"
+    },
+    {
+      "key": "com.hanswatch.regalux",
+      "title": "HANSWATCH Regalux",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.hanswatch.regalux",
+      "thumb": "thumbs/com.hanswatch.regalux.webp"
+    },
+    {
+      "key": "com.hanswatch.luminx",
+      "title": "HANSWATCH Luminx",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.hanswatch.luminx",
+      "thumb": "thumbs/com.hanswatch.luminx.webp"
+    },
+    {
+      "key": "com.hanswatch.strux",
+      "title": "HANSWATCH Strux",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.hanswatch.strux",
+      "thumb": "thumbs/com.hanswatch.strux.webp"
+    },
+    {
+      "key": "com.hanswatch.cloudmastermki",
+      "title": "HANSWATCH Cloudmaster MK I",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.hanswatch.cloudmastermki",
+      "thumb": "thumbs/com.hanswatch.cloudmastermki.webp"
+    },
+    {
+      "key": "com.hanswatch.terramaster",
+      "title": "HANSWATCH Terramaster",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.hanswatch.terramaster",
+      "thumb": "thumbs/com.hanswatch.terramaster.webp"
+    },
+    {
+      "key": "com.genzync.petcat",
+      "title": "Pet Cat Watch Face",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.genzync.petcat",
+      "thumb": "thumbs/com.genzync.petcat.webp"
+    },
+    {
+      "key": "com.gphoenix.accent",
+      "title": "Minimalist Accent Watch Face",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.gphoenix.accent",
+      "thumb": "thumbs/com.gphoenix.accent.webp"
+    },
+    {
+      "key": "com.pixiewacche.nightrider",
+      "title": "Night Ride Wear OS",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.pixiewacche.nightrider",
+      "thumb": "thumbs/com.pixiewacche.nightrider.webp"
+    },
+    {
+      "key": "com.gphoenix.ivorymajesty",
+      "title": "Ivory Majesty Watch Face",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.gphoenix.ivorymajesty",
+      "thumb": "thumbs/com.gphoenix.ivorymajesty.webp"
+    },
+    {
+      "key": "com.pixiewacche.pixelvibe",
+      "title": "Pixel Vibe Watch Face: Retro",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.pixiewacche.pixelvibe",
+      "thumb": "thumbs/com.pixiewacche.pixelvibe.webp"
+    },
+    {
+      "key": "com.gphoenix.axischrono",
+      "title": "Axis Chrono Watch Face",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.gphoenix.axischrono",
+      "thumb": "thumbs/com.gphoenix.axischrono.webp"
+    },
+    {
+      "key": "com.watchfacestudio.ml2u270",
+      "title": "ML2U 270 Flower Watch Face",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.ml2u270",
+      "thumb": "thumbs/com.watchfacestudio.ml2u270.webp"
+    },
+    {
+      "key": "com.watchfacestudio.ml202",
+      "title": "ML2U 202 Watch Face",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.ml202",
+      "thumb": "thumbs/com.watchfacestudio.ml202.webp"
+    },
+    {
+      "key": "com.watchfacestudio.ml506",
+      "title": "ML2U 506 Watch Face",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.ml506",
+      "thumb": "thumbs/com.watchfacestudio.ml506.webp"
+    },
+    {
+      "key": "com.watchfacestudio.ml2u319",
+      "title": "ML2U 319 Watch Face",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.ml2u319",
+      "thumb": "thumbs/com.watchfacestudio.ml2u319.webp"
+    },
+    {
+      "key": "com.watchfacestudio.ml2u220",
+      "title": "ML2U 220 Watch Face",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.ml2u220",
+      "thumb": "thumbs/com.watchfacestudio.ml2u220.webp"
+    },
+    {
+      "key": "com.watchfacestudio.ml2u140",
+      "title": "ML2U 140 Watch Face",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.ml2u140",
+      "thumb": "thumbs/com.watchfacestudio.ml2u140.webp"
+    },
+    {
+      "key": "com.watchfacestudio.ml110",
+      "title": "ML2U 110 Watch Face",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.ml110",
+      "thumb": "thumbs/com.watchfacestudio.ml110.webp"
+    },
+    {
+      "key": "com.watchfacestudio.ml2u276",
+      "title": "ML2U 276 Watch Face",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.ml2u276",
+      "thumb": "thumbs/com.watchfacestudio.ml2u276.webp"
+    },
+    {
+      "key": "com.watchfacestudio.ml2u350",
+      "title": "ML2U 350 Watch Face",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.ml2u350",
+      "thumb": "thumbs/com.watchfacestudio.ml2u350.webp"
+    },
+    {
+      "key": "com.watchfacestudio.ml2u355",
+      "title": "ML2U 355 Watch Face",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.ml2u355",
+      "thumb": "thumbs/com.watchfacestudio.ml2u355.webp"
+    },
+    {
+      "key": "com.watchfacestudio.ml2u375",
+      "title": "ML2U 375 Watch Face",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.ml2u375",
+      "thumb": "thumbs/com.watchfacestudio.ml2u375.webp"
+    },
+    {
+      "key": "com.watchfacestudio.ml2u322c",
+      "title": "ML2U 322c Watch Face",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.ml2u322c",
+      "thumb": "thumbs/com.watchfacestudio.ml2u322c.webp"
+    },
+    {
+      "key": "com.watchfacestudio.simplesnowman",
+      "title": "Simple Snowman Watch Face",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.simplesnowman",
+      "thumb": "thumbs/com.watchfacestudio.simplesnowman.webp"
+    },
+    {
+      "key": "com.watchfacestudio.samwatch_simple_analog_44",
+      "title": "SamWatch Simple Analog 44",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.samwatch_simple_analog_44",
+      "thumb": "thumbs/com.watchfacestudio.samwatch_simple_analog_44.webp"
+    },
+    {
+      "key": "com.watchfacestudio.fusion_27",
+      "title": "Fusion 27 - Hybrid Watch Face",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.fusion_27",
+      "thumb": "thumbs/com.watchfacestudio.fusion_27.webp"
+    },
+    {
+      "key": "com.watchfacestudio.keywf91",
+      "title": "Key WF91 Classic Watch Face",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.keywf91",
+      "thumb": "thumbs/com.watchfacestudio.keywf91.webp"
+    },
+    {
+      "key": "com.mikichblaz.digitalwatchmb425",
+      "title": "Digital Watch MB425",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.mikichblaz.digitalwatchmb425",
+      "thumb": "thumbs/com.mikichblaz.digitalwatchmb425.webp"
+    },
+    {
+      "key": "com.watchfacestudio.acro_double_simple_watch",
+      "title": "ACRO Double Simple Watchface",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.acro_double_simple_watch",
+      "thumb": "thumbs/com.watchfacestudio.acro_double_simple_watch.webp"
+    },
+    {
+      "key": "com.watchfacestudio.muertosfiesta",
+      "title": "Muertos Fiesta Neon Watch Face",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.muertosfiesta",
+      "thumb": "thumbs/com.watchfacestudio.muertosfiesta.webp"
+    },
+    {
+      "key": "com.inspirewatchface.iw18x",
+      "title": "HYBRID Workout IW18",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.inspirewatchface.iw18x",
+      "thumb": "thumbs/com.inspirewatchface.iw18x.webp"
+    },
+    {
+      "key": "com.sagehuz.a030_blue_death_screen",
+      "title": "Blue Screen Simulate WatchFace",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.sagehuz.a030_blue_death_screen",
+      "thumb": "thumbs/com.sagehuz.a030_blue_death_screen.webp"
+    },
+    {
+      "key": "com.watchfacestudio.celest5592",
+      "title": "CELEST5592 Retro Digital Watch",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.celest5592",
+      "thumb": "thumbs/com.watchfacestudio.celest5592.webp"
+    },
+    {
+      "key": "com.mikichblaz.hybridwatchmb420",
+      "title": "Hybrid Watch MB420",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.mikichblaz.hybridwatchmb420",
+      "thumb": "thumbs/com.mikichblaz.hybridwatchmb420.webp"
+    },
+    {
+      "key": "com.openspaceswf.dreamchecker",
+      "title": "Dream Checker Watch Face",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.openspaceswf.dreamchecker",
+      "thumb": "thumbs/com.openspaceswf.dreamchecker.webp"
+    },
+    {
+      "key": "com.sagehuz.a025_wins_95_style",
+      "title": "Retro 95 Style Watch Face",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.sagehuz.a025_wins_95_style",
+      "thumb": "thumbs/com.sagehuz.a025_wins_95_style.webp"
+    },
+    {
+      "key": "com.amoledwatchfaces.retro",
+      "title": "Retro Digital",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.amoledwatchfaces.retro",
+      "thumb": "thumbs/com.amoledwatchfaces.retro.webp"
+    },
+    {
+      "key": "com.watchfacestudio.vf01digital",
+      "title": "VF01 Digital Watch Face",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.vf01digital",
+      "thumb": "thumbs/com.watchfacestudio.vf01digital.webp"
+    },
+    {
+      "key": "com.sagehuz.pixel_digital_info",
+      "title": "Pixel Digital Info Watch Face",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.sagehuz.pixel_digital_info",
+      "thumb": "thumbs/com.sagehuz.pixel_digital_info.webp"
+    },
+    {
+      "key": "com.ninewatchface.nw115_kr",
+      "title": "NW115: Digital watch face",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.ninewatchface.nw115_kr",
+      "thumb": "thumbs/com.ninewatchface.nw115_kr.webp"
+    },
+    {
+      "key": "com.watchfacestudio.d16",
+      "title": "Digital Watchface D16",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.d16",
+      "thumb": "thumbs/com.watchfacestudio.d16.webp"
+    },
+    {
+      "key": "com.openspaceswf.dreamdial",
+      "title": "Dream Dial Watch Face",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.openspaceswf.dreamdial",
+      "thumb": "thumbs/com.openspaceswf.dreamdial.webp"
+    },
+    {
+      "key": "com.inspirewatchface.eco63",
+      "title": "Heritage Watch ECO63",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.inspirewatchface.eco63",
+      "thumb": "thumbs/com.inspirewatchface.eco63.webp"
+    },
+    {
+      "key": "com.inspirewatchface.iw17",
+      "title": "Imperial Luxury Analog IW17",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.inspirewatchface.iw17",
+      "thumb": "thumbs/com.inspirewatchface.iw17.webp"
+    },
+    {
+      "key": "com.watchfacestudio.samwatch_active_1",
+      "title": "SamWatch Active 1",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.samwatch_active_1",
+      "thumb": "thumbs/com.watchfacestudio.samwatch_active_1.webp"
+    },
+    {
+      "key": "com.watchfacestudio.cla025analogclassic",
+      "title": "CLA025 Analog Classic",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.cla025analogclassic",
+      "thumb": "thumbs/com.watchfacestudio.cla025analogclassic.webp"
+    },
+    {
+      "key": "com.watchfacestudio.pt15",
+      "title": "PT15 Hybrid Watch Face",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.pt15",
+      "thumb": "thumbs/com.watchfacestudio.pt15.webp"
+    },
+    {
+      "key": "com.inspirewatchface.iw16",
+      "title": "Bright Analog Master IW16",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.inspirewatchface.iw16",
+      "thumb": "thumbs/com.inspirewatchface.iw16.webp"
+    },
+    {
+      "key": "com.watchfacestudio.vgdigitalwatchfacecomic1",
+      "title": "Digital Watchface Comic 1",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.vgdigitalwatchfacecomic1",
+      "thumb": "thumbs/com.watchfacestudio.vgdigitalwatchfacecomic1.webp"
+    },
+    {
+      "key": "com.exdwatchface.fantastic_retro",
+      "title": "Fantastic: Retro Watch Face",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.exdwatchface.fantastic_retro",
+      "thumb": "thumbs/com.exdwatchface.fantastic_retro.webp"
+    },
+    {
+      "key": "com.watchfacestudio.hmk_digi_045",
+      "title": "HMKWatch Digital 045",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.hmk_digi_045",
+      "thumb": "thumbs/com.watchfacestudio.hmk_digi_045.webp"
+    },
+    {
+      "key": "com.watchfacestudio.dadam79",
+      "title": "DADAM79: Hybrid Watch Face",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.dadam79",
+      "thumb": "thumbs/com.watchfacestudio.dadam79.webp"
+    },
+    {
+      "key": "com.amoledwatchfaces.pulse2",
+      "title": "Pulse 2: Watch face",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.amoledwatchfaces.pulse2",
+      "thumb": "thumbs/com.amoledwatchfaces.pulse2.webp"
+    },
+    {
+      "key": "com.watchfacestudio.samwatch_simple_c_2025",
+      "title": "SamWatch Simple C 2025",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.samwatch_simple_c_2025",
+      "thumb": "thumbs/com.watchfacestudio.samwatch_simple_c_2025.webp"
+    },
+    {
+      "key": "com.pujie.wristwear.pujieblack",
+      "title": "Pujie Watch Faces - Wear OS 4-",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.pujie.wristwear.pujieblack",
+      "thumb": "thumbs/com.pujie.wristwear.pujieblack.webp"
+    },
+    {
+      "key": "com.grubel.grblnothingwatchface",
+      "title": "GRBL Nothing Watch Face",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.grubel.grblnothingwatchface",
+      "thumb": "thumbs/com.grubel.grblnothingwatchface.webp"
+    },
+    {
+      "key": "com.watchfacestudio.samwatch_infoblock_3_weather_2025",
+      "title": "SamWatch InfoBlock 3 WX 2025",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.samwatch_infoblock_3_weather_2025",
+      "thumb": "thumbs/com.watchfacestudio.samwatch_infoblock_3_weather_2025.webp"
+    },
+    {
+      "key": "ar.com.wfranck.isomine",
+      "title": "Isometric Watch Face",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=ar.com.wfranck.isomine",
+      "thumb": "thumbs/ar.com.wfranck.isomine.webp"
+    },
+    {
+      "key": "com.watchfacestudio.samwatch_pointcolor_43",
+      "title": "SamWatch PointColor 43",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.samwatch_pointcolor_43",
+      "thumb": "thumbs/com.watchfacestudio.samwatch_pointcolor_43.webp"
+    },
+    {
+      "key": "com.grubel.grblnothin2watchface",
+      "title": "GRBL Nothing 2 Watch Face",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.grubel.grblnothin2watchface",
+      "thumb": "thumbs/com.grubel.grblnothin2watchface.webp"
+    },
+    {
+      "key": "com.mikichblaz.ledpixelwatch",
+      "title": "Led Pixel Watch",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.mikichblaz.ledpixelwatch",
+      "thumb": "thumbs/com.mikichblaz.ledpixelwatch.webp"
+    },
+    {
+      "key": "com.watchfacestudio.acro_space_edtion",
+      "title": "Acro Space1 edtion Watchface",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.acro_space_edtion",
+      "thumb": "thumbs/com.watchfacestudio.acro_space_edtion.webp"
+    },
+    {
+      "key": "com.ninewatchface.nw105",
+      "title": "NW105: DIgital watch face",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.ninewatchface.nw105",
+      "thumb": "thumbs/com.ninewatchface.nw105.webp"
+    },
+    {
+      "key": "com.grbl.bars",
+      "title": "GRBL Bars Watchface",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.grbl.bars",
+      "thumb": "thumbs/com.grbl.bars.webp"
+    },
+    {
+      "key": "com.omgwatchfaces.minimalweatherwatchomg379",
+      "title": "Minimal Weather Watch OMG 379",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.omgwatchfaces.minimalweatherwatchomg379",
+      "thumb": "thumbs/com.omgwatchfaces.minimalweatherwatchomg379.webp"
+    },
+    {
+      "key": "com.watchfacestudio.samwatch_doodle_weather",
+      "title": "SamWatch Doodle Weather",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.samwatch_doodle_weather",
+      "thumb": "thumbs/com.watchfacestudio.samwatch_doodle_weather.webp"
+    },
+    {
+      "key": "com.watchfacestudio.dadam75",
+      "title": "DADAM75: Digital Watch Face",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.dadam75",
+      "thumb": "thumbs/com.watchfacestudio.dadam75.webp"
+    },
+    {
+      "key": "com.watchfacestudio.mj157",
+      "title": "MJ157 Bold Elegant Analog",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.mj157",
+      "thumb": "thumbs/com.watchfacestudio.mj157.webp"
+    },
+    {
+      "key": "com.watchfacestudio.PT001_classic",
+      "title": "PT01_Classic_Watch_Face",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.PT001_classic",
+      "thumb": "thumbs/com.watchfacestudio.PT001_classic.webp"
+    },
+    {
+      "key": "com.watchfacestudio.samwatch_dashboard_i",
+      "title": "SamWatch Dashboard I",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.samwatch_dashboard_i",
+      "thumb": "thumbs/com.watchfacestudio.samwatch_dashboard_i.webp"
+    },
+    {
+      "key": "com.watchfacestudio.ml2u234",
+      "title": "ML2U 234 Watch Face",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.ml2u234",
+      "thumb": "thumbs/com.watchfacestudio.ml2u234.webp"
+    },
+    {
+      "key": "com.p10trm.RUSH",
+      "title": "RUSH - Digital watch face",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.p10trm.RUSH",
+      "thumb": "thumbs/com.p10trm.RUSH.webp"
+    },
+    {
+      "key": "com.watchfacestudio.acro_31_luxury_gl1872",
+      "title": "ACRO 31 luxury GL1872 Watch",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.acro_31_luxury_gl1872",
+      "thumb": "thumbs/com.watchfacestudio.acro_31_luxury_gl1872.webp"
+    },
+    {
+      "key": "com.amoledwatchfaces.sprint",
+      "title": "Sprint Watch Face",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.amoledwatchfaces.sprint",
+      "thumb": "thumbs/com.amoledwatchfaces.sprint.webp"
+    },
+    {
+      "key": "com.omgwatchfaces.omg160weatherwatchface",
+      "title": "OMG 160 Weather Watch Face",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.omgwatchfaces.omg160weatherwatchface",
+      "thumb": "thumbs/com.omgwatchfaces.omg160weatherwatchface.webp"
+    },
+    {
+      "key": "com.watchfacestudio.hmk_Analog_264",
+      "title": "HMKWatch Analog 264",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.hmk_Analog_264",
+      "thumb": "thumbs/com.watchfacestudio.hmk_Analog_264.webp"
+    },
+    {
+      "key": "com.watchfacestudio.jwstudio_a_201",
+      "title": "JW201 jwstudio watchface",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.jwstudio_a_201",
+      "thumb": "thumbs/com.watchfacestudio.jwstudio_a_201.webp"
+    },
+    {
+      "key": "com.watchfacestudio.samwatch_simple_m_5",
+      "title": "SamWatch Simple M 5",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.samwatch_simple_m_5",
+      "thumb": "thumbs/com.watchfacestudio.samwatch_simple_m_5.webp"
+    },
+    {
+      "key": "com.exdwatchface.exd162_animal",
+      "title": "EXD162: Animal Face Time",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.exdwatchface.exd162_animal",
+      "thumb": "thumbs/com.exdwatchface.exd162_animal.webp"
+    },
+    {
+      "key": "com.watchfacestudio.acro_perfect_bw",
+      "title": "ACRO Perfect BW Watchface",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.acro_perfect_bw",
+      "thumb": "thumbs/com.watchfacestudio.acro_perfect_bw.webp"
+    },
+    {
+      "key": "fr.thema.wear.watch.minimaldigital",
+      "title": "Minimal Digital Watch Face",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=fr.thema.wear.watch.minimaldigital",
+      "thumb": "thumbs/fr.thema.wear.watch.minimaldigital.webp"
+    },
+    {
+      "key": "fr.thema.wear.watch.minimalanalog",
+      "title": "Minimal Analog Watch Face",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=fr.thema.wear.watch.minimalanalog",
+      "thumb": "thumbs/fr.thema.wear.watch.minimalanalog.webp"
+    },
+    {
+      "key": "com.watchfacestudio.ml2u240",
+      "title": "ML2U 240 Watch Face",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.ml2u240",
+      "thumb": "thumbs/com.watchfacestudio.ml2u240.webp"
+    },
+    {
+      "key": "com.amoledwatchfaces.mainGoals",
+      "title": "Main Goals Watch Face",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.amoledwatchfaces.mainGoals",
+      "thumb": "thumbs/com.amoledwatchfaces.mainGoals.webp"
+    },
+    {
+      "key": "com.watchfacestudio.uv",
+      "title": "UV Watch Face",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.uv",
+      "thumb": "thumbs/com.watchfacestudio.uv.webp"
+    },
+    {
+      "key": "com.watchfacestudio.awfterminal",
+      "title": "Terminal Watch face",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.awfterminal",
+      "thumb": "thumbs/com.watchfacestudio.awfterminal.webp"
+    },
+    {
+      "key": "com.watchfacestudio.mimix_round_digital",
+      "title": "MIMIX Bubble Digital Watchface",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.mimix_round_digital",
+      "thumb": "thumbs/com.watchfacestudio.mimix_round_digital.webp"
+    },
+    {
+      "key": "com.watchfacestudio.forisan_cts17",
+      "title": "Rolex Daytona Watch face",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.forisan_cts17",
+      "thumb": "thumbs/com.watchfacestudio.forisan_cts17.webp"
+    },
+    {
+      "key": "com.justwatch.digitron.watchface",
+      "title": "Digitron Watch Face",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.justwatch.digitron.watchface",
+      "thumb": "thumbs/com.justwatch.digitron.watchface.webp"
+    },
+    {
+      "key": "com.watchfacestudio.ml2u176",
+      "title": "ML2U 176 Watch Face",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.ml2u176",
+      "thumb": "thumbs/com.watchfacestudio.ml2u176.webp"
+    },
+    {
+      "key": "com.watchfacestudio.acro_3d_special_dial",
+      "title": "ACRO 3D Special Digital Watch",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.acro_3d_special_dial",
+      "thumb": "thumbs/com.watchfacestudio.acro_3d_special_dial.webp"
+    },
+    {
+      "key": "com.watchfacestudio.acro_genix_g100",
+      "title": "ACRO Genix G100 digital watch",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.acro_genix_g100",
+      "thumb": "thumbs/com.watchfacestudio.acro_genix_g100.webp"
+    },
+    {
+      "key": "com.watchfacestudio.ml2u167",
+      "title": "ML2U 167 Watch Face",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.ml2u167",
+      "thumb": "thumbs/com.watchfacestudio.ml2u167.webp"
+    },
+    {
+      "key": "com.watchfacestudio.dadam55",
+      "title": "DADAM55: Classic Watch Face",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.dadam55",
+      "thumb": "thumbs/com.watchfacestudio.dadam55.webp"
+    },
+    {
+      "key": "com.watchfacestudio.nightydigital46",
+      "title": "Nighty Digital 46 - watch face",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.nightydigital46",
+      "thumb": "thumbs/com.watchfacestudio.nightydigital46.webp"
+    },
+    {
+      "key": "com.watchfacestudio.ml2u179",
+      "title": "ML2U 179 Watch Face",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.ml2u179",
+      "thumb": "thumbs/com.watchfacestudio.ml2u179.webp"
+    },
+    {
+      "key": "com.watchfacestudio.ml2u180",
+      "title": "ML2U 180 Watch Face",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.ml2u180",
+      "thumb": "thumbs/com.watchfacestudio.ml2u180.webp"
+    },
+    {
+      "key": "com.watchfacestudio.ml2u183",
+      "title": "ML2U 183 Watch Face",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.ml2u183",
+      "thumb": "thumbs/com.watchfacestudio.ml2u183.webp"
+    },
+    {
+      "key": "com.watchfacestudio.s4ulegends",
+      "title": "S4U Legends soccer watch face",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.s4ulegends",
+      "thumb": "thumbs/com.watchfacestudio.s4ulegends.webp"
+    },
+    {
+      "key": "com.watchfacestudio.samwatch_sign_cube_7_2025",
+      "title": "SamWatch SIGN CUBE 7 2025",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.samwatch_sign_cube_7_2025",
+      "thumb": "thumbs/com.watchfacestudio.samwatch_sign_cube_7_2025.webp"
+    },
+    {
+      "key": "com.watchfacestudio.night79",
+      "title": "Night 79 - watch face",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.night79",
+      "thumb": "thumbs/com.watchfacestudio.night79.webp"
+    },
+    {
+      "key": "com.watchfacestudio.ml2u145",
+      "title": "ML2U 145 Watch Face",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.ml2u145",
+      "thumb": "thumbs/com.watchfacestudio.ml2u145.webp"
+    },
+    {
+      "key": "com.watchfacestudio.ml2u172",
+      "title": "ML2U 172 Watch Face",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.ml2u172",
+      "thumb": "thumbs/com.watchfacestudio.ml2u172.webp"
+    },
+    {
+      "key": "com.watchfacestudio.ml2u170",
+      "title": "ML2U 170 Watch Face",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.ml2u170",
+      "thumb": "thumbs/com.watchfacestudio.ml2u170.webp"
+    },
+    {
+      "key": "com.watchfacestudio.nightver60",
+      "title": "Night ver 60 - watch face",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.nightver60",
+      "thumb": "thumbs/com.watchfacestudio.nightver60.webp"
+    },
+    {
+      "key": "com.amoledwatchfaces.classicm3",
+      "title": "Classic M3: Watch Face",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.amoledwatchfaces.classicm3",
+      "thumb": "thumbs/com.amoledwatchfaces.classicm3.webp"
+    },
+    {
+      "key": "com.watchfacestudio.samwatch_ad_hybrid_glow",
+      "title": "SamWatch AD Hybrid Glow",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.samwatch_ad_hybrid_glow",
+      "thumb": "thumbs/com.watchfacestudio.samwatch_ad_hybrid_glow.webp"
+    },
+    {
+      "key": "com.watchfacestudio.samwatch_pointcolor_47",
+      "title": "SamWatch PointColor 47",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.samwatch_pointcolor_47",
+      "thumb": "thumbs/com.watchfacestudio.samwatch_pointcolor_47.webp"
+    },
+    {
+      "key": "com.watchfacestudio.night70",
+      "title": "Night 70 - watch face",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.night70",
+      "thumb": "thumbs/com.watchfacestudio.night70.webp"
+    },
+    {
+      "key": "com.watchfacestudio.samwatch_ad_hybrid_metal",
+      "title": "SamWatch AD Hybrid Metal",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.samwatch_ad_hybrid_metal",
+      "thumb": "thumbs/com.watchfacestudio.samwatch_ad_hybrid_metal.webp"
+    },
+    {
+      "key": "com.watchfacestudio.samwatch_analog_5",
+      "title": "SamWatch Analog V",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.samwatch_analog_5",
+      "thumb": "thumbs/com.watchfacestudio.samwatch_analog_5.webp"
+    },
+    {
+      "key": "com.watchfacestudio.ml2u513",
+      "title": "ML2U 513 Watch Face",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.ml2u513",
+      "thumb": "thumbs/com.watchfacestudio.ml2u513.webp"
+    },
+    {
+      "key": "com.amoledwatchfaces.materialyou2",
+      "title": "Material You 2: Watch face",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.amoledwatchfaces.materialyou2",
+      "thumb": "thumbs/com.amoledwatchfaces.materialyou2.webp"
+    },
+    {
+      "key": "com.watchfacestudio.ml2u512",
+      "title": "ML2U 512",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.ml2u512",
+      "thumb": "thumbs/com.watchfacestudio.ml2u512.webp"
+    },
+    {
+      "key": "com.watchfacestudio.nightver50",
+      "title": "Night ver 50 - watch face",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.nightver50",
+      "thumb": "thumbs/com.watchfacestudio.nightver50.webp"
+    },
+    {
+      "key": "com.watchfacestudio.night69",
+      "title": "Night 69 - watch face",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.night69",
+      "thumb": "thumbs/com.watchfacestudio.night69.webp"
+    },
+    {
+      "key": "com.watchfacestudio.ml2u125",
+      "title": "ML2U 125",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.ml2u125",
+      "thumb": "thumbs/com.watchfacestudio.ml2u125.webp"
+    },
+    {
+      "key": "com.watchfacestudio.db040hybridsport",
+      "title": "DB040 Hybrid Sport",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.db040hybridsport",
+      "thumb": "thumbs/com.watchfacestudio.db040hybridsport.webp"
+    },
+    {
+      "key": "com.watchfacestudio.ml2u509",
+      "title": "ML2U 509",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.ml2u509",
+      "thumb": "thumbs/com.watchfacestudio.ml2u509.webp"
+    },
+    {
+      "key": "com.exdwatchface.exd106_autumn_leaves",
+      "title": "EXD106: Autumn Leaves Fall",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.exdwatchface.exd106_autumn_leaves",
+      "thumb": "thumbs/com.exdwatchface.exd106_autumn_leaves.webp"
+    },
+    {
+      "key": "com.watchfacestudio.cla018analogclassic",
+      "title": "CLA018 Analog Classic",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.cla018analogclassic",
+      "thumb": "thumbs/com.watchfacestudio.cla018analogclassic.webp"
+    },
+    {
+      "key": "com.watchfacestudio.samwatch_analog_digital_hephaistos",
+      "title": "SamWatch AD Hephaistos",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.samwatch_analog_digital_hephaistos",
+      "thumb": "thumbs/com.watchfacestudio.samwatch_analog_digital_hephaistos.webp"
+    },
+    {
+      "key": "com.watchfacestudio.samwatch_dashboard_e",
+      "title": "SamWatch Dashboard E",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.samwatch_dashboard_e",
+      "thumb": "thumbs/com.watchfacestudio.samwatch_dashboard_e.webp"
+    },
+    {
+      "key": "com.watchfacestudio.dream117",
+      "title": "Dream 117 - Analog watch face",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.dream117",
+      "thumb": "thumbs/com.watchfacestudio.dream117.webp"
+    },
+    {
+      "key": "com.watchfacestudio.papelpicadowatchface",
+      "title": "Papel picado analog watch face",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.papelpicadowatchface",
+      "thumb": "thumbs/com.watchfacestudio.papelpicadowatchface.webp"
+    },
+    {
+      "key": "com.watchfacestudio.nightver20",
+      "title": "Night ver 20 - watch face",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.nightver20",
+      "thumb": "thumbs/com.watchfacestudio.nightver20.webp"
+    },
+    {
+      "key": "com.watchfacestudio.digitalultra",
+      "title": "Oogly Sport Digital Ultra",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.digitalultra",
+      "thumb": "thumbs/com.watchfacestudio.digitalultra.webp"
+    },
+    {
+      "key": "com.watchfacestudio.nightver17",
+      "title": "Night ver 17 - watch face",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.nightver17",
+      "thumb": "thumbs/com.watchfacestudio.nightver17.webp"
+    },
+    {
+      "key": "com.watchfacestudio.sporthybridultra",
+      "title": "Oogly Sport Hybrid Ultra",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.sporthybridultra",
+      "thumb": "thumbs/com.watchfacestudio.sporthybridultra.webp"
+    },
+    {
+      "key": "com.watchfacestudio.samwatch_pointcolor_21_2024",
+      "title": "SamWatch PointColor 21 2024",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.samwatch_pointcolor_21_2024",
+      "thumb": "thumbs/com.watchfacestudio.samwatch_pointcolor_21_2024.webp"
+    },
+    {
+      "key": "com.exdwatchface.exd064_classic_military",
+      "title": "EXD064: Classic Military Face",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.exdwatchface.exd064_classic_military",
+      "thumb": "thumbs/com.exdwatchface.exd064_classic_military.webp"
+    },
+    {
+      "key": "com.watchfacestudio.samwatch_simple_c_2024",
+      "title": "SamWatch Simple C 2024",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.samwatch_simple_c_2024",
+      "thumb": "thumbs/com.watchfacestudio.samwatch_simple_c_2024.webp"
+    },
+    {
+      "key": "com.watchfacestudio.samwatch_simple_run_3",
+      "title": "SamWatch Simple Run 3",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.samwatch_simple_run_3",
+      "thumb": "thumbs/com.watchfacestudio.samwatch_simple_run_3.webp"
+    },
+    {
+      "key": "com.albuquerquedesign.addigital006health",
+      "title": "AD Spiral Health - Watch Face",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.albuquerquedesign.addigital006health",
+      "thumb": "thumbs/com.albuquerquedesign.addigital006health.webp"
+    },
+    {
+      "key": "com.watchfacestudio.samwatch_ad_oneiroi_2024",
+      "title": "SamWatch AD Oneiroi 2024",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.samwatch_ad_oneiroi_2024",
+      "thumb": "thumbs/com.watchfacestudio.samwatch_ad_oneiroi_2024.webp"
+    },
+    {
+      "key": "com.watchfacestudio.nightver13",
+      "title": "Night ver 13 - watch face",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.nightver13",
+      "thumb": "thumbs/com.watchfacestudio.nightver13.webp"
+    },
+    {
+      "key": "com.watchfacestudio.nightydigital29",
+      "title": "Nighty Digital 29 - watch face",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.nightydigital29",
+      "thumb": "thumbs/com.watchfacestudio.nightydigital29.webp"
+    },
+    {
+      "key": "com.watchfacestudio.nightyhybrid07",
+      "title": "Nighty Hybrid 07 - watch face",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.nightyhybrid07",
+      "thumb": "thumbs/com.watchfacestudio.nightyhybrid07.webp"
+    },
+    {
+      "key": "com.watchfacestudio.nightver10",
+      "title": "Night ver 10 - watch face",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.nightver10",
+      "thumb": "thumbs/com.watchfacestudio.nightver10.webp"
+    },
+    {
+      "key": "com.watchfacestudio.nightver08",
+      "title": "Night ver 08 - watch face",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.nightver08",
+      "thumb": "thumbs/com.watchfacestudio.nightver08.webp"
+    },
+    {
+      "key": "com.amoledwatchfaces.dualtone",
+      "title": "Dual Tone: Watch face",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.amoledwatchfaces.dualtone",
+      "thumb": "thumbs/com.amoledwatchfaces.dualtone.webp"
+    },
+    {
+      "key": "com.amoledwatchfaces.progress",
+      "title": "Progress Watch face",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.amoledwatchfaces.progress",
+      "thumb": "thumbs/com.amoledwatchfaces.progress.webp"
+    },
+    {
+      "key": "com.watchfacestudio.awfpixelanalog",
+      "title": "Lumen Analog Watch face",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.awfpixelanalog",
+      "thumb": "thumbs/com.watchfacestudio.awfpixelanalog.webp"
+    },
+    {
+      "key": "com.watchfacestudio.samwatch_t_nori_neo",
+      "title": "SamWatch T Nori Neo",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.samwatch_t_nori_neo",
+      "thumb": "thumbs/com.watchfacestudio.samwatch_t_nori_neo.webp"
+    },
+    {
+      "key": "com.watchfacestudio.samwatch_max_4_2024",
+      "title": "SamWatch Max 4 2024",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.samwatch_max_4_2024",
+      "thumb": "thumbs/com.watchfacestudio.samwatch_max_4_2024.webp"
+    },
+    {
+      "key": "com.watchfacestudio.samWatch_space_analog_2",
+      "title": "SamWatch Space Analog 2",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.samWatch_space_analog_2",
+      "thumb": "thumbs/com.watchfacestudio.samWatch_space_analog_2.webp"
+    },
+    {
+      "key": "com.watchfacestudio.key144_2",
+      "title": "Key WF24 Analogue Watch Face",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.key144_2",
+      "thumb": "thumbs/com.watchfacestudio.key144_2.webp"
+    },
+    {
+      "key": "wb.illuminator.hybridlcd",
+      "title": "ILLUMINATOR Hybrid-LCD",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=wb.illuminator.hybridlcd",
+      "thumb": "thumbs/wb.illuminator.hybridlcd.webp"
+    },
+    {
+      "key": "com.watchfacestudio.EasyReadD1",
+      "title": "Watch Face Digital EasyRead D1",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.EasyReadD1",
+      "thumb": "thumbs/com.watchfacestudio.EasyReadD1.webp"
+    },
+    {
+      "key": "com.watchfacestudio.luckycatshifr",
+      "title": "Lucky Cat Digital Watch Face",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.luckycatshifr",
+      "thumb": "thumbs/com.watchfacestudio.luckycatshifr.webp"
+    },
+    {
+      "key": "com.watchfacestudio.ooglycoloroptimahybrid",
+      "title": "Oogly Color Optima Hybrid",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.ooglycoloroptimahybrid",
+      "thumb": "thumbs/com.watchfacestudio.ooglycoloroptimahybrid.webp"
+    },
+    {
+      "key": "com.watchfacestudio.key141",
+      "title": "Key WF20 Digital Watch Face",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.key141",
+      "thumb": "thumbs/com.watchfacestudio.key141.webp"
+    },
+    {
+      "key": "com.watchfacestudio.nightyanalog15",
+      "title": "Nighty Analog 15 - watch face",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.nightyanalog15",
+      "thumb": "thumbs/com.watchfacestudio.nightyanalog15.webp"
+    },
+    {
+      "key": "com.watchfacestudio.samwatch_constellation_2024",
+      "title": "SamWatch Constellation 2024",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.samwatch_constellation_2024",
+      "thumb": "thumbs/com.watchfacestudio.samwatch_constellation_2024.webp"
+    },
+    {
+      "key": "com.amoledwatchfaces.widgets1",
+      "title": "Widgets Watch Face",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.amoledwatchfaces.widgets1",
+      "thumb": "thumbs/com.amoledwatchfaces.widgets1.webp"
+    },
+    {
+      "key": "wb.illuminator.two",
+      "title": "Illuminator 2.0 Watch face",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=wb.illuminator.two",
+      "thumb": "thumbs/wb.illuminator.two.webp"
+    },
+    {
+      "key": "com.ekwatchfaces.paperoftime",
+      "title": "Paper of Time - Watch Face",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.ekwatchfaces.paperoftime",
+      "thumb": "thumbs/com.ekwatchfaces.paperoftime.webp"
+    },
+    {
+      "key": "com.watchfacestudio.nightver05",
+      "title": "Night ver 05 - watch face",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.nightver05",
+      "thumb": "thumbs/com.watchfacestudio.nightver05.webp"
+    },
+    {
+      "key": "com.amoledwatchfaces.hugetime",
+      "title": "Huge Time Watch Face",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.amoledwatchfaces.hugetime",
+      "thumb": "thumbs/com.amoledwatchfaces.hugetime.webp"
+    },
+    {
+      "key": "com.exdwatchface.exd039_minimal",
+      "title": "EXD039: Minimal Watch Face",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.exdwatchface.exd039_minimal",
+      "thumb": "thumbs/com.exdwatchface.exd039_minimal.webp"
+    },
+    {
+      "key": "com.watchfacestudio.samwatch_digital_shu_2024",
+      "title": "SamWatch Digital Shu 2024",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.samwatch_digital_shu_2024",
+      "thumb": "thumbs/com.watchfacestudio.samwatch_digital_shu_2024.webp"
+    },
+    {
+      "key": "com.watchfacestudio.samwatch_digital_harmony_2",
+      "title": "SamWatch Digital Harmony II",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.samwatch_digital_harmony_2",
+      "thumb": "thumbs/com.watchfacestudio.samwatch_digital_harmony_2.webp"
+    },
+    {
+      "key": "com.watchfacestudio.kf153",
+      "title": "KF153 watch face",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.kf153",
+      "thumb": "thumbs/com.watchfacestudio.kf153.webp"
+    },
+    {
+      "key": "com.watchfacestudio.sh078",
+      "title": "SH078 Saat Yüzü",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.sh078",
+      "thumb": "thumbs/com.watchfacestudio.sh078.webp"
+    },
+    {
+      "key": "time.flies.nothingfancy",
+      "title": "Hiçbir Gösterişli Saat Yüzü",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=time.flies.nothingfancy",
+      "thumb": "thumbs/time.flies.nothingfancy.webp"
+    },
+    {
+      "key": "com.amoledwatchfaces.manager",
+      "title": "Manager Watch Face",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.amoledwatchfaces.manager",
+      "thumb": "thumbs/com.amoledwatchfaces.manager.webp"
+    },
+    {
+      "key": "wb.illuminator.predator",
+      "title": "Predator's Watch | Illuminator",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=wb.illuminator.predator",
+      "thumb": "thumbs/wb.illuminator.predator.webp"
+    },
+    {
+      "key": "time.flies.clearlylight",
+      "title": "Clearly Light Watch Face",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=time.flies.clearlylight",
+      "thumb": "thumbs/time.flies.clearlylight.webp"
+    },
+    {
+      "key": "com.watchfacestudio.sh092",
+      "title": "SH092 Saat Yüzü",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.sh092",
+      "thumb": "thumbs/com.watchfacestudio.sh092.webp"
+    },
+    {
+      "key": "com.watchfacestudio.ia98",
+      "title": "IA98 Digital Sport Watchface",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.ia98",
+      "thumb": "thumbs/com.watchfacestudio.ia98.webp"
+    },
+    {
+      "key": "com.djay.nothing2awatchface",
+      "title": "Nothing Inspired 2A Watch Face",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.djay.nothing2awatchface",
+      "thumb": "thumbs/com.djay.nothing2awatchface.webp"
+    },
+    {
+      "key": "com.watchfacestudio.nightyanalog11",
+      "title": "Nighty Analog 11 - watch face",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.nightyanalog11",
+      "thumb": "thumbs/com.watchfacestudio.nightyanalog11.webp"
+    },
+    {
+      "key": "com.watchfacestudio.samwatch_digital_f_2024",
+      "title": "SamWatch Digital F 2024",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.samwatch_digital_f_2024",
+      "thumb": "thumbs/com.watchfacestudio.samwatch_digital_f_2024.webp"
+    },
+    {
+      "key": "com.watchfacestudio.samwatch_military_k_2024",
+      "title": "SamWatch Military K 2024",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.samwatch_military_k_2024",
+      "thumb": "thumbs/com.watchfacestudio.samwatch_military_k_2024.webp"
+    },
+    {
+      "key": "com.watchfacestudio.rens_watchface90",
+      "title": "rens watchface90",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.rens_watchface90",
+      "thumb": "thumbs/com.watchfacestudio.rens_watchface90.webp"
+    },
+    {
+      "key": "com.watchfacestudio.prado58",
+      "title": "PRADO 58 Digital Watch Face",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.prado58",
+      "thumb": "thumbs/com.watchfacestudio.prado58.webp"
+    },
+    {
+      "key": "com.watchfacestudio.db028experience",
+      "title": "DB028 eXperience",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.db028experience",
+      "thumb": "thumbs/com.watchfacestudio.db028experience.webp"
+    },
+    {
+      "key": "com.watchfacestudio.dadam61b",
+      "title": "DADAM61B: Classic Watch Face",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.dadam61b",
+      "thumb": "thumbs/com.watchfacestudio.dadam61b.webp"
+    },
+    {
+      "key": "com.watchfacestudio.dadam38b",
+      "title": "DADAM38B: Analog Watch Face",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.dadam38b",
+      "thumb": "thumbs/com.watchfacestudio.dadam38b.webp"
+    },
+    {
+      "key": "com.watchfacestudio.night55",
+      "title": "Night 55 - watch face",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.night55",
+      "thumb": "thumbs/com.watchfacestudio.night55.webp"
+    },
+    {
+      "key": "com.watchfacestudio.classicHybritDmod",
+      "title": "Classic Hybrid DGT MOD",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.classicHybritDmod",
+      "thumb": "thumbs/com.watchfacestudio.classicHybritDmod.webp"
+    },
+    {
+      "key": "com.amoledwatchfaces.mnmlanalog",
+      "title": "MNML Analog: Watch face",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.amoledwatchfaces.mnmlanalog",
+      "thumb": "thumbs/com.amoledwatchfaces.mnmlanalog.webp"
+    },
+    {
+      "key": "com.watchfacestudio.flashnight",
+      "title": "Flash Night - watch face",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.flashnight",
+      "thumb": "thumbs/com.watchfacestudio.flashnight.webp"
+    },
+    {
+      "key": "com.watchfacestudio.samwatch_simple_analog_4_2024",
+      "title": "SamWatch Simple Analog 4 2024",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.samwatch_simple_analog_4_2024",
+      "thumb": "thumbs/com.watchfacestudio.samwatch_simple_analog_4_2024.webp"
+    },
+    {
+      "key": "com.watchfacestudio.samwatch_pointcolor_2024",
+      "title": "SamWatch PointColor 2024",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.samwatch_pointcolor_2024",
+      "thumb": "thumbs/com.watchfacestudio.samwatch_pointcolor_2024.webp"
+    },
+    {
+      "key": "com.watchfacestudio.samwatch_analog_phi_2024",
+      "title": "SamWatch Analog Phi 2024",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.samwatch_analog_phi_2024",
+      "thumb": "thumbs/com.watchfacestudio.samwatch_analog_phi_2024.webp"
+    },
+    {
+      "key": "com.watchfacestudio.mj137",
+      "title": "MJ137 Suit it Up",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.mj137",
+      "thumb": "thumbs/com.watchfacestudio.mj137.webp"
+    },
+    {
+      "key": "com.watchfacestudio.db025ninja",
+      "title": "DB025 Ninja",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.db025ninja",
+      "thumb": "thumbs/com.watchfacestudio.db025ninja.webp"
+    },
+    {
+      "key": "com.watchfacestudio.gpnight",
+      "title": "GP Night - watch face",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.gpnight",
+      "thumb": "thumbs/com.watchfacestudio.gpnight.webp"
+    },
+    {
+      "key": "com.watchfacestudio.night46",
+      "title": "Night 46 - watch face",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.night46",
+      "thumb": "thumbs/com.watchfacestudio.night46.webp"
+    },
+    {
+      "key": "com.watchfacestudio.nightwatch",
+      "title": "Night Watch - watch face",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.nightwatch",
+      "thumb": "thumbs/com.watchfacestudio.nightwatch.webp"
+    },
+    {
+      "key": "com.watchfacestudio.hmk_digi_234_oc",
+      "title": "HMKWatch Digital 234 OC",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.hmk_digi_234_oc",
+      "thumb": "thumbs/com.watchfacestudio.hmk_digi_234_oc.webp"
+    },
+    {
+      "key": "com.watchfacestudio.mj129",
+      "title": "MJ129 Electric Lines",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.mj129",
+      "thumb": "thumbs/com.watchfacestudio.mj129.webp"
+    },
+    {
+      "key": "com.watchfacestudio.samwatch_fit_h_2024",
+      "title": "SamWatch FIT H 2024",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.samwatch_fit_h_2024",
+      "thumb": "thumbs/com.watchfacestudio.samwatch_fit_h_2024.webp"
+    },
+    {
+      "key": "com.watchfacestudio.dgtsuper22",
+      "title": "WIN Dgt Super22 MOD watch face",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.dgtsuper22",
+      "thumb": "thumbs/com.watchfacestudio.dgtsuper22.webp"
+    },
+    {
+      "key": "com.watchfacestudio.hmk_digi_264",
+      "title": "HMKWatch Digital 264",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.hmk_digi_264",
+      "thumb": "thumbs/com.watchfacestudio.hmk_digi_264.webp"
+    },
+    {
+      "key": "com.watchfacestudio.nightydigital09",
+      "title": "Nighty Digital 09 - watch face",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.nightydigital09",
+      "thumb": "thumbs/com.watchfacestudio.nightydigital09.webp"
+    },
+    {
+      "key": "com.watchfacestudio.samwatch_ad_6",
+      "title": "SamWatch AD VI",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.samwatch_ad_6",
+      "thumb": "thumbs/com.watchfacestudio.samwatch_ad_6.webp"
+    },
+    {
+      "key": "com.watchfacestudio.samwatch_fantasy_b_2024",
+      "title": "SamWatch Fantasy B 2024",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.samwatch_fantasy_b_2024",
+      "thumb": "thumbs/com.watchfacestudio.samwatch_fantasy_b_2024.webp"
+    },
+    {
+      "key": "net.corn.wff.minimaldigital",
+      "title": "Minimal Digital Watch Face Pro",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=net.corn.wff.minimaldigital",
+      "thumb": "thumbs/net.corn.wff.minimaldigital.webp"
+    },
+    {
+      "key": "com.watchfacestudio.iwf_c_1",
+      "title": "IWF C 1 watch face",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.iwf_c_1",
+      "thumb": "thumbs/com.watchfacestudio.iwf_c_1.webp"
+    },
+    {
+      "key": "com.watchfacestudio.cfw",
+      "title": "Combat Field WF Wear OS 5+",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.cfw",
+      "thumb": "thumbs/com.watchfacestudio.cfw.webp"
+    },
+    {
+      "key": "com.watchfacestudio.outline.galaxydesign",
+      "title": "Minimal Digital Watch Face NY",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.outline.galaxydesign",
+      "thumb": "thumbs/com.watchfacestudio.outline.galaxydesign.webp"
+    },
+    {
+      "key": "com.watchfacestudio.hmk_analog_033",
+      "title": "HMKWatch Analog 033",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.hmk_analog_033",
+      "thumb": "thumbs/com.watchfacestudio.hmk_analog_033.webp"
+    },
+    {
+      "key": "com.watchfacestudio.classicwf",
+      "title": "AD Classic Analog - Watch Face",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.classicwf",
+      "thumb": "thumbs/com.watchfacestudio.classicwf.webp"
+    },
+    {
+      "key": "com.watchfacestudio.samwatch_simple_g_moon_2024",
+      "title": "SamWatch Simple G Moon 2024",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.samwatch_simple_g_moon_2024",
+      "thumb": "thumbs/com.watchfacestudio.samwatch_simple_g_moon_2024.webp"
+    },
+    {
+      "key": "com.watchfacestudio.samwatch_ad_qebui_3_2025",
+      "title": "SamWatch AD Qebui 3",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.samwatch_ad_qebui_3_2025",
+      "thumb": "thumbs/com.watchfacestudio.samwatch_ad_qebui_3_2025.webp"
+    },
+    {
+      "key": "com.watchfacestudio.samwatch_simple_theta_2023",
+      "title": "SamWatch Simple Theta 2023",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.samwatch_simple_theta_2023",
+      "thumb": "thumbs/com.watchfacestudio.samwatch_simple_theta_2023.webp"
+    },
+    {
+      "key": "com.watchfacestudio.hmk_digi_037",
+      "title": "HMKWatch Digital 037",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.hmk_digi_037",
+      "thumb": "thumbs/com.watchfacestudio.hmk_digi_037.webp"
+    },
+    {
+      "key": "com.watchfacestudio.nightyminimal02",
+      "title": "NWF 01 - Hybrid Watch Face",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.nightyminimal02",
+      "thumb": "thumbs/com.watchfacestudio.nightyminimal02.webp"
+    },
+    {
+      "key": "com.watchfacestudio.samwatch_ad_nu",
+      "title": "SamWatch AD Nu",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.samwatch_ad_nu",
+      "thumb": "thumbs/com.watchfacestudio.samwatch_ad_nu.webp"
+    },
+    {
+      "key": "com.watchfacestudio.cyber_phantom",
+      "title": "Cyber Phantom - watch face",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.cyber_phantom",
+      "thumb": "thumbs/com.watchfacestudio.cyber_phantom.webp"
+    },
+    {
+      "key": "com.watchfacestudio.nightydigital17",
+      "title": "Nighty Digital 17 - watch face",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.nightydigital17",
+      "thumb": "thumbs/com.watchfacestudio.nightydigital17.webp"
+    },
+    {
+      "key": "com.watchfacestudio.nightmirage",
+      "title": "Nightmirage - watch face",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.nightmirage",
+      "thumb": "thumbs/com.watchfacestudio.nightmirage.webp"
+    },
+    {
+      "key": "com.watchfacestudio.samwatch_ad_parnassus_2023",
+      "title": "SamWatch AD Parnassus 2023",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.samwatch_ad_parnassus_2023",
+      "thumb": "thumbs/com.watchfacestudio.samwatch_ad_parnassus_2023.webp"
+    },
+    {
+      "key": "com.watchfacestudio.samwatch_pointcolor_16_2023",
+      "title": "SamWatch PointColor 16 2023",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.samwatch_pointcolor_16_2023",
+      "thumb": "thumbs/com.watchfacestudio.samwatch_pointcolor_16_2023.webp"
+    },
+    {
+      "key": "com.watchfacestudio.samwatch_t_nori_nori_v1",
+      "title": "SamWatch T Nori Nori V1",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.samwatch_t_nori_nori_v1",
+      "thumb": "thumbs/com.watchfacestudio.samwatch_t_nori_nori_v1.webp"
+    },
+    {
+      "key": "com.watchfacestudio.samwatch_infoblock_7",
+      "title": "SamWatch InfoBlock 7",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.samwatch_infoblock_7",
+      "thumb": "thumbs/com.watchfacestudio.samwatch_infoblock_7.webp"
+    },
+    {
+      "key": "com.watchfacestudio.nightydigital11",
+      "title": "Nighty Digital 11 - watch face",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.nightydigital11",
+      "thumb": "thumbs/com.watchfacestudio.nightydigital11.webp"
+    },
+    {
+      "key": "com.watchfacestudio.footballshifr",
+      "title": "Football Watch Face Wear OS",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.footballshifr",
+      "thumb": "thumbs/com.watchfacestudio.footballshifr.webp"
+    },
+    {
+      "key": "com.mikichblaz.weatherwatchface",
+      "title": "Weather watch face W4",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.mikichblaz.weatherwatchface",
+      "thumb": "thumbs/com.mikichblaz.weatherwatchface.webp"
+    },
+    {
+      "key": "com.watchfacestudio.cnight",
+      "title": "Cnight - watch face",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.cnight",
+      "thumb": "thumbs/com.watchfacestudio.cnight.webp"
+    },
+    {
+      "key": "com.executivedesign.skipper",
+      "title": "Skipper: Analog Watch Face",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.executivedesign.skipper",
+      "thumb": "thumbs/com.executivedesign.skipper.webp"
+    },
+    {
+      "key": "com.watchfacestudio.hmk_digi_029_HUD",
+      "title": "HMKWatch Digital 029 HUD",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.hmk_digi_029_HUD",
+      "thumb": "thumbs/com.watchfacestudio.hmk_digi_029_HUD.webp"
+    },
+    {
+      "key": "com.watchfacestudio.hmk_analog_165",
+      "title": "HMKWatch Analog 165",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.hmk_analog_165",
+      "thumb": "thumbs/com.watchfacestudio.hmk_analog_165.webp"
+    },
+    {
+      "key": "com.watchfacestudio.samwatch_digital_tenth_2023",
+      "title": "SamWatch Digital Tenth 2023",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.samwatch_digital_tenth_2023",
+      "thumb": "thumbs/com.watchfacestudio.samwatch_digital_tenth_2023.webp"
+    },
+    {
+      "key": "com.watchfacestudio.samwatch_t_nori_digital_gwangsu",
+      "title": "SamWatch T Nori Gwangsu D",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.samwatch_t_nori_digital_gwangsu",
+      "thumb": "thumbs/com.watchfacestudio.samwatch_t_nori_digital_gwangsu.webp"
+    },
+    {
+      "key": "com.watchfacestudio.nightabet",
+      "title": "Nightabet - watch face",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.nightabet",
+      "thumb": "thumbs/com.watchfacestudio.nightabet.webp"
+    },
+    {
+      "key": "com.watchfacestudio.topo_digital",
+      "title": "TOPO Digital - watch face",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.topo_digital",
+      "thumb": "thumbs/com.watchfacestudio.topo_digital.webp"
+    },
+    {
+      "key": "com.watchfacestudio.key101",
+      "title": "Key101 Analog Watch Face",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.key101",
+      "thumb": "thumbs/com.watchfacestudio.key101.webp"
+    },
+    {
+      "key": "com.watchfacestudio.mojonight",
+      "title": "Mojonight - watch face",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.mojonight",
+      "thumb": "thumbs/com.watchfacestudio.mojonight.webp"
+    },
+    {
+      "key": "com.watchfacestudio.germanight",
+      "title": "Germanight - watch face",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.germanight",
+      "thumb": "thumbs/com.watchfacestudio.germanight.webp"
+    },
+    {
+      "key": "com.watchfacestudio.Digitalbasic4",
+      "title": "Digital Basic 4 Wear OS 5+",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.Digitalbasic4",
+      "thumb": "thumbs/com.watchfacestudio.Digitalbasic4.webp"
+    },
+    {
+      "key": "com.watchfacestudio.autumndigitalwatchface",
+      "title": "Fall Autumn digital watch face",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.autumndigitalwatchface",
+      "thumb": "thumbs/com.watchfacestudio.autumndigitalwatchface.webp"
+    },
+    {
+      "key": "com.jhwatchfaces.jhwhybridb2",
+      "title": "JHW Hybrid B: Watch face",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.jhwatchfaces.jhwhybridb2",
+      "thumb": "thumbs/com.jhwatchfaces.jhwhybridb2.webp"
+    },
+    {
+      "key": "com.watchfacestudio.nightmax",
+      "title": "Nightmax - watch face",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.nightmax",
+      "thumb": "thumbs/com.watchfacestudio.nightmax.webp"
+    },
+    {
+      "key": "com.watchfacestudio.s4ucyberpunk",
+      "title": "S4U Cyberpunk watch face",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.s4ucyberpunk",
+      "thumb": "thumbs/com.watchfacestudio.s4ucyberpunk.webp"
+    },
+    {
+      "key": "com.watchfacestudio.rens_watchface87",
+      "title": "RW87 Sport Dashboard Watch",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.rens_watchface87",
+      "thumb": "thumbs/com.watchfacestudio.rens_watchface87.webp"
+    },
+    {
+      "key": "com.amoledwatchfaces.material4",
+      "title": "Material 4: Watch face",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.amoledwatchfaces.material4",
+      "thumb": "thumbs/com.amoledwatchfaces.material4.webp"
+    },
+    {
+      "key": "com.watchfacestudio.hmk_analog_140",
+      "title": "HMKWatch Analog 140",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.hmk_analog_140",
+      "thumb": "thumbs/com.watchfacestudio.hmk_analog_140.webp"
+    },
+    {
+      "key": "com.watchfacestudio.lenonight",
+      "title": "Lenonight - watch face",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.lenonight",
+      "thumb": "thumbs/com.watchfacestudio.lenonight.webp"
+    },
+    {
+      "key": "com.watchfacestudio.samwatch_pointcolor_20_2024",
+      "title": "SamWatch PointColor 20",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.samwatch_pointcolor_20_2024",
+      "thumb": "thumbs/com.watchfacestudio.samwatch_pointcolor_20_2024.webp"
+    },
+    {
+      "key": "com.watchfacestudio.dadam38",
+      "title": "DADAM38: Analog Watch Face",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.dadam38",
+      "thumb": "thumbs/com.watchfacestudio.dadam38.webp"
+    },
+    {
+      "key": "com.watchfacestudio.dadam25",
+      "title": "DADAM25: Modern Watch Face",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.dadam25",
+      "thumb": "thumbs/com.watchfacestudio.dadam25.webp"
+    },
+    {
+      "key": "com.watchfacestudio.samwatch_ad_1",
+      "title": "SamWatch AD I",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.samwatch_ad_1",
+      "thumb": "thumbs/com.watchfacestudio.samwatch_ad_1.webp"
+    },
+    {
+      "key": "com.usadesign.usacircularhybrid",
+      "title": "UsA Circular Hybrid - USA147",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.usadesign.usacircularhybrid",
+      "thumb": "thumbs/com.usadesign.usacircularhybrid.webp"
+    },
+    {
+      "key": "com.watchfacestudio.samwatch_pointcolor_23",
+      "title": "SamWatch PointColor 23",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.samwatch_pointcolor_23",
+      "thumb": "thumbs/com.watchfacestudio.samwatch_pointcolor_23.webp"
+    },
+    {
+      "key": "com.recreative.recreative17",
+      "title": "Minimal - Analog - RE17",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.recreative.recreative17",
+      "thumb": "thumbs/com.recreative.recreative17.webp"
+    },
+    {
+      "key": "com.watchfacestudio.samwatch_digital_phoibe_2026",
+      "title": "SamWatch Digital Phoibe",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.samwatch_digital_phoibe_2026",
+      "thumb": "thumbs/com.watchfacestudio.samwatch_digital_phoibe_2026.webp"
+    },
+    {
+      "key": "com.watchfacestudio.samwatch_pointcolor_41",
+      "title": "SamWatch PointColor 41",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.samwatch_pointcolor_41",
+      "thumb": "thumbs/com.watchfacestudio.samwatch_pointcolor_41.webp"
+    },
+    {
+      "key": "com.watchfacestudio.samwatch_digital_osiris",
+      "title": "SamWatch Digital Osiris",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.samwatch_digital_osiris",
+      "thumb": "thumbs/com.watchfacestudio.samwatch_digital_osiris.webp"
+    },
+    {
+      "key": "com.watchfacestudio.samwatch_pointcolor_10_2023",
+      "title": "SamWatch PointColor 10 2023",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.samwatch_pointcolor_10_2023",
+      "thumb": "thumbs/com.watchfacestudio.samwatch_pointcolor_10_2023.webp"
+    },
+    {
+      "key": "com.jhwatchfaces.modernvertical",
+      "title": "Modern Vertical: Watch face",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.jhwatchfaces.modernvertical",
+      "thumb": "thumbs/com.jhwatchfaces.modernvertical.webp"
+    },
+    {
+      "key": "com.watchfacestudio.bouncyfacepremium",
+      "title": "Bouncy Watch Face - Pro",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.bouncyfacepremium",
+      "thumb": "thumbs/com.watchfacestudio.bouncyfacepremium.webp"
+    },
+    {
+      "key": "com.watchfacestudio.awfrun3",
+      "title": "RUN 3: Watch Face",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.awfrun3",
+      "thumb": "thumbs/com.watchfacestudio.awfrun3.webp"
+    },
+    {
+      "key": "com.amoledwatchfaces.fitoled",
+      "title": "Fit OLED: Watch face",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.amoledwatchfaces.fitoled",
+      "thumb": "thumbs/com.amoledwatchfaces.fitoled.webp"
+    },
+    {
+      "key": "com.watchfacestudio.hmk_digi_142",
+      "title": "HMKWatch Digital 142",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.hmk_digi_142",
+      "thumb": "thumbs/com.watchfacestudio.hmk_digi_142.webp"
+    },
+    {
+      "key": "com.watchfacestudio.acro_energy_fit",
+      "title": "ACRO Energy Fit Watchface",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.acro_energy_fit",
+      "thumb": "thumbs/com.watchfacestudio.acro_energy_fit.webp"
+    },
+    {
+      "key": "com.watchfacestudio.d355",
+      "title": "D355 Premium Watch Face",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.d355",
+      "thumb": "thumbs/com.watchfacestudio.d355.webp"
+    },
+    {
+      "key": "com.watchfacestudio.adrianight",
+      "title": "Adria Night - watch face",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.adrianight",
+      "thumb": "thumbs/com.watchfacestudio.adrianight.webp"
+    },
+    {
+      "key": "com.watchfacestudio.mj103",
+      "title": "MJ103 Sporty",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.mj103",
+      "thumb": "thumbs/com.watchfacestudio.mj103.webp"
+    },
+    {
+      "key": "com.watchfacestudio.dadam58",
+      "title": "DADAM58: Classic Watch Face",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.dadam58",
+      "thumb": "thumbs/com.watchfacestudio.dadam58.webp"
+    },
+    {
+      "key": "com.watchfacestudio.s4urconeretro",
+      "title": "S4U RC ONE - Retro watch face",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.s4urconeretro",
+      "thumb": "thumbs/com.watchfacestudio.s4urconeretro.webp"
+    },
+    {
+      "key": "com.watchfacestudio.samwatch_dashboard_a",
+      "title": "SamWatch DashBoard A",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.samwatch_dashboard_a",
+      "thumb": "thumbs/com.watchfacestudio.samwatch_dashboard_a.webp"
+    },
+    {
+      "key": "com.watchfacestudio.zbw23legacy",
+      "title": "ZBW23 Legacy Watch Face",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.zbw23legacy",
+      "thumb": "thumbs/com.watchfacestudio.zbw23legacy.webp"
+    },
+    {
+      "key": "com.weartools.photocomplication",
+      "title": "Photo Complication for Wear OS",
+      "confidence": "app",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.weartools.photocomplication",
+      "thumb": "thumbs/com.weartools.photocomplication.webp"
+    },
+    {
+      "key": "com.amoledwatchfaces.gradient",
+      "title": "Gradient Watch Face",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.amoledwatchfaces.gradient",
+      "thumb": "thumbs/com.amoledwatchfaces.gradient.webp"
+    },
+    {
+      "key": "com.watchfacestudio.samwatch_fantasy_b_s_active_gemini",
+      "title": "SamWatch Fantasy BsA Gem",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.samwatch_fantasy_b_s_active_gemini",
+      "thumb": "thumbs/com.watchfacestudio.samwatch_fantasy_b_s_active_gemini.webp"
+    },
+    {
+      "key": "com.spwatch.lumen",
+      "title": "Lumen Watch Face",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.spwatch.lumen",
+      "thumb": "thumbs/com.spwatch.lumen.webp"
+    },
+    {
+      "key": "com.watchfacestudio.celest5445",
+      "title": "CELEST5445 Smart Analog Watch",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.celest5445",
+      "thumb": "thumbs/com.watchfacestudio.celest5445.webp"
+    },
+    {
+      "key": "com.amoledwatchfaces.frontier2",
+      "title": "Frontier 2 Watch Face",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.amoledwatchfaces.frontier2",
+      "thumb": "thumbs/com.amoledwatchfaces.frontier2.webp"
+    },
+    {
+      "key": "com.amoledwatchfaces.fitx",
+      "title": "Fit X Watch Face",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.amoledwatchfaces.fitx",
+      "thumb": "thumbs/com.amoledwatchfaces.fitx.webp"
+    },
+    {
+      "key": "com.watchfacestudio.sh026_alpha_3",
+      "title": "SH026 Saat Yüzü",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.sh026_alpha_3",
+      "thumb": "thumbs/com.watchfacestudio.sh026_alpha_3.webp"
+    },
+    {
+      "key": "com.watchfacestudio.nwf07",
+      "title": "NWF 07",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.nwf07",
+      "thumb": "thumbs/com.watchfacestudio.nwf07.webp"
+    },
+    {
+      "key": "com.watchfacestudio.hmk_digi_074",
+      "title": "HMKWatch Digital 074",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.hmk_digi_074",
+      "thumb": "thumbs/com.watchfacestudio.hmk_digi_074.webp"
+    },
+    {
+      "key": "com.watchfacestudio.samwatch_ad_wosret_2023",
+      "title": "SamWatch AD Wosret",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.samwatch_ad_wosret_2023",
+      "thumb": "thumbs/com.watchfacestudio.samwatch_ad_wosret_2023.webp"
+    },
+    {
+      "key": "com.watchfacestudio.oowwaa022",
+      "title": "Nothing Watch Face 022",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.oowwaa022",
+      "thumb": "thumbs/com.watchfacestudio.oowwaa022.webp"
+    },
+    {
+      "key": "com.watchfacestudio.nwf05",
+      "title": "NWF 05 - watch face",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.nwf05",
+      "thumb": "thumbs/com.watchfacestudio.nwf05.webp"
+    },
+    {
+      "key": "com.watchfacestudio.key037",
+      "title": "Key037 Digital Watch Face",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.key037",
+      "thumb": "thumbs/com.watchfacestudio.key037.webp"
+    },
+    {
+      "key": "com.watchfacestudio.hmk_digi_030_hud",
+      "title": "HMKWatch Digital 030 HUD",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.hmk_digi_030_hud",
+      "thumb": "thumbs/com.watchfacestudio.hmk_digi_030_hud.webp"
+    },
+    {
+      "key": "com.amoledwatchfaces.esport",
+      "title": "e-Sport: Watch face",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.amoledwatchfaces.esport",
+      "thumb": "thumbs/com.amoledwatchfaces.esport.webp"
+    },
+    {
+      "key": "com.watchfacestudio.celest5402",
+      "title": "CELEST5402 Retro Digital Watch",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.celest5402",
+      "thumb": "thumbs/com.watchfacestudio.celest5402.webp"
+    },
+    {
+      "key": "com.watchfacestudio.mimix_mx03_09",
+      "title": "MIMIX MX03 09 Digi Watchface",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.mimix_mx03_09",
+      "thumb": "thumbs/com.watchfacestudio.mimix_mx03_09.webp"
+    },
+    {
+      "key": "com.watchfacestudio.celest_ad1860",
+      "title": "CELEST1860 Aviator Watch",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.celest_ad1860",
+      "thumb": "thumbs/com.watchfacestudio.celest_ad1860.webp"
+    },
+    {
+      "key": "com.watchfacestudio.hmk_digi_278_hud",
+      "title": "HMKWatch Digital 278 HUD",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.hmk_digi_278_hud",
+      "thumb": "thumbs/com.watchfacestudio.hmk_digi_278_hud.webp"
+    },
+    {
+      "key": "com.watchfacestudio.hmk_Analog_160",
+      "title": "HMKWatch Analog 160",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.hmk_Analog_160",
+      "thumb": "thumbs/com.watchfacestudio.hmk_Analog_160.webp"
+    },
+    {
+      "key": "com.watchfacestudio.s4uarcticblue",
+      "title": "S4U Arctic Blue watch face",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.s4uarcticblue",
+      "thumb": "thumbs/com.watchfacestudio.s4uarcticblue.webp"
+    },
+    {
+      "key": "com.watchfacestudio.acro_genix_dna",
+      "title": "Acro Genix DnA Digi Watchface",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.acro_genix_dna",
+      "thumb": "thumbs/com.watchfacestudio.acro_genix_dna.webp"
+    },
+    {
+      "key": "com.watchfacestudio.key020",
+      "title": "Key020 Digital Watch Face",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.key020",
+      "thumb": "thumbs/com.watchfacestudio.key020.webp"
+    },
+    {
+      "key": "com.watchfacestudio.tridon",
+      "title": "TRIDON - classic gold analog",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.tridon",
+      "thumb": "thumbs/com.watchfacestudio.tridon.webp"
+    },
+    {
+      "key": "com.watchfacestudio.awffit5",
+      "title": "Fit 5 Watch Face",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.awffit5",
+      "thumb": "thumbs/com.watchfacestudio.awffit5.webp"
+    },
+    {
+      "key": "com.watchfacestudio.samwatch_digital_final_3_2025",
+      "title": "SamWatch Digital Final 3",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.samwatch_digital_final_3_2025",
+      "thumb": "thumbs/com.watchfacestudio.samwatch_digital_final_3_2025.webp"
+    },
+    {
+      "key": "com.watchfacestudio.iwf_001_modern",
+      "title": "IWF001 Modern watch face",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.iwf_001_modern",
+      "thumb": "thumbs/com.watchfacestudio.iwf_001_modern.webp"
+    },
+    {
+      "key": "com.watchfacestudio.Key014",
+      "title": "Digital Watch Face Key 014",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.Key014",
+      "thumb": "thumbs/com.watchfacestudio.Key014.webp"
+    },
+    {
+      "key": "com.watchfacestudio.samwatch_digital_space_2025",
+      "title": "SamWatch Digital Space",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.samwatch_digital_space_2025",
+      "thumb": "thumbs/com.watchfacestudio.samwatch_digital_space_2025.webp"
+    },
+    {
+      "key": "com.watchfacestudio.samwatch_analog_phi_6",
+      "title": "SamWatch Analog Phi 6",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.samwatch_analog_phi_6",
+      "thumb": "thumbs/com.watchfacestudio.samwatch_analog_phi_6.webp"
+    },
+    {
+      "key": "com.watchfacestudio.samwatch_classic_winter_2022",
+      "title": "SamWatch Classic Winter 2022",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.samwatch_classic_winter_2022",
+      "thumb": "thumbs/com.watchfacestudio.samwatch_classic_winter_2022.webp"
+    },
+    {
+      "key": "com.watchfacestudio.acro_genix_digital_reversal",
+      "title": "ACRO Genix Digi Rev watchface",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.acro_genix_digital_reversal",
+      "thumb": "thumbs/com.watchfacestudio.acro_genix_digital_reversal.webp"
+    },
+    {
+      "key": "com.amoledwatchfaces.sportive",
+      "title": "Sportive Watch Face",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.amoledwatchfaces.sportive",
+      "thumb": "thumbs/com.amoledwatchfaces.sportive.webp"
+    },
+    {
+      "key": "com.watchfacestudio.acro_aqua_night_an47",
+      "title": "ACRO Aqua Night AN47 Watchface",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.acro_aqua_night_an47",
+      "thumb": "thumbs/com.watchfacestudio.acro_aqua_night_an47.webp"
+    },
+    {
+      "key": "com.watchfacestudio.key008",
+      "title": "Digital Watch Face Key 008",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.key008",
+      "thumb": "thumbs/com.watchfacestudio.key008.webp"
+    },
+    {
+      "key": "com.watchfacestudio.nightydigital04",
+      "title": "Nighty Digital 04 - watch face",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.nightydigital04",
+      "thumb": "thumbs/com.watchfacestudio.nightydigital04.webp"
+    },
+    {
+      "key": "com.watchfacestudio.awftrondark",
+      "title": "TRON Dark: Watch face",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.awftrondark",
+      "thumb": "thumbs/com.watchfacestudio.awftrondark.webp"
+    },
+    {
+      "key": "com.watchfacestudio.samwatch_2021_christmas",
+      "title": "SamWatch 2021 X-Mas",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.samwatch_2021_christmas",
+      "thumb": "thumbs/com.watchfacestudio.samwatch_2021_christmas.webp"
+    },
+    {
+      "key": "com.watchfacestudio.hmk_digi_275",
+      "title": "HMKWatch Digital 275",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.hmk_digi_275",
+      "thumb": "thumbs/com.watchfacestudio.hmk_digi_275.webp"
+    },
+    {
+      "key": "com.watchfacestudio.mimix_f772ft_flight",
+      "title": "MIMIX F772ft Flight Watchface",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.mimix_f772ft_flight",
+      "thumb": "thumbs/com.watchfacestudio.mimix_f772ft_flight.webp"
+    },
+    {
+      "key": "com.watchfacestudio.pradoxone",
+      "title": "PRADO X1 - Modern Digital",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.pradoxone",
+      "thumb": "thumbs/com.watchfacestudio.pradoxone.webp"
+    },
+    {
+      "key": "com.watchfacestudio.pradox4",
+      "title": "PRADO X4 Digital Retro",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.pradox4",
+      "thumb": "thumbs/com.watchfacestudio.pradox4.webp"
+    },
+    {
+      "key": "com.watchfacestudio.pradox165",
+      "title": "PRADO X165 Digital Watch Face",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.pradox165",
+      "thumb": "thumbs/com.watchfacestudio.pradox165.webp"
+    },
+    {
+      "key": "com.watchfacestudio.christmasni",
+      "title": "Christmas Night - Watch Face",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.christmasni",
+      "thumb": "thumbs/com.watchfacestudio.christmasni.webp"
+    },
+    {
+      "key": "com.watchfacestudio.nightydigital01",
+      "title": "Nighty Digital 01",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.nightydigital01",
+      "thumb": "thumbs/com.watchfacestudio.nightydigital01.webp"
+    },
+    {
+      "key": "com.watchfacestudio.hmk_analog_170",
+      "title": "HMKWatch Analog 170",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.hmk_analog_170",
+      "thumb": "thumbs/com.watchfacestudio.hmk_analog_170.webp"
+    },
+    {
+      "key": "com.watchfacestudio.nightyanalog01",
+      "title": "Nighty Analog 01",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.nightyanalog01",
+      "thumb": "thumbs/com.watchfacestudio.nightyanalog01.webp"
+    },
+    {
+      "key": "com.watchfacestudio.hmk_digi_180",
+      "title": "HMKWatch Digital 180",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.hmk_digi_180",
+      "thumb": "thumbs/com.watchfacestudio.hmk_digi_180.webp"
+    },
+    {
+      "key": "com.watchfacestudio.hmk_digi_263",
+      "title": "HMKWatch Digital 263",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.hmk_digi_263",
+      "thumb": "thumbs/com.watchfacestudio.hmk_digi_263.webp"
+    },
+    {
+      "key": "com.watchfacestudio.hmk_analog_168",
+      "title": "HMKWatch Analog 168",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.hmk_analog_168",
+      "thumb": "thumbs/com.watchfacestudio.hmk_analog_168.webp"
+    },
+    {
+      "key": "com.watchfacestudio.acro_enegy_fit_rev",
+      "title": "ACRO Enegy Fit Rev watchface",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.acro_enegy_fit_rev",
+      "thumb": "thumbs/com.watchfacestudio.acro_enegy_fit_rev.webp"
+    },
+    {
+      "key": "com.watchfacestudio.awffittwo",
+      "title": "Fit TWO Watch Face",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.awffittwo",
+      "thumb": "thumbs/com.watchfacestudio.awffittwo.webp"
+    },
+    {
+      "key": "com.ninewatchface.nine_003e",
+      "title": "9INE 003e: Digital watch face",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.ninewatchface.nine_003e",
+      "thumb": "thumbs/com.ninewatchface.nine_003e.webp"
+    },
+    {
+      "key": "com.gw.anathin3",
+      "title": "Thin 3 - Analog Watch Face",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.gw.anathin3",
+      "thumb": "thumbs/com.gw.anathin3.webp"
+    },
+    {
+      "key": "com.watchfacestudio.hmk_digi_254_k",
+      "title": "HMKWatch Digital 254",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.hmk_digi_254_k",
+      "thumb": "thumbs/com.watchfacestudio.hmk_digi_254_k.webp"
+    },
+    {
+      "key": "com.gw.anathin2",
+      "title": "Thin 2 - Analog watch face",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.gw.anathin2",
+      "thumb": "thumbs/com.gw.anathin2.webp"
+    },
+    {
+      "key": "com.watchfacestudio.hmk_digi_140_k",
+      "title": "HMKWatch Digital 140",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.hmk_digi_140_k",
+      "thumb": "thumbs/com.watchfacestudio.hmk_digi_140_k.webp"
+    },
+    {
+      "key": "com.watchfacestudio.bwhybrid1",
+      "title": "WatchBase. B&W Hybrid",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.bwhybrid1",
+      "thumb": "thumbs/com.watchfacestudio.bwhybrid1.webp"
+    },
+    {
+      "key": "com.watchfacestudio.shine_360",
+      "title": "Shine 360 - digital watch face",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.shine_360",
+      "thumb": "thumbs/com.watchfacestudio.shine_360.webp"
+    },
+    {
+      "key": "com.watchfacestudio.mj241",
+      "title": "MJ Gold Hybrid MJ241",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.mj241",
+      "thumb": "thumbs/com.watchfacestudio.mj241.webp"
+    },
+    {
+      "key": "com.watchfacestudio.samwatch_texture_b_2021",
+      "title": "SamWatch Texture B 2021",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.samwatch_texture_b_2021",
+      "thumb": "thumbs/com.watchfacestudio.samwatch_texture_b_2021.webp"
+    },
+    {
+      "key": "com.watchfacestudio.ia50",
+      "title": "IA50 Hybrid Watchface",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.ia50",
+      "thumb": "thumbs/com.watchfacestudio.ia50.webp"
+    },
+    {
+      "key": "com.watchfacestudio.kronolog_alpha",
+      "title": "Kronolog Alpha classic analog",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.kronolog_alpha",
+      "thumb": "thumbs/com.watchfacestudio.kronolog_alpha.webp"
+    },
+    {
+      "key": "com.watchfacestudio.samwatch_military_v",
+      "title": "SamWatch Military V",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.samwatch_military_v",
+      "thumb": "thumbs/com.watchfacestudio.samwatch_military_v.webp"
+    },
+    {
+      "key": "com.amoledwatchfaces.leandigital",
+      "title": "Lean Digital Watch Face",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.amoledwatchfaces.leandigital",
+      "thumb": "thumbs/com.amoledwatchfaces.leandigital.webp"
+    },
+    {
+      "key": "com.watchfacestudio.acro_minimal_point_sports",
+      "title": "ACRO Mini Point Sports Watch",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.acro_minimal_point_sports",
+      "thumb": "thumbs/com.watchfacestudio.acro_minimal_point_sports.webp"
+    },
+    {
+      "key": "com.watchfacestudio.celest_ad2360",
+      "title": "CELEST2360 Dress Watch",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.celest_ad2360",
+      "thumb": "thumbs/com.watchfacestudio.celest_ad2360.webp"
+    },
+    {
+      "key": "com.watchfacestudio.awfdashanalog",
+      "title": "Dash Analog Watch face",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.awfdashanalog",
+      "thumb": "thumbs/com.watchfacestudio.awfdashanalog.webp"
+    },
+    {
+      "key": "com.watchfacestudio.lucid_dark",
+      "title": "Lucid Dark digital watch face",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.lucid_dark",
+      "thumb": "thumbs/com.watchfacestudio.lucid_dark.webp"
+    },
+    {
+      "key": "com.watchfacestudio.hmk_digi_163",
+      "title": "HMKWatch Digital 163",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.hmk_digi_163",
+      "thumb": "thumbs/com.watchfacestudio.hmk_digi_163.webp"
+    },
+    {
+      "key": "com.watchfacestudio.sh005_foxtrot_2",
+      "title": "SH005 Saat Yüzü",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.sh005_foxtrot_2",
+      "thumb": "thumbs/com.watchfacestudio.sh005_foxtrot_2.webp"
+    },
+    {
+      "key": "com.watchfacestudio.hmk_analog_139",
+      "title": "HMKWatch Analog 139",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.hmk_analog_139",
+      "thumb": "thumbs/com.watchfacestudio.hmk_analog_139.webp"
+    },
+    {
+      "key": "com.watchfacestudio.hmk_digi_134_Re",
+      "title": "HMKWatch Digital 134 Re",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.hmk_digi_134_Re",
+      "thumb": "thumbs/com.watchfacestudio.hmk_digi_134_Re.webp"
+    },
+    {
+      "key": "wb.tactical.analog",
+      "title": "WatchBase. Tactical Watch face",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=wb.tactical.analog",
+      "thumb": "thumbs/wb.tactical.analog.webp"
+    },
+    {
+      "key": "com.watchfacestudio.ia61",
+      "title": "IA61 Digital Watchface",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.ia61",
+      "thumb": "thumbs/com.watchfacestudio.ia61.webp"
+    },
+    {
+      "key": "com.watchfacestudio.awfladiesrun",
+      "title": "Ladies RUN: Watch face",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.awfladiesrun",
+      "thumb": "thumbs/com.watchfacestudio.awfladiesrun.webp"
+    },
+    {
+      "key": "wb.pilot.turbine",
+      "title": "WatchBase. Pilot Turbine",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=wb.pilot.turbine",
+      "thumb": "thumbs/wb.pilot.turbine.webp"
+    },
+    {
+      "key": "wb.illuminator.hybrid",
+      "title": "WatchBase. illuminator",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=wb.illuminator.hybrid",
+      "thumb": "thumbs/wb.illuminator.hybrid.webp"
+    },
+    {
+      "key": "com.watchfacestudio.awfinfograph",
+      "title": "InfoGraph Watch Face",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.awfinfograph",
+      "thumb": "thumbs/com.watchfacestudio.awfinfograph.webp"
+    },
+    {
+      "key": "com.watchfacestudio.dream110",
+      "title": "Dream 110 - Digital Watch Face",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.dream110",
+      "thumb": "thumbs/com.watchfacestudio.dream110.webp"
+    },
+    {
+      "key": "com.messa.messalx33",
+      "title": "Messa Watch Face Digital DW21",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.messa.messalx33",
+      "thumb": "thumbs/com.messa.messalx33.webp"
+    },
+    {
+      "key": "com.watchfacestudio.ia20",
+      "title": "IA20 Hybrid Watchface",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.ia20",
+      "thumb": "thumbs/com.watchfacestudio.ia20.webp"
+    },
+    {
+      "key": "com.messa.messabn79",
+      "title": "Classic Watch Face Messa Green",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.messa.messabn79",
+      "thumb": "thumbs/com.messa.messabn79.webp"
+    },
+    {
+      "key": "com.valueoftime.vot_049",
+      "title": "VOT Watch 049(Lite)",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.valueoftime.vot_049",
+      "thumb": "thumbs/com.valueoftime.vot_049.webp"
+    },
+    {
+      "key": "com.watchfacestudio.dadam35",
+      "title": "DADAM35: Sci-Fi Metal Dial",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.dadam35",
+      "thumb": "thumbs/com.watchfacestudio.dadam35.webp"
+    },
+    {
+      "key": "com.watchfacestudio.awfdashdigital",
+      "title": "Dash Digital: Watch face",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.awfdashdigital",
+      "thumb": "thumbs/com.watchfacestudio.awfdashdigital.webp"
+    },
+    {
+      "key": "com.watchfacestudio.hmk_digi_257",
+      "title": "HMKWatch Digital 257",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.hmk_digi_257",
+      "thumb": "thumbs/com.watchfacestudio.hmk_digi_257.webp"
+    },
+    {
+      "key": "com.messa.messabn63",
+      "title": "Messa Watch Face BN63 Business",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.messa.messabn63",
+      "thumb": "thumbs/com.messa.messabn63.webp"
+    },
+    {
+      "key": "com.valueoftime.vot_037",
+      "title": "VOT Watch 037(Lite)",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.valueoftime.vot_037",
+      "thumb": "thumbs/com.valueoftime.vot_037.webp"
+    },
+    {
+      "key": "com.watchfacestudio.pilonight",
+      "title": "Pilonight - watch face",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.pilonight",
+      "thumb": "thumbs/com.watchfacestudio.pilonight.webp"
+    },
+    {
+      "key": "com.watchfacestudio.dream64",
+      "title": "Dream 64 Digital watch face",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.dream64",
+      "thumb": "thumbs/com.watchfacestudio.dream64.webp"
+    },
+    {
+      "key": "com.watchfacestudio.petalswatchface",
+      "title": "Petals Digital Watch Face",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.petalswatchface",
+      "thumb": "thumbs/com.watchfacestudio.petalswatchface.webp"
+    },
+    {
+      "key": "com.watchfacestudio.automanight",
+      "title": "Automanight - watch face",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.automanight",
+      "thumb": "thumbs/com.watchfacestudio.automanight.webp"
+    },
+    {
+      "key": "com.futorum.w35",
+      "title": "Weather watch face W3",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.futorum.w35",
+      "thumb": "thumbs/com.futorum.w35.webp"
+    },
+    {
+      "key": "com.valueoftime.vot_029",
+      "title": "VOT Watch 029",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.valueoftime.vot_029",
+      "thumb": "thumbs/com.valueoftime.vot_029.webp"
+    },
+    {
+      "key": "com.amoledwatchfaces.athlete1",
+      "title": "Athlete 1 Watch face",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.amoledwatchfaces.athlete1",
+      "thumb": "thumbs/com.amoledwatchfaces.athlete1.webp"
+    },
+    {
+      "key": "com.watchfacestudio.vot_014_g",
+      "title": "VOT Watch 014",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.vot_014_g",
+      "thumb": "thumbs/com.watchfacestudio.vot_014_g.webp"
+    },
+    {
+      "key": "com.watchfacestudio.mj212",
+      "title": "Digital Watch Face MJ212",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.mj212",
+      "thumb": "thumbs/com.watchfacestudio.mj212.webp"
+    },
+    {
+      "key": "com.watchfacestudio.nightytype",
+      "title": "Nighty Type",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.nightytype",
+      "thumb": "thumbs/com.watchfacestudio.nightytype.webp"
+    },
+    {
+      "key": "com.watchfacestudio.sh013_technician",
+      "title": "SH013 Saat Yüzü",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.sh013_technician",
+      "thumb": "thumbs/com.watchfacestudio.sh013_technician.webp"
+    },
+    {
+      "key": "com.watchfacestudio.dream105",
+      "title": "Dream 105 - Digital watch face",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.dream105",
+      "thumb": "thumbs/com.watchfacestudio.dream105.webp"
+    },
+    {
+      "key": "com.watchfacestudio.dream104",
+      "title": "Dream 104 Analog Watch Face",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.dream104",
+      "thumb": "thumbs/com.watchfacestudio.dream104.webp"
+    },
+    {
+      "key": "com.watchfacestudio.awfactiveanalog",
+      "title": "Active Analog Watch Face",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.awfactiveanalog",
+      "thumb": "thumbs/com.watchfacestudio.awfactiveanalog.webp"
+    },
+    {
+      "key": "com.watchfacestudio.sh017_interceptor",
+      "title": "SH017 Watch Face, WearOS watch",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.sh017_interceptor",
+      "thumb": "thumbs/com.watchfacestudio.sh017_interceptor.webp"
+    },
+    {
+      "key": "com.watchfacestudio.weather_WF",
+      "title": "Weather watch face W1",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.weather_WF",
+      "thumb": "thumbs/com.watchfacestudio.weather_WF.webp"
+    },
+    {
+      "key": "com.amoledwatchfaces.rushe",
+      "title": "Rush E: Watch face",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.amoledwatchfaces.rushe",
+      "thumb": "thumbs/com.amoledwatchfaces.rushe.webp"
+    },
+    {
+      "key": "com.watchfacestudio.sh001_electronic",
+      "title": "SH001 Saat Yüzü",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.sh001_electronic",
+      "thumb": "thumbs/com.watchfacestudio.sh001_electronic.webp"
+    },
+    {
+      "key": "com.watchfacestudio.ia43",
+      "title": "IA43 Analog Watchface",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.ia43",
+      "thumb": "thumbs/com.watchfacestudio.ia43.webp"
+    },
+    {
+      "key": "com.watchfacestudio.sh007_pilot",
+      "title": "SH007 Watch Face, WearOS watch",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.sh007_pilot",
+      "thumb": "thumbs/com.watchfacestudio.sh007_pilot.webp"
+    },
+    {
+      "key": "com.watchfacestudio.celaena2",
+      "title": "AE CELAENA (HYBRID)",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.celaena2",
+      "thumb": "thumbs/com.watchfacestudio.celaena2.webp"
+    },
+    {
+      "key": "com.watchfacestudio.awfmovehyb",
+      "title": "Move: Watch face",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.awfmovehyb",
+      "thumb": "thumbs/com.watchfacestudio.awfmovehyb.webp"
+    },
+    {
+      "key": "com.watchfacestudio.awfdigital1",
+      "title": "Digital 1 Watch face",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.awfdigital1",
+      "thumb": "thumbs/com.watchfacestudio.awfdigital1.webp"
+    },
+    {
+      "key": "com.watchfacestudio.awftrueanalog",
+      "title": "Pear Analog Watch Face",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.awftrueanalog",
+      "thumb": "thumbs/com.watchfacestudio.awftrueanalog.webp"
+    },
+    {
+      "key": "com.watchfacestudio.awfrun2",
+      "title": "RUN 2: Watch face",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.awfrun2",
+      "thumb": "thumbs/com.watchfacestudio.awfrun2.webp"
+    },
+    {
+      "key": "com.amoledwatchfaces.os3digital",
+      "title": "OS 3 Digital: Watch face",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.amoledwatchfaces.os3digital",
+      "thumb": "thumbs/com.amoledwatchfaces.os3digital.webp"
+    },
+    {
+      "key": "com.watchfacestudio.awfpacepro",
+      "title": "Pace PRO: Watch face",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.awfpacepro",
+      "thumb": "thumbs/com.watchfacestudio.awfpacepro.webp"
+    },
+    {
+      "key": "com.gw.sa",
+      "title": "Simplicity Analog",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.gw.sa",
+      "thumb": "thumbs/com.gw.sa.webp"
+    },
+    {
+      "key": "com.watchfacestudio.awfpolarevent",
+      "title": "Polar Event: Watch face",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.awfpolarevent",
+      "thumb": "thumbs/com.watchfacestudio.awfpolarevent.webp"
+    },
+    {
+      "key": "com.watchfacestudio.awfmnmlglow",
+      "title": "MNML Glow: Watch face",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.awfmnmlglow",
+      "thumb": "thumbs/com.watchfacestudio.awfmnmlglow.webp"
+    },
+    {
+      "key": "com.watchfacestudio.hmk_a_152",
+      "title": "HMKWatch Analog 152",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.hmk_a_152",
+      "thumb": "thumbs/com.watchfacestudio.hmk_a_152.webp"
+    },
+    {
+      "key": "com.watchfacestudio.hmk_analog_125",
+      "title": "HMKWatch Analog 125",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.hmk_analog_125",
+      "thumb": "thumbs/com.watchfacestudio.hmk_analog_125.webp"
+    },
+    {
+      "key": "com.watchfacestudio.awfrun",
+      "title": "RUN PRO: Watch face",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.awfrun",
+      "thumb": "thumbs/com.watchfacestudio.awfrun.webp"
+    },
+    {
+      "key": "com.watchfacestudio.awfpolaranalog",
+      "title": "Polar Analog: Watch face",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.awfpolaranalog",
+      "thumb": "thumbs/com.watchfacestudio.awfpolaranalog.webp"
+    },
+    {
+      "key": "com.akchimwf.neonwatchface2",
+      "title": "Neon Saat Yüzü AKM Wear OS",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.akchimwf.neonwatchface2",
+      "thumb": "thumbs/com.akchimwf.neonwatchface2.webp"
+    },
+    {
+      "key": "com.watchfacestudio.awfcleandigital",
+      "title": "Clean Digital: Watch face",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.awfcleandigital",
+      "thumb": "thumbs/com.watchfacestudio.awfcleandigital.webp"
+    },
+    {
+      "key": "com.singulardials.headhunter",
+      "title": "H.eadhunter / WearOS watchface",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.singulardials.headhunter",
+      "thumb": "thumbs/com.singulardials.headhunter.webp"
+    },
+    {
+      "key": "com.tks.noir",
+      "title": "TKS 10 Noir Watch Face",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.tks.noir",
+      "thumb": "thumbs/com.tks.noir.webp"
+    },
+    {
+      "key": "com.watch.richface.challenger",
+      "title": "Challenger: Hybrid Watch Face",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watch.richface.challenger",
+      "thumb": "thumbs/com.watch.richface.challenger.webp"
+    },
+    {
+      "key": "com.watchfacestudio.dream43",
+      "title": "Dream 43 analog watch face",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.dream43",
+      "thumb": "thumbs/com.watchfacestudio.dream43.webp"
+    },
+    {
+      "key": "com.watchfacestudio.hmk_analog_164_F",
+      "title": "HMKWatch Analog 164 F",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.hmk_analog_164_F",
+      "thumb": "thumbs/com.watchfacestudio.hmk_analog_164_F.webp"
+    },
+    {
+      "key": "com.watchfacestudio.hmk_digi_084",
+      "title": "HMKWatch Digital 084",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.hmk_digi_084",
+      "thumb": "thumbs/com.watchfacestudio.hmk_digi_084.webp"
+    },
+    {
+      "key": "com.watchfacestudio.s4urconefree",
+      "title": "S4U RC ONE - Basic watch face",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.s4urconefree",
+      "thumb": "thumbs/com.watchfacestudio.s4urconefree.webp"
+    },
+    {
+      "key": "com.watchfacestudio.samwatch_basic_2021",
+      "title": "SamWatch Basic 2024",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.samwatch_basic_2021",
+      "thumb": "thumbs/com.watchfacestudio.samwatch_basic_2021.webp"
+    },
+    {
+      "key": "com.watchfacestudio.samwatch_basic_2_2021",
+      "title": "SamWatch Basic 2 2024",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.samwatch_basic_2_2021",
+      "thumb": "thumbs/com.watchfacestudio.samwatch_basic_2_2021.webp"
+    },
+    {
+      "key": "com.watchfacestudio.samwatch_basic_3_2021",
+      "title": "SamWatch Basic 3 2024",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.samwatch_basic_3_2021",
+      "thumb": "thumbs/com.watchfacestudio.samwatch_basic_3_2021.webp"
+    },
+    {
+      "key": "com.watchfacestudio.samwatch_scenery_2024_kr_dokdo",
+      "title": "SamWatch Scenery 2024 KR Dokdo",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.samwatch_scenery_2024_kr_dokdo",
+      "thumb": "thumbs/com.watchfacestudio.samwatch_scenery_2024_kr_dokdo.webp"
+    },
+    {
+      "key": "com.watchfacestudio.simple_watch",
+      "title": "The Legacy Watch Face",
+      "confidence": "strong",
+      "linkType": "verified",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.simple_watch",
+      "thumb": "thumbs/com.watchfacestudio.simple_watch.webp"
+    }
+  ],
+  "meta": {
+    "total": 416,
+    "strong": 414,
+    "candidates": 0,
+    "apps": 2,
+    "direct": 416
+  }
+}
