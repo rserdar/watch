@@ -1,25 +1,40 @@
 ---
 import '../styles/global.css';
+import { withBase } from '../lib/url';
 
 interface Props {
   title?: string;
+  description?: string;
 }
 
-const { title = 'Saat Tema Galerisi' } = Astro.props;
+const {
+  title = 'Saat Tema Galerisi',
+  description = 'Wear OS saat kadranı koleksiyonu: ara, filtrele, favorilerini ayır.',
+} = Astro.props;
 ---
 
 <!doctype html>
 <html lang="tr">
   <head>
     <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+    <meta name="description" content={description} />
     <meta name="robots" content="noindex,nofollow" />
     <meta name="referrer" content="no-referrer" />
     <meta name="theme-color" content="#101418" />
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="color-scheme" content="dark" />
+    <link rel="icon" type="image/svg+xml" href={withBase('favicon.svg')} />
+    <link rel="icon" href={withBase('favicon.ico')} sizes="32x32" />
     <title>{title}</title>
+    <slot name="head" />
   </head>
-  <body class="min-h-screen antialiased selection:bg-emerald-200 selection:text-slate-900">
+  <body class="min-h-dvh antialiased selection:bg-emerald-200 selection:text-slate-900">
+    <a
+      href="#main"
+      class="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-50 focus:rounded-lg focus:bg-accent focus:px-4 focus:py-2 focus:font-semibold focus:text-accent-ink"
+    >
+      İçeriğe geç
+    </a>
     <slot />
   </body>
 </html>

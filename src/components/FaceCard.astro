@@ -1,0 +1,54 @@
+---
+import type { Face } from '../lib/faces';
+import { developerOf, displayTags, isArchived } from '../lib/faces';
+import { normalize } from '../lib/text';
+import { faceUrl } from '../lib/url';
+import FaceThumb from './FaceThumb.astro';
+import FavoriteButton from './FavoriteButton.astro';
+import TagList from './TagList.astro';
+
+interface Props {
+  face: Face;
+  /** Tüm kartlar arasındaki genel sıra ("Son edinilen"). */
+  order: number;
+  hidden?: boolean;
+  priority?: boolean;
+}
+
+const { face, order, hidden = false, priority = false } = Astro.props;
+const { data } = face;
+const kind = isArchived(data) ? 'archived' : data.confidence;
+const developer = developerOf(data);
+// data-* öznitelikleri istemci filtresinin (src/scripts/gallery.ts) girdisidir.
+---
+
+<article
+  data-face
+  data-id={face.id}
+  data-key={data.key}
+  data-kind={kind}
+  data-direct={data.linkType === 'search' ? '0' : '1'}
+  data-tags={data.tags.join('|')}
+  data-developer={developer?.id}
+  data-developer-name={developer?.name}
+  data-title={normalize(data.title)}
+  data-name={data.title}
+  data-order={order}
+  hidden={hidden}
+  class="@container relative min-w-0 rounded-2xl border border-edge bg-panel transition-colors hover:border-accent/40 has-focus-visible:border-accent"
+>
+  <a
+    href={faceUrl(face.id)}
+    data-astro-prefetch
+    class="flex h-full flex-col rounded-[inherit] focus-visible:outline-offset-2"
+  >
+    <FaceThumb face={data} priority={priority} data-thumb class="aspect-[1.18] rounded-t-[inherit]" />
+    <div class="grid content-start gap-1.5 p-2.5 @[13rem]:gap-2 @[13rem]:p-3.5">
+      <TagList tags={displayTags(data)} class="text-[0.62rem] @[13rem]:text-[0.68rem]" />
+      <h3 class="line-clamp-2 text-[0.83rem] leading-tight font-semibold wrap-anywhere @[13rem]:text-[0.95rem]">
+        {data.title}
+      </h3>
+    </div>
+  </a>
+  <FavoriteButton faceKey={data.key} title={data.title} class="absolute top-1.5 right-1.5" />
+</article>

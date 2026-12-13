@@ -1,0 +1,76 @@
+---
+import { Icon } from 'astro-icon/components';
+import type { Face, FaceDeveloper } from '../lib/faces';
+import { withBase } from '../lib/url';
+import FaceCard from './FaceCard.astro';
+
+interface Props {
+  developer: FaceDeveloper;
+  /** Aynı geliştiricinin diğer (aktif) temaları, gösterilen tema hariç. */
+  faces: Face[];
+  limit?: number;
+}
+
+const { developer, faces, limit = 12 } = Astro.props;
+const shown = faces.slice(0, limit);
+const format = new Intl.NumberFormat('tr-TR').format;
+const galleryUrl = withBase(`?g=all&d=${encodeURIComponent(developer.id)}`);
+const heading =
+  developer.source === 'developer'
+    ? `${developer.name} koleksiyonunda başka temalar`
+    : `Aynı paket ailesinden (${developer.name}) başka temalar`;
+---
+
+<section aria-labelledby="developer-heading" class="mt-12 border-t border-edge pt-8 lg:mt-16">
+  <div class="flex flex-wrap items-end justify-between gap-x-4 gap-y-2">
+    <div class="min-w-0">
+      <p class="text-xs font-bold tracking-[0.16em] text-accent uppercase">
+        {developer.source === 'developer' ? 'Geliştirici' : 'Paket ailesi'}
+      </p>
+      <h2 id="developer-heading" class="mt-1 scroll-mt-24 text-lg font-semibold text-balance sm:text-xl">
+        {heading}
+        <span class="text-muted tabular-nums"> · {format(faces.length)}</span>
+      </h2>
+    </div>
+    <div class="flex flex-wrap gap-2 text-sm">
+      {
+        developer.url && (
+          <a
+            href={developer.url}
+            target="_blank"
+            rel="noopener noreferrer"
+            class="inline-flex min-h-10 items-center gap-1.5 rounded-full border border-edge px-3.5 font-semibold text-ink hover:border-accent/60"
+          >
+            Play’deki sayfası
+            <Icon name="lucide:external-link" aria-hidden="true" class="size-3.5" />
+          </a>
+        )
+      }
+      {
+        faces.length > shown.length && (
+          <a
+            href={galleryUrl}
+            class="inline-flex min-h-10 items-center gap-1 rounded-full border border-accent/50 bg-accent/10 px-3.5 font-semibold text-accent hover:bg-accent/20"
+          >
+            Tümünü galeride gör
+            <Icon name="lucide:chevron-right" aria-hidden="true" class="size-4" />
+          </a>
+        )
+      }
+    </div>
+  </div>
+
+  <!-- Mobil: yana kaydırılan satır; sm+: grid. -->
+  <ul
+    data-related
+    class="bleed mt-4 flex snap-x scroll-px-4 gap-3 overflow-x-auto pb-2 scrollbar-none sm:mx-0 sm:grid sm:grid-cols-[repeat(auto-fill,minmax(10.5rem,1fr))] sm:gap-4 sm:overflow-visible sm:px-0 xl:grid-cols-[repeat(auto-fill,minmax(12rem,1fr))]"
+  >
+    {
+      shown.map((face) => (
+        <li class="grid w-[44%] shrink-0 snap-start sm:w-auto">
+          <FaceCard face={face} order={face.data.order} />
+        </li>
+      ))
+    }
+  </ul>
+</section>

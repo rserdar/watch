@@ -1,0 +1,25 @@
+---
+import type { HTMLAttributes } from 'astro/types';
+import { DEFAULT_TAG_STYLE, TAG_STYLES } from '../lib/faces';
+
+interface Props extends HTMLAttributes<'ul'> {
+  tags: string[];
+}
+
+const { tags, class: className, ...rest } = Astro.props;
+---
+
+<ul class:list={['flex flex-wrap gap-1 font-semibold', className]} {...rest}>
+  {
+    tags.map((tag) => (
+      <li
+        class:list={[
+          'inline-flex items-center rounded-full border px-2 py-0.5 leading-tight',
+          TAG_STYLES[tag] ?? DEFAULT_TAG_STYLE,
+        ]}
+      >
+        {tag}
+      </li>
+    ))
+  }
+</ul>

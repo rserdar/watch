@@ -1,0 +1,37 @@
+---
+import { Icon } from 'astro-icon/components';
+
+interface Props {
+  faceKey: string;
+  title: string;
+  variant?: 'icon' | 'label';
+  class?: string;
+}
+
+const { faceKey, title, variant = 'icon', class: className } = Astro.props;
+// Favoriler localStorage'da tutulur; durum ve tıklama src/scripts/favorites.ts'de.
+// JS olmadan işe yaramayacağı için `hidden` başlar, betik görünür yapar.
+---
+
+<button
+  type="button"
+  hidden
+  data-favorite={faceKey}
+  data-title={title}
+  aria-pressed="false"
+  aria-label={`${title}: favorilere ekle`}
+  class:list={[
+    'group/fav border border-edge text-ink transition-colors hover:border-accent/60 active:scale-95 motion-safe:transition-transform',
+    variant === 'icon'
+      ? 'grid size-11 place-items-center rounded-full bg-canvas/85 backdrop-blur-sm'
+      : 'inline-flex min-h-12 items-center justify-center gap-2 rounded-xl bg-panel px-4 text-sm font-bold',
+    className,
+  ]}
+>
+  <Icon
+    name="lucide:star"
+    aria-hidden="true"
+    class="size-4 shrink-0 transition-colors group-aria-pressed/fav:fill-star group-aria-pressed/fav:text-star"
+  />
+  {variant === 'label' && <span data-favorite-label>Favorile</span>}
+</button>

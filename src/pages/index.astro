@@ -1,75 +1,141 @@
 ---
+import { getCollection } from 'astro:content';
 import Layout from '../layouts/Layout.astro';
 import Hero from '../components/Hero.astro';
-import GalleryControls from '../components/GalleryControls.astro';
-import CardTemplate from '../components/CardTemplate.astro';
-import DetailDialog from '../components/DetailDialog.astro';
-import data from '../data/temalar.json';
-import archivedData from '../data/adaya-veda-edenler.json';
+import GalleryToolbar from '../components/GalleryToolbar.astro';
+import TagFilters from '../components/TagFilters.astro';
+import FilterSheet from '../components/FilterSheet.astro';
+import FaceCard from '../components/FaceCard.astro';
+import SiteFooter from '../components/SiteFooter.astro';
+import { FILTER_TAGS } from '../lib/faces';
 
-const inlineData = JSON.stringify({ ...data, archived: archivedData.faces })
-  .replaceAll('<', '\\u003c')
-  .replaceAll('>', '\\u003e')
-  .replaceAll('&', '\\u0026');
+const byOrder = <T extends { data: { order: number } }>(a: T, b: T) => a.data.order - b.data.order;
+const faces = (await getCollection('faces')).toSorted(byOrder);
+const archive = (await getCollection('archive')).toSorted(byOrder);
+
+const PAGE_SIZE = 24;
+const strong = faces.filter((face) => face.data.confidence === 'strong');
+const apps = faces.filter((face) => face.data.confidence === 'app');
+const direct = faces.filter((face) => face.data.linkType !== 'search');
+
+const tags = [
+  ...FILTER_TAGS.map((tag) => ({
+    id: tag,
+    label: tag,
+    count: faces.filter((face) => face.data.tags.includes(tag)).length,
+  })),
+  { id: 'untagged', label: 'Etiketsiz', count: faces.filter((face) => face.data.tags.length === 0).length },
+];
+
+// Varsayılan görünüm (Temalar) ve ilk sayfa sunucuda hazır gelir; JS sadece filtreler.
+const cards = [...faces, ...archive];
+const initiallyVisible = new Set(strong.slice(0, PAGE_SIZE).map((face) => face.id));
 ---
 
 <Layout title="Saat Tema Galerisi">
-  <Hero
-    total={data.meta.total}
-    direct={data.meta.direct}
-    apps={data.meta.apps}
-    archived={archivedData.meta.total}
-  />
+  <noscript slot="head">
+    <style>
+      [data-face][data-kind='strong'] {
+        display: block !important;
+      }
+    </style>
+  </noscript>
 
-  <main class="mx-auto w-[min(calc(100%-2rem),1260px)]">
-    <GalleryControls />
+  <Hero total={faces.length} direct={direct.length} apps={apps.length} archived={archive.length} />
 
-    <p id="data-note" class="mt-[0.55rem] mb-[0.95rem] text-[0.74rem] text-muted">
-      Aktif listedeki tüm temalar gerçek WebP görselleri ve doğrudan Google Play bağlantılarıyla gösterilir; kaldırılan veya görselsiz kayıtlar “Adaya veda edenler” sekmesinde arşivlenir.
-    </p>
-
-    <section
-      id="grid"
-      aria-label="Saat temaları"
-      class="grid grid-cols-2 items-stretch gap-[0.65rem] min-[600px]:grid-cols-3 min-[600px]:gap-[0.9rem] min-[800px]:grid-cols-4 min-[1050px]:grid-cols-5 min-[1290px]:grid-cols-6"
-    ></section>
-
-    <div
-      id="empty"
-      hidden
-      class="rounded-[0.8rem] border border-dashed border-edge px-4 py-8 text-center text-muted"
+  <div class="wrap lg:grid lg:grid-cols-[14rem_minmax(0,1fr)] lg:gap-8 xl:grid-cols-[16rem_minmax(0,1fr)]">
+    <aside
+      class="hidden lg:sticky lg:top-4 lg:block lg:max-h-[calc(100dvh-2rem)] lg:self-start lg:overflow-y-auto lg:pt-4 lg:scrollbar-none"
+      aria-labelledby="tags-heading"
     >
-      <h2 class="text-[1.1rem] font-semibold text-ink">Kayıt bulunamadı</h2>
-      <p id="empty-text" class="mt-2 text-sm"></p>
-    </div>
+      <h2 id="tags-heading" class="mb-2 px-3 text-xs font-bold tracking-[0.16em] text-muted uppercase">Etiketler</h2>
+      <TagFilters tags={tags} />
+    </aside>
 
-    <div class="py-[1.1rem] text-center">
-      <button
-        type="button"
-        id="more"
-        hidden
-        class="inline-grid min-h-[44px] min-w-[180px] place-items-center rounded-[0.6rem] border border-edge bg-panel px-[0.85rem] py-[0.7rem] text-[0.8rem] font-bold text-ink transition-colors hover:border-accent/60"
+    <main id="main" class="min-w-0" data-page-size={PAGE_SIZE}>
+      <GalleryToolbar
+        counts={{
+          strong: strong.length,
+          apps: apps.length,
+          all: faces.length,
+          direct: direct.length,
+          archived: archive.length,
+        }}
+      />
+
+      <div id="developer-filter" hidden class="mt-3 flex items-center gap-2 rounded-xl border border-accent/40 bg-accent/10 py-1.5 pr-1.5 pl-3.5 text-sm">
+        <span class="min-w-0 flex-1 truncate">
+          <span class="text-muted">Geliştirici:</span>
+          <b id="developer-filter-name" class="font-semibold text-accent"></b>
+        </span>
+        <button
+          type="button"
+          id="developer-filter-clear"
+          class="min-h-9 shrink-0 rounded-lg px-3 font-semibold text-ink hover:bg-accent/15"
+        >
+          Kaldır
+        </button>
+      </div>
+
+      <div class="flex items-center justify-between gap-3 py-3">
+        <p id="count" class="text-[0.78rem] text-muted tabular-nums" aria-live="polite">
+          {strong.length} sonuç
+        </p>
+        <label class="flex items-center gap-2 text-[0.78rem] text-muted">
+          <span class="sr-only sm:not-sr-only">Sırala</span>
+          <select
+            id="sort"
+            class="min-h-9 rounded-lg border border-edge bg-panel px-2 text-[0.78rem] text-ink"
+          >
+            <option value="recent">Son edinilen</option>
+            <option value="name">Ada göre A–Z</option>
+          </select>
+        </label>
+      </div>
+
+      <h2 id="grid-heading" class="sr-only">Saat temaları</h2>
+      <section
+        id="grid"
+        aria-labelledby="grid-heading"
+        class="grid grid-cols-2 gap-3 sm:grid-cols-[repeat(auto-fill,minmax(10.5rem,1fr))] sm:gap-4 xl:grid-cols-[repeat(auto-fill,minmax(12rem,1fr))]"
       >
-        24 tema daha göster
-      </button>
-    </div>
+        {
+          cards.map((face, order) => (
+            <FaceCard
+              face={face}
+              order={order}
+              hidden={!initiallyVisible.has(face.id)}
+              priority={order < 4}
+            />
+          ))
+        }
+      </section>
 
-    <noscript>
-      <p class="py-4 text-sm text-muted">
-        Temaları görüntülemek için JavaScript’i etkinleştir.
-      </p>
-    </noscript>
-  </main>
+      <div
+        id="empty"
+        hidden
+        class="rounded-2xl border border-dashed border-edge px-4 py-10 text-center text-muted"
+      >
+        <h2 class="text-lg font-semibold text-ink">Kayıt bulunamadı</h2>
+        <p id="empty-text" class="mt-2 text-sm"></p>
+      </div>
 
-  <footer class="mx-auto w-[min(calc(100%-2rem),1260px)] pb-[1.2rem] text-[0.7rem] text-muted">
-    Saat Tema Galerisi
-    <span class="block">Özel çalışma kopyası · Takeout’tan aktarıldı</span>
-  </footer>
+      <div id="more-zone" class="py-6 text-center">
+        <button
+          type="button"
+          id="more"
+          hidden
+          class="min-h-12 w-full rounded-xl border border-edge bg-panel px-5 text-sm font-bold text-ink transition-colors hover:border-accent/60 sm:w-auto"
+        >
+          {PAGE_SIZE} tema daha göster
+        </button>
+      </div>
+    </main>
+  </div>
 
-  <DetailDialog />
-  <CardTemplate />
+  <SiteFooter />
+  <FilterSheet tags={tags} />
 
-  <script type="application/json" id="gallery-data" is:inline set:html={inlineData} />
   <script>
     import '../scripts/gallery';
   </script>

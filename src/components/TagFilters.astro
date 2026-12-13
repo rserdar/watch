@@ -1,0 +1,41 @@
+---
+interface Props {
+  tags: { id: string; label: string; count: number }[];
+  /** Aynı bileşen hem masaüstü yan panelde hem mobil sayfada kullanılır. */
+  layout?: 'sidebar' | 'sheet';
+}
+
+const { tags, layout = 'sidebar' } = Astro.props;
+const format = new Intl.NumberFormat('tr-TR').format;
+const all = [{ id: 'all', label: 'Tüm etiketler', count: undefined }, ...tags];
+---
+
+<div
+  role="group"
+  aria-label="Etiket filtresi"
+  class:list={['flex flex-wrap gap-2', layout === 'sidebar' && 'lg:flex-col lg:gap-1']}
+>
+  {
+    all.map((tag) => (
+      <button
+        type="button"
+        data-tag={tag.id}
+        aria-pressed={tag.id === 'all' ? 'true' : 'false'}
+        class:list={[
+          'group/tag inline-flex min-h-11 items-center justify-between gap-2 rounded-full border border-edge/80 bg-panel/70 px-3.5 text-sm font-medium text-muted transition-colors',
+          'hover:border-accent/50 hover:text-ink',
+          'aria-pressed:border-accent/70 aria-pressed:bg-accent/15 aria-pressed:text-accent',
+          layout === 'sidebar' &&
+            'lg:min-h-10 lg:rounded-xl lg:border-transparent lg:bg-transparent lg:px-3 lg:aria-pressed:border-accent/40',
+        ]}
+      >
+        <span>{tag.label}</span>
+        {tag.count !== undefined && (
+          <span class="text-xs text-muted/80 tabular-nums group-aria-pressed/tag:text-accent/80">
+            {format(tag.count)}
+          </span>
+        )}
+      </button>
+    ))
+  }
+</div>

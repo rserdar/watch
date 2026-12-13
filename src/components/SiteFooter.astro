@@ -1,0 +1,15 @@
+---
+interface Props {
+  class?: string;
+}
+
+const { class: className } = Astro.props;
+---
+
+<footer class:list={['wrap pb-safe pt-8 text-[0.72rem] text-muted', className]}>
+  <p class="max-w-prose">
+    Aktif listedeki tüm temalar gerçek WebP görselleri ve doğrudan Google Play bağlantılarıyla
+    gösterilir; kaldırılan veya görselsiz kayıtlar “Adaya veda edenler” sekmesinde arşivlenir.
+  </p>
+  <p class="mt-2">Saat Tema Galerisi · Özel çalışma kopyası · Takeout’tan aktarıldı</p>
+</footer>

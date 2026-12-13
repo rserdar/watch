@@ -1,0 +1,79 @@
+---
+import { Icon } from 'astro-icon/components';
+import { VIEWS, type ViewId } from '../lib/faces';
+
+interface Props {
+  /** Derleme anında bilinen görünüm sayıları (Favoriler istemcide hesaplanır). */
+  counts: Partial<Record<ViewId, number>>;
+}
+
+const { counts } = Astro.props;
+const format = new Intl.NumberFormat('tr-TR').format;
+---
+
+<div
+  class="bleed sticky top-0 z-20 border-b border-edge/60 bg-canvas/80 pt-safe pb-2 backdrop-blur-lg lg:mx-0 lg:px-0 lg:pt-4"
+>
+  <div class="flex gap-2">
+    <search class="relative min-w-0 flex-1">
+      <label class="sr-only" for="search">Tema ara</label>
+      <Icon
+        name="lucide:search"
+        aria-hidden="true"
+        class="pointer-events-none absolute top-1/2 left-3.5 size-5 -translate-y-1/2 text-muted"
+      />
+      <input
+        id="search"
+        type="search"
+        inputmode="search"
+        enterkeyhint="search"
+        placeholder="Tema veya marka ara…"
+        autocomplete="off"
+        spellcheck="false"
+        class="peer min-h-11 w-full rounded-xl border border-edge bg-field py-2.5 pr-3 pl-11 text-base text-ink placeholder:text-muted focus:border-accent/60 sm:text-[0.95rem] lg:pr-10"
+      />
+      <kbd
+        class="pointer-events-none absolute top-1/2 right-3 hidden -translate-y-1/2 rounded border border-edge px-1.5 text-xs text-muted peer-focus:opacity-0 pointer-fine:lg:block"
+        aria-hidden="true">/</kbd
+      >
+    </search>
+
+    <button
+      type="button"
+      id="filter-open"
+      aria-haspopup="dialog"
+      aria-controls="filter-sheet"
+      class="relative grid size-11 shrink-0 place-items-center rounded-xl border border-edge bg-field text-ink transition-colors hover:border-accent/60 lg:hidden"
+    >
+      <Icon name="lucide:sliders-horizontal" aria-hidden="true" class="size-5" />
+      <span class="sr-only">Etiket filtreleri</span>
+      <span
+        id="filter-badge"
+        hidden
+        class="absolute -top-1.5 -right-1.5 grid min-w-5 place-items-center rounded-full bg-accent px-1 text-[0.68rem] font-bold text-accent-ink tabular-nums"
+      ></span>
+    </button>
+  </div>
+
+  <div
+    role="group"
+    aria-label="Görünüm"
+    class="bleed mt-2 flex snap-x scroll-px-4 gap-1.5 overflow-x-auto scrollbar-none sm:scroll-px-6 lg:mx-0 lg:flex-wrap lg:overflow-visible lg:px-0"
+  >
+    {
+      VIEWS.map((view, index) => (
+        <button
+          type="button"
+          data-filter={view.id}
+          aria-pressed={index === 0 ? 'true' : 'false'}
+          class="inline-flex min-h-10 shrink-0 snap-start items-center gap-1.5 rounded-full border border-edge px-3.5 text-[0.8rem] font-semibold whitespace-nowrap text-ink transition-colors hover:border-accent/60 aria-pressed:border-accent aria-pressed:bg-accent aria-pressed:text-accent-ink"
+        >
+          {view.label}
+          {counts[view.id] !== undefined && (
+            <span class="text-[0.7rem] font-medium tabular-nums opacity-70">{format(counts[view.id]!)}</span>
+          )}
+        </button>
+      ))
+    }
+  </div>
+</div>

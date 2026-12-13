@@ -12,6 +12,8 @@ const githubDefault =
 // https://docs.astro.build/en/reference/configuration-reference/
 export default defineConfig({
   output: 'static',
+  // Kart/önceki-sonraki bağlantıları üzerine gelinince ya da dokunulunca önceden yüklenir.
+  prefetch: { prefetchAll: false, defaultStrategy: 'hover' },
   base: process.env.SITE_BASE ?? githubDefault,
   vite: {
     plugins: [tailwindcss()],

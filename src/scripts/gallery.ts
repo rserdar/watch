@@ -1,331 +1,283 @@
-interface FaceRecord {
-  key: string;
-  title: string;
-  confidence: 'strong' | 'candidate' | 'app';
-  linkType: 'verified' | 'direct' | 'search';
-  url: string;
-  thumb?: string;
-  status?: number;
-  reason?: string;
-  search?: string;
-}
+import { normalize } from '../lib/text';
+import { withBase } from '../lib/url';
+import { FAVORITES_CHANGE, initFavorites, readFavorites } from './favorites';
+import { GALLERY_URL_KEY } from './gallery-state';
 
-interface GalleryDataset {
-  faces: FaceRecord[];
-  archived?: FaceRecord[];
-  meta: {
-    total: number;
-    strong: number;
-    candidates: number;
-    apps?: number;
-    direct: number;
-  };
-}
+/**
+ * Kartların hepsi sunucuda (Astro) üretilir; bu betik yalnızca filtreler,
+ * sıralar ve sayfalar. Durum URL'de tutulur: ?g=apps&e=Analog,Pil&q=…&s=name
+ */
 
-type FilterView =
-  | 'strong'
-  | 'apps'
-  | 'all'
-  | 'direct'
-  | 'favorites'
-  | 'archived';
+type View = 'strong' | 'apps' | 'all' | 'direct' | 'favorites' | 'archived';
+const VIEWS: readonly View[] = ['strong', 'apps', 'all', 'direct', 'favorites', 'archived'];
+const DEFAULT_VIEW: View = 'strong';
 
-const dataEl = document.getElementById('gallery-data');
-if (dataEl?.textContent) {
-  const dataset = JSON.parse(dataEl.textContent) as GalleryDataset;
-  const { faces, meta } = dataset;
-  const archived = dataset.archived ?? [];
-  const byKey = new Map([...faces, ...archived].map((f) => [f.key, f]));
-  const locale = new Intl.Collator('tr', { sensitivity: 'base', numeric: true });
-  const numberFormat = new Intl.NumberFormat('tr-TR');
+const grid = document.getElementById('grid');
+if (grid) initGallery(grid);
 
-  const $ = <T extends HTMLElement = HTMLElement>(id: string) =>
+function initGallery(grid: HTMLElement): void {
+  const byId = <T extends HTMLElement = HTMLElement>(id: string) =>
     document.getElementById(id) as T;
 
-  const grid = $('grid');
-  const dlg = $<HTMLDialogElement>('detail');
-  const search = $<HTMLInputElement>('search');
-  const more = $<HTMLButtonElement>('more');
-  const sort = $<HTMLSelectElement>('sort');
-  const cardTemplate = $<HTMLTemplateElement>('card-template');
-  const detailFavorite = $<HTMLButtonElement>('detail-favorite');
-  const detailFavoriteLabel = $('detail-favorite-label');
+  const search = byId<HTMLInputElement>('search');
+  const sort = byId<HTMLSelectElement>('sort');
+  const more = byId<HTMLButtonElement>('more');
+  const count = byId('count');
+  const empty = byId('empty');
+  const emptyText = byId('empty-text');
+  const sheet = byId<HTMLDialogElement>('filter-sheet');
+  const sheetApply = byId<HTMLButtonElement>('filter-apply');
+  const filterBadge = byId('filter-badge');
+  const developerFilter = byId('developer-filter');
+  const viewButtons = [...document.querySelectorAll<HTMLButtonElement>('[data-filter]')];
+  const tagButtons = [...document.querySelectorAll<HTMLButtonElement>('[data-tag]')];
 
-  const storageKey = 'saat-tema-galerisi:favoriler:v1';
-  const step = 24;
-  const baseUrl = import.meta.env.BASE_URL.endsWith('/')
-    ? import.meta.env.BASE_URL
-    : `${import.meta.env.BASE_URL}/`;
+  const step = Number(byId('main').dataset.pageSize) || 24;
+  const format = new Intl.NumberFormat('tr-TR').format;
+  const collator = new Intl.Collator('tr', { sensitivity: 'base', numeric: true });
 
+  const cards = [...grid.querySelectorAll<HTMLElement>('[data-face]')];
+  const recentOrder = cards.toSorted((a, b) => Number(a.dataset.order) - Number(b.dataset.order));
+  let nameOrder: HTMLElement[] | null = null;
+
+  // ---- Durum ----------------------------------------------------------------
+  const params = new URLSearchParams(location.search);
+  const state = {
+    view: VIEWS.includes(params.get('g') as View) ? (params.get('g') as View) : DEFAULT_VIEW,
+    tags: new Set((params.get('e') ?? '').split(',').filter(Boolean)),
+    query: params.get('q') ?? '',
+    sort: params.get('s') === 'name' ? 'name' : 'recent',
+    developer: params.get('d') ?? '',
+  };
+  const developerName =
+    cards.find((card) => card.dataset.developer === state.developer)?.dataset.developerName ?? '';
   let limit = step;
-  let view: FilterView = 'strong';
-  let selected: FaceRecord | null = null;
-  let triggerKey: string | null = null;
-  let titleFilter = '';
+  let appliedSort = 'recent';
 
-  function normalize(value: string): string {
-    return value
-      .toLocaleLowerCase('tr')
-      .normalize('NFD')
-      .replace(/\p{M}/gu, '')
-      .replace(/ı/g, 'i');
-  }
+  search.value = state.query;
+  sort.value = state.sort;
 
-  for (const f of faces) {
-    f.search = normalize(f.title);
+  // ---- Açıklama araması: ilk aramada tembel yüklenir ----------------------
+  let descriptions: Record<string, string> = {};
+  let indexRequest: Promise<void> | null = null;
+  function loadSearchIndex(): void {
+    indexRequest ??= fetch(withBase('arama.json'))
+      .then((response) => (response.ok ? response.json() : {}))
+      .then((data: Record<string, string>) => {
+        descriptions = data;
+        if (state.query) render();
+      })
+      .catch(() => {});
   }
-  for (const f of archived) {
-    f.search = normalize(f.title);
-  }
+  if (state.query) loadSearchIndex();
 
-  let favorites: Set<string>;
-  try {
-    const saved = JSON.parse(localStorage.getItem(storageKey) || '[]');
-    favorites = new Set(
-      Array.isArray(saved) ? saved.filter((key) => byKey.has(key)) : []
-    );
-  } catch {
-    favorites = new Set();
-  }
-
-  function safeStore(): void {
-    try {
-      localStorage.setItem(storageKey, JSON.stringify([...favorites]));
-    } catch {
-      // Ignore storage quota/privacy restrictions
+  // ---- Filtre ---------------------------------------------------------------
+  function inView(card: HTMLElement, favorites: Set<string>): boolean {
+    const { kind, direct, key } = card.dataset;
+    if (state.view === 'archived') return kind === 'archived';
+    if (state.view === 'favorites') return favorites.has(key ?? '');
+    if (kind === 'archived') return false;
+    switch (state.view) {
+      case 'strong':
+        return kind === 'strong';
+      case 'apps':
+        return kind === 'app';
+      case 'direct':
+        return direct === '1';
+      default:
+        return true;
     }
   }
 
-  function drawDial(parent: HTMLElement): void {
-    parent.setAttribute('aria-hidden', 'true');
-    const names = [
-      'ring',
-      'tick top',
-      'tick right',
-      'tick bottom',
-      'tick left',
-      'hand hour',
-      'hand minute',
-      'pivot',
-    ];
-    const shell = document.createElement('span');
-    shell.className = 'dial';
-    for (const name of names) {
-      const mark = document.createElement('span');
-      mark.className = name;
-      shell.append(mark);
-    }
-    const caption = document.createElement('span');
-    caption.className = 'preview-caption';
-    caption.textContent = 'Görsel yok';
-    parent.replaceChildren(shell, caption);
+  function hasTags(card: HTMLElement): boolean {
+    if (state.tags.size === 0) return true;
+    const tags = card.dataset.tags ? card.dataset.tags.split('|') : [];
+    if (state.tags.has('untagged')) return tags.length === 0;
+    return [...state.tags].every((tag) => tags.includes(tag));
   }
 
-  function renderPreview(
-    parent: HTMLElement,
-    face: FaceRecord,
-    eager = false
-  ): void {
-    if (face.thumb) {
-      parent.removeAttribute('aria-hidden');
-      const img = document.createElement('img');
-      img.src = `${baseUrl}${face.thumb}`;
-      img.alt = face.title;
-      img.loading = eager ? 'eager' : 'lazy';
-      img.decoding = 'async';
-      img.className =
-        'h-[78%] w-[78%] rounded-2xl object-contain drop-shadow-[0_6px_14px_rgba(0,0,0,0.45)]';
-      parent.replaceChildren(img);
-      return;
-    }
-    drawDial(parent);
+  function matchesQuery(card: HTMLElement, terms: string[]): boolean {
+    if (terms.length === 0) return true;
+    const text = `${card.dataset.title} ${descriptions[card.dataset.id ?? ''] ?? ''}`;
+    return terms.every((term) => text.includes(term));
   }
 
-  function chooseColor(face: FaceRecord): string {
-    let sum = 0;
-    for (const char of face.key) {
-      sum = (sum + (char.codePointAt(0) ?? 0) * 17) % 5;
-    }
-    return String(sum);
-  }
-
-  function label(face: FaceRecord): string {
-    if (face.status === 404) return 'Adaya veda (404)';
-    if (face.reason === 'no-image') return 'Adaya veda (Görselsiz)';
-    if (face.confidence === 'app') return 'Wear OS Uygulaması';
-    if (face.confidence === 'candidate') return 'İncelenecek';
-    return face.linkType === 'verified'
-      ? 'Play sayfası bulundu'
-      : face.linkType === 'direct'
-        ? 'Paket kimliği var'
-        : 'Adla bulundu';
-  }
-
-  function setStar(button: HTMLElement, face: FaceRecord): void {
-    const saved = favorites.has(face.key);
-    button.setAttribute('aria-pressed', String(saved));
-    if (button === detailFavorite) {
-      detailFavoriteLabel.textContent = saved ? 'Favoride' : 'Favorile';
-    }
-    button.setAttribute(
-      'aria-label',
-      saved
-        ? `${face.title}: favorilerden çıkar`
-        : `${face.title}: favoriye ekle`
-    );
-  }
-
-  function toggle(face: FaceRecord): void {
-    if (!favorites.delete(face.key)) favorites.add(face.key);
-    safeStore();
-    if (view === 'favorites') {
-      render();
-    } else {
-      const cardEl = [...grid.children].find(
-        (x) => (x as HTMLElement).dataset.key === face.key
-      );
-      const starBtn = cardEl?.querySelector<HTMLElement>('.star');
-      if (starBtn) setStar(starBtn, face);
-    }
-    if (dlg.open) setStar(detailFavorite, face);
-  }
-
-  function open(face: FaceRecord): void {
-    selected = face;
-    triggerKey = face.key;
-    $('detail-title').textContent = face.title;
-    $('detail-tag').textContent = label(face);
-    const detailDial = $('detail-dial');
-    detailDial.dataset.tone = chooseColor(face);
-    renderPreview(detailDial, face, true);
-
-    $('detail-note').textContent =
-      face.status === 404
-        ? 'Bu tema Google Play’den kaldırılmış (404). Takeout kaydı arşiv olarak saklanıyor.'
-        : face.reason === 'no-image'
-          ? 'Bu kaydın Google Play görseli bulunamadığı için arşive taşındı.'
-          : face.linkType === 'verified'
-          ? 'Bu başlık Google Play’deki uygulama sayfasıyla eşleştirildi.'
-          : face.linkType === 'direct'
-            ? 'Bu bağlantı, Takeout kaydındaki paket kimliğine dayanıyor. Mağaza kaydı kaldırılmış olabilir.'
-            : 'Takeout bu kayıtta paket kimliği vermedi. Google Play aramasından doğru kadranı seç.';
-
-    const link = $<HTMLAnchorElement>('play-link');
-    link.href = face.url;
-    $('play-link-label').textContent =
-      face.linkType !== 'search' ? 'Google Play sayfası' : 'Google Play’de ara';
-    setStar(detailFavorite, face);
-    dlg.showModal();
-  }
-
-  function buildCard(face: FaceRecord): HTMLElement {
-    const node = cardTemplate.content.firstElementChild!.cloneNode(
-      true
-    ) as HTMLElement;
-    node.dataset.key = face.key;
-
-    const preview = node.querySelector<HTMLElement>('.preview')!;
-    preview.dataset.tone = chooseColor(face);
-    renderPreview(preview, face);
-
-    node.querySelector('.tag')!.textContent = label(face);
-    node.querySelector('.card-title')!.textContent = face.title;
-    node
-      .querySelector('.open-card')!
-      .addEventListener('click', () => open(face));
-
-    const star = node.querySelector<HTMLElement>('.star')!;
-    setStar(star, face);
-    star.addEventListener('click', () => toggle(face));
-    return node;
-  }
-
+  // ---- Çizim ----------------------------------------------------------------
   function render(): void {
-    const terms = titleFilter ? titleFilter.split(/\s+/) : [];
-    const source = view === 'archived' ? archived : faces;
-    let chosen = source.filter(
-      (f) =>
-        (view === 'archived' ||
-          view === 'all' ||
-          (view === 'strong' && f.confidence === 'strong') ||
-          (view === 'apps' && f.confidence === 'app') ||
-          (view === 'direct' && f.linkType !== 'search') ||
-          (view === 'favorites' && favorites.has(f.key))) &&
-        terms.every((q) => f.search?.includes(q))
-    );
-
-    if (sort.value === 'name') {
-      chosen = chosen.toSorted((a, b) => locale.compare(a.title, b.title));
+    if (appliedSort !== state.sort) {
+      nameOrder ??= recentOrder.toSorted((a, b) =>
+        collator.compare(a.dataset.name ?? '', b.dataset.name ?? '')
+      );
+      grid.append(...(state.sort === 'name' ? nameOrder : recentOrder));
+      appliedSort = state.sort;
     }
 
-    const shown = chosen.slice(0, limit);
-    grid.replaceChildren(...shown.map(buildCard));
+    const favorites = readFavorites();
+    const normalized = normalize(state.query.trim());
+    const terms = normalized ? normalized.split(/\s+/) : [];
+    let matched = 0;
 
-    $('count').textContent =
-      `${numberFormat.format(chosen.length)} sonuç` +
-      (shown.length < chosen.length
-        ? ` · ${shown.length} gösteriliyor`
-        : '');
+    for (const card of grid.children as HTMLCollectionOf<HTMLElement>) {
+      const ok =
+        inView(card, favorites) &&
+        (!state.developer || card.dataset.developer === state.developer) &&
+        hasTags(card) &&
+        matchesQuery(card, terms);
+      if (ok) matched++;
+      card.hidden = !ok || matched > limit;
+    }
 
-    $('empty').hidden = chosen.length !== 0;
-    $('empty-text').textContent =
-      view === 'favorites' && !favorites.size
+    const shown = Math.min(matched, limit);
+    count.textContent =
+      `${format(matched)} sonuç` + (shown < matched ? ` · ${format(shown)} gösteriliyor` : '');
+    sheetApply.textContent = matched ? `${format(matched)} sonucu göster` : 'Sonuç yok';
+    more.hidden = matched <= limit;
+    empty.hidden = matched !== 0;
+    emptyText.textContent =
+      state.view === 'favorites' && favorites.size === 0
         ? 'Bir karttaki yıldızı seçerek favorilerine ekleyebilirsin.'
-        : 'Daha kısa bir ad yazmayı veya Tümü filtresini seçmeyi dene.';
+        : 'Daha kısa bir ad yazmayı, etiketleri temizlemeyi veya Tümü görünümünü dene.';
 
-    more.hidden = shown.length >= chosen.length;
+    syncControls();
+    writeUrl();
   }
 
-  $('total').textContent = numberFormat.format(meta.total);
-  $('direct-total').textContent = numberFormat.format(meta.direct);
+  function syncControls(): void {
+    for (const button of viewButtons) {
+      button.setAttribute('aria-pressed', String(button.dataset.filter === state.view));
+    }
+    for (const button of tagButtons) {
+      const id = button.dataset.tag ?? 'all';
+      const pressed = id === 'all' ? state.tags.size === 0 : state.tags.has(id);
+      button.setAttribute('aria-pressed', String(pressed));
+    }
+    developerFilter.hidden = !state.developer;
+    byId('developer-filter-name').textContent = developerName || state.developer;
+    filterBadge.hidden = state.tags.size === 0;
+    filterBadge.textContent = String(state.tags.size);
+  }
 
-  const tabs = [...document.querySelectorAll<HTMLButtonElement>('[data-filter]')];
-  tabs.forEach((tab) =>
-    tab.addEventListener('click', () => {
-      view = (tab.dataset.filter as FilterView) ?? 'strong';
-      limit = step;
-      tabs.forEach((t) => t.setAttribute('aria-pressed', String(t === tab)));
-      render();
-    })
-  );
+  function writeUrl(): void {
+    const next = new URLSearchParams();
+    if (state.view !== DEFAULT_VIEW) next.set('g', state.view);
+    if (state.tags.size) next.set('e', [...state.tags].join(','));
+    if (state.query.trim()) next.set('q', state.query.trim());
+    if (state.sort !== 'recent') next.set('s', state.sort);
+    if (state.developer) next.set('d', state.developer);
+    const query = next.toString();
+    const url = `${location.pathname}${query ? `?${query}` : ''}`;
+    if (url !== `${location.pathname}${location.search}`) history.replaceState(history.state, '', url);
+    try {
+      sessionStorage.setItem(GALLERY_URL_KEY, location.href);
+    } catch {
+      // yok say
+    }
+  }
 
-  search.addEventListener('input', () => {
-    titleFilter = normalize(search.value.trim());
+  function reset(): void {
     limit = step;
     render();
+  }
+
+  // ---- Olaylar --------------------------------------------------------------
+  for (const button of viewButtons) {
+    button.addEventListener('click', () => {
+      state.view = (button.dataset.filter as View) ?? DEFAULT_VIEW;
+      button.scrollIntoView({ block: 'nearest', inline: 'nearest', behavior: 'smooth' });
+      reset();
+    });
+  }
+
+  for (const button of tagButtons) {
+    button.addEventListener('click', () => {
+      const id = button.dataset.tag ?? 'all';
+      if (id === 'all') {
+        state.tags.clear();
+      } else if (id === 'untagged') {
+        const had = state.tags.has('untagged');
+        state.tags.clear();
+        if (!had) state.tags.add('untagged');
+      } else {
+        state.tags.delete('untagged');
+        if (!state.tags.delete(id)) state.tags.add(id);
+      }
+      reset();
+    });
+  }
+
+  byId('developer-filter-clear').addEventListener('click', () => {
+    state.developer = '';
+    reset();
+  });
+
+  document.querySelector('[data-tag-clear]')?.addEventListener('click', () => {
+    state.tags.clear();
+    reset();
+  });
+
+  search.addEventListener('focus', loadSearchIndex, { once: true });
+  search.addEventListener('input', () => {
+    state.query = search.value;
+    loadSearchIndex();
+    reset();
   });
 
   sort.addEventListener('change', () => {
-    limit = step;
-    render();
+    state.sort = sort.value === 'name' ? 'name' : 'recent';
+    reset();
   });
 
-  more.addEventListener('click', () => {
-    const next = grid.children.length;
+  // "/" ile aramaya odaklan (masaüstü).
+  document.addEventListener('keydown', (event) => {
+    const target = event.target as HTMLElement;
+    if (event.key !== '/' || event.metaKey || event.ctrlKey || event.altKey) return;
+    if (target.closest('input, textarea, select, [contenteditable="true"]')) return;
+    event.preventDefault();
+    search.focus();
+  });
+
+  byId('filter-open').addEventListener('click', () => sheet.showModal());
+  sheet.addEventListener('click', (event) => {
+    if (event.target === sheet) sheet.close();
+  });
+
+  // Sonraki sayfa: düğme + kaydırırken otomatik (sonsuz kaydırma).
+  function showMore(focus: boolean): void {
+    const firstNew = limit;
     limit += step;
     render();
-    (grid.children[next] as HTMLElement | undefined)
-      ?.querySelector<HTMLElement>('.open-card')
-      ?.focus({ preventScroll: true });
+    if (focus) {
+      const visible = [...grid.children].filter((card) => !(card as HTMLElement).hidden);
+      (visible[firstNew] as HTMLElement | undefined)
+        ?.querySelector<HTMLElement>('a')
+        ?.focus({ preventScroll: true });
+    }
+  }
+  more.addEventListener('click', () => showMore(true));
+
+  if ('IntersectionObserver' in window) {
+    new IntersectionObserver(
+      (entries) => {
+        if (entries.some((entry) => entry.isIntersecting) && !more.hidden) showMore(false);
+      },
+      { rootMargin: '0px 0px 600px 0px' }
+    ).observe(byId('more-zone'));
+  }
+
+  // Kart → detay geçişinde yalnızca tıklanan görsel morph olsun.
+  grid.addEventListener('click', (event) => {
+    const link = (event.target as Element).closest('a');
+    const thumb = link?.querySelector<HTMLElement>('[data-thumb]');
+    if (!thumb) return;
+    for (const other of grid.querySelectorAll<HTMLElement>('[data-thumb]')) {
+      other.style.viewTransitionName = '';
+    }
+    thumb.style.viewTransitionName = 'face-thumb';
   });
 
-  $('close-detail').addEventListener('click', () => dlg.close());
-  dlg.addEventListener('click', (e) => {
-    if (e.target === dlg) dlg.close();
-  });
-  dlg.addEventListener('close', () => {
-    selected = null;
-    const opener = [...grid.children].find(
-      (x) => (x as HTMLElement).dataset.key === triggerKey
-    ) as HTMLElement | undefined;
-    (
-      opener?.querySelector<HTMLElement>('.open-card') ||
-      tabs.find((tab) => tab.dataset.filter === view)
-    )?.focus();
-  });
-
-  detailFavorite.addEventListener('click', () => {
-    if (selected) toggle(selected);
+  initFavorites();
+  document.addEventListener(FAVORITES_CHANGE, () => {
+    if (state.view === 'favorites') render();
   });
 
   render();

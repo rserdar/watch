@@ -1,0 +1,47 @@
+---
+import type { HTMLAttributes } from 'astro/types';
+import type { FaceData } from '../lib/faces';
+import { toneOf } from '../lib/faces';
+import { withBase } from '../lib/url';
+
+interface Props extends HTMLAttributes<'div'> {
+  face: FaceData;
+  size?: 'card' | 'detail';
+  /** Ekranın ilk görünen kısmındaki görseller için. */
+  priority?: boolean;
+}
+
+const { face, size = 'card', priority = false, class: className, ...rest } = Astro.props;
+const marks = ['ring', 'tick top', 'tick right', 'tick bottom', 'tick left', 'hand hour', 'hand minute', 'pivot'];
+---
+
+<div
+  class:list={['preview', { 'dial-lg': size === 'detail' }, className]}
+  data-tone={toneOf(face.key)}
+  {...rest}
+>
+  {
+    face.thumb ? (
+      <img
+        src={withBase(face.thumb)}
+        alt={size === 'detail' ? face.title : ''}
+        width="256"
+        height="256"
+        loading={priority ? 'eager' : 'lazy'}
+        fetchpriority={priority ? 'high' : undefined}
+        decoding="async"
+        class:list={[
+          'aspect-square rounded-2xl object-contain drop-shadow-[0_6px_14px_rgba(0,0,0,0.45)]',
+          size === 'detail' ? 'w-[min(78%,20rem)]' : 'w-[78%]',
+        ]}
+      />
+    ) : (
+      <Fragment>
+        <span class="dial" aria-hidden="true">
+          {marks.map((mark) => <span class={mark} />)}
+        </span>
+        <span class="preview-caption">Görsel yok</span>
+      </Fragment>
+    )
+  }
+</div>
