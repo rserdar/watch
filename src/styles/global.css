@@ -46,6 +46,23 @@
   }
 }
 
+/* Masaüstünde yapışkan araç çubuğunun zeminini ve alt çizgisini sağda ekran kenarına,
+   solda sütun boşluğu kadar uzatır; böylece sağ üstteki ışıma üzerinde sert bir kutu
+   kenarı oluşmaz. border-image dış taşması kaydırma alanına sayılmaz, yatay kaydırma çıkmaz. */
+@utility bar-bleed {
+  border-image: linear-gradient(
+      to top,
+      color-mix(in oklab, var(--color-edge) 60%, transparent) 1px,
+      color-mix(in oklab, var(--color-canvas) 80%, transparent) 1px
+    )
+    fill 0 / 0 / 0 100vmax 0 2rem;
+}
+
+/* Sabit marka çubuğunun hemen altına yapışan öğeler için. */
+@utility top-below-header {
+  top: calc(var(--header-h) + env(safe-area-inset-top));
+}
+
 /* Çentikli cihazlar için güvenli alan boşlukları. */
 @utility pt-safe {
   padding-top: max(0.75rem, env(safe-area-inset-top));
@@ -57,6 +74,9 @@
 
 @layer base {
   :root {
+    /* Üst marka çubuğu ve mobil alt sekme çubuğu yükseklikleri. */
+    --header-h: 3.5rem;
+    --nav-h: 3.75rem;
     color-scheme: dark;
     -webkit-tap-highlight-color: transparent;
   }

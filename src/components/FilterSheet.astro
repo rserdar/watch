@@ -1,12 +1,15 @@
 ---
 import { Icon } from 'astro-icon/components';
 import TagFilters from './TagFilters.astro';
+import ViewChips from './ViewChips.astro';
+import type { ViewId } from '../lib/faces';
 
 interface Props {
   tags: { id: string; label: string; count: number }[];
+  counts: Partial<Record<ViewId, number>>;
 }
 
-const { tags } = Astro.props;
+const { tags, counts } = Astro.props;
 ---
 
 <!--
@@ -28,7 +31,7 @@ const { tags } = Astro.props;
   <form method="dialog" class="flex max-h-[inherit] flex-col">
     <div class="mx-auto mt-2.5 h-1.5 w-10 shrink-0 rounded-full bg-edge sm:hidden" aria-hidden="true"></div>
     <header class="flex shrink-0 items-center justify-between gap-3 px-5 pt-3 pb-2">
-      <h2 id="filter-sheet-title" class="text-lg font-semibold">Etiketler</h2>
+      <h2 id="filter-sheet-title" class="text-lg font-semibold">Filtreler</h2>
       <button
         value="close"
         class="grid size-11 place-items-center rounded-full border border-edge text-ink hover:border-accent/60"
@@ -39,6 +42,9 @@ const { tags } = Astro.props;
     </header>
 
     <div class="min-h-0 overflow-y-auto overscroll-contain px-5 py-2">
+      <h3 class="mb-2 text-xs font-bold tracking-[0.16em] text-muted uppercase">Görünüm</h3>
+      <ViewChips counts={counts} class="mb-5 flex-wrap" />
+      <h3 class="mb-2 text-xs font-bold tracking-[0.16em] text-muted uppercase">Etiketler</h3>
       <p class="mb-3 text-sm text-muted">Birden fazla etiket seçersen hepsini taşıyan temalar gösterilir.</p>
       <TagFilters tags={tags} layout="sheet" />
     </div>

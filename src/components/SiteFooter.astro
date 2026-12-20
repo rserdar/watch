@@ -1,4 +1,7 @@
 ---
+import BrandMark from './BrandMark.astro';
+import Signature from './Signature.astro';
+
 interface Props {
   class?: string;
 }
@@ -6,10 +9,18 @@ interface Props {
 const { class: className } = Astro.props;
 ---
 
-<footer class:list={['wrap pb-safe pt-8 text-[0.72rem] text-muted', className]}>
-  <p class="max-w-prose">
-    Aktif listedeki tüm temalar gerçek WebP görselleri ve doğrudan Google Play bağlantılarıyla
-    gösterilir; kaldırılan veya görselsiz kayıtlar “Adaya veda edenler” sekmesinde arşivlenir.
-  </p>
-  <p class="mt-2">Saat Tema Galerisi · Özel çalışma kopyası · Takeout’tan aktarıldı</p>
+<!-- Masaüstünde tek yatay satır: marka | açıklama. Mobilde alt alta.
+     İmza masaüstünde üst barda olduğu için burada yalnızca mobilde görünür. -->
+<footer class:list={['wrap pb-safe mt-8 text-[0.72rem] text-muted', className]}>
+  <div class="flex flex-col gap-3 border-t border-edge/60 py-5 md:flex-row md:items-center md:gap-6">
+    <p class="flex shrink-0 items-center gap-2 font-display text-[0.95rem] font-medium tracking-[-0.03em] text-ink">
+      <BrandMark class="size-5 shrink-0 text-accent" />
+      <span>Saat Tema <em class="font-normal text-accent">Galerisi</em></span>
+    </p>
+    <p class="min-w-0 flex-1 leading-relaxed md:border-l md:border-edge/60 md:pl-6">
+      Aktif listedeki tüm temalar gerçek WebP görselleri ve doğrudan Google Play bağlantılarıyla
+      gösterilir; kaldırılan veya görselsiz kayıtlar “Adaya veda edenler” sekmesinde arşivlenir.
+    </p>
+    <Signature class="flex sm:hidden" />
+  </div>
 </footer>

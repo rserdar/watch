@@ -1,0 +1,18 @@
+---
+import BrandMark from './BrandMark.astro';
+import Signature from './Signature.astro';
+import { withBase } from '../lib/url';
+---
+
+<!-- Kompakt, sabit marka çubuğu. Yüksekliği global.css'teki --header-h ile eşleşir. -->
+<header class="sticky top-0 z-30 border-b border-edge/60 bg-canvas/85 pt-[env(safe-area-inset-top)] backdrop-blur-lg">
+  <div class="wrap flex h-(--header-h) items-center gap-3">
+    <a href={withBase()} class="flex min-w-0 items-center gap-2.5 rounded-lg" aria-label="Saat Tema Galerisi, ana sayfa">
+      <BrandMark class="size-8 shrink-0 text-accent" />
+      <span class="truncate font-display text-[1.35rem] leading-none font-medium tracking-[-0.045em] sm:text-2xl">
+        Saat Tema <em class="font-normal text-accent">Galerisi</em>
+      </span>
+    </a>
+    <Signature class="ml-auto hidden shrink-0 sm:flex" />
+  </div>
+</header>

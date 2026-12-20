@@ -1,7 +1,8 @@
 ---
 import { getCollection } from 'astro:content';
 import Layout from '../layouts/Layout.astro';
-import Hero from '../components/Hero.astro';
+import SiteHeader from '../components/SiteHeader.astro';
+import BottomNav from '../components/BottomNav.astro';
 import GalleryToolbar from '../components/GalleryToolbar.astro';
 import TagFilters from '../components/TagFilters.astro';
 import FilterSheet from '../components/FilterSheet.astro';
@@ -28,6 +29,13 @@ const tags = [
 ];
 
 // Varsayılan görünüm (Temalar) ve ilk sayfa sunucuda hazır gelir; JS sadece filtreler.
+const counts = {
+  strong: strong.length,
+  apps: apps.length,
+  all: faces.length,
+  direct: direct.length,
+  archived: archive.length,
+};
 const cards = [...faces, ...archive];
 const initiallyVisible = new Set(strong.slice(0, PAGE_SIZE).map((face) => face.id));
 ---
@@ -41,11 +49,11 @@ const initiallyVisible = new Set(strong.slice(0, PAGE_SIZE).map((face) => face.i
     </style>
   </noscript>
 
-  <Hero total={faces.length} direct={direct.length} apps={apps.length} archived={archive.length} />
+  <SiteHeader />
 
   <div class="wrap lg:grid lg:grid-cols-[14rem_minmax(0,1fr)] lg:gap-8 xl:grid-cols-[16rem_minmax(0,1fr)]">
     <aside
-      class="hidden lg:sticky lg:top-4 lg:block lg:max-h-[calc(100dvh-2rem)] lg:self-start lg:overflow-y-auto lg:pt-4 lg:scrollbar-none"
+      class="hidden lg:sticky lg:top-[calc(var(--header-h)+1rem)] lg:block lg:max-h-[calc(100dvh-var(--header-h)-2rem)] lg:self-start lg:overflow-y-auto lg:pt-4 lg:scrollbar-none"
       aria-labelledby="tags-heading"
     >
       <h2 id="tags-heading" class="mb-2 px-3 text-xs font-bold tracking-[0.16em] text-muted uppercase">Etiketler</h2>
@@ -53,15 +61,7 @@ const initiallyVisible = new Set(strong.slice(0, PAGE_SIZE).map((face) => face.i
     </aside>
 
     <main id="main" class="min-w-0" data-page-size={PAGE_SIZE}>
-      <GalleryToolbar
-        counts={{
-          strong: strong.length,
-          apps: apps.length,
-          all: faces.length,
-          direct: direct.length,
-          archived: archive.length,
-        }}
-      />
+      <GalleryToolbar counts={counts} />
 
       <div id="developer-filter" hidden class="mt-3 flex items-center gap-2 rounded-xl border border-accent/40 bg-accent/10 py-1.5 pr-1.5 pl-3.5 text-sm">
         <span class="min-w-0 flex-1 truncate">
@@ -134,7 +134,8 @@ const initiallyVisible = new Set(strong.slice(0, PAGE_SIZE).map((face) => face.i
   </div>
 
   <SiteFooter />
-  <FilterSheet tags={tags} />
+  <FilterSheet tags={tags} counts={counts} />
+  <BottomNav />
 
   <script>
     import '../scripts/gallery';

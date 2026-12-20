@@ -1,0 +1,39 @@
+---
+import { Icon } from 'astro-icon/components';
+import type { ViewId } from '../lib/faces';
+
+// Mobilde başparmak erişimli ana görünümler. "Play linkli" filtre sayfasında kalır.
+const items: { id: ViewId; label: string; icon: string }[] = [
+  { id: 'strong', label: 'Temalar', icon: 'lucide:watch' },
+  { id: 'apps', label: 'Uygulamalar', icon: 'lucide:layout-grid' },
+  { id: 'all', label: 'Tümü', icon: 'lucide:library' },
+  { id: 'favorites', label: 'Favoriler', icon: 'lucide:star' },
+  { id: 'archived', label: 'Arşiv', icon: 'lucide:archive' },
+];
+---
+
+<nav
+  aria-label="Görünüm"
+  data-bottom-nav
+  class="fixed inset-x-0 bottom-0 z-30 border-t border-edge/60 bg-canvas/90 pb-[env(safe-area-inset-bottom)] backdrop-blur-lg lg:hidden"
+>
+  <div class="mx-auto grid max-w-lg grid-cols-5">
+    {
+      items.map((item, index) => (
+        <button
+          type="button"
+          data-filter={item.id}
+          aria-pressed={index === 0 ? 'true' : 'false'}
+          class="group flex min-h-(--nav-h) flex-col items-center justify-center gap-0.5 text-[0.65rem] font-semibold text-muted transition-colors aria-pressed:text-accent"
+        >
+          <span class="grid h-7 w-12 place-items-center rounded-full transition-colors group-aria-pressed:bg-accent/15">
+            <Icon name={item.icon} aria-hidden="true" class="size-5" />
+          </span>
+          {item.label}
+        </button>
+      ))
+    }
+  </div>
+</nav>
+<!-- Sabit çubuğun altında içerik kalmasın diye boşluk. -->
+<div class="h-[calc(var(--nav-h)+env(safe-area-inset-bottom))] lg:hidden" aria-hidden="true"></div>

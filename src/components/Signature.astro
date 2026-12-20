@@ -1,0 +1,19 @@
+---
+interface Props {
+  class?: string;
+}
+
+const { class: className } = Astro.props;
+---
+
+<!-- Diğer projelerdeki "Designed by Šarić" imzasıyla aynı tarz; isim başlıktaki
+     "Galerisi" ile aynı serif italik dilde. Boşluk {' '} ile açıkça verilir. -->
+<p lang="en" class:list={['items-baseline text-[0.7rem] text-muted', className]}>
+  Designed by{' '}
+  <a
+    href="https://www.serdaryavuz.com"
+    target="_blank"
+    rel="noopener noreferrer"
+    class="ml-1 rounded font-display text-[0.85rem] text-accent italic underline-offset-4 transition-colors hover:text-ink hover:underline"
+  >Serdar Yavuz</a>
+</p>

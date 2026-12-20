@@ -153,8 +153,10 @@ function initGallery(grid: HTMLElement): void {
     }
     developerFilter.hidden = !state.developer;
     byId('developer-filter-name').textContent = developerName || state.developer;
-    filterBadge.hidden = state.tags.size === 0;
-    filterBadge.textContent = String(state.tags.size);
+    // Mobilde "Play linkli" yalnızca filtre sayfasında seçilebildiği için rozette sayılır.
+    const active = state.tags.size + (state.view === 'direct' ? 1 : 0);
+    filterBadge.hidden = active === 0;
+    filterBadge.textContent = String(active);
   }
 
   function writeUrl(): void {
@@ -183,7 +185,12 @@ function initGallery(grid: HTMLElement): void {
   for (const button of viewButtons) {
     button.addEventListener('click', () => {
       state.view = (button.dataset.filter as View) ?? DEFAULT_VIEW;
-      button.scrollIntoView({ block: 'nearest', inline: 'nearest', behavior: 'smooth' });
+      // Alt sekme çubuğundan geçişte yeni listenin başından başla.
+      if (button.closest('[data-bottom-nav]')) {
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      } else {
+        button.scrollIntoView({ block: 'nearest', inline: 'nearest', behavior: 'smooth' });
+      }
       reset();
     });
   }

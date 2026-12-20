@@ -1,0 +1,32 @@
+---
+import { VIEWS, type ViewId } from '../lib/faces';
+
+interface Props {
+  /** Derleme anında bilinen görünüm sayıları (Favoriler istemcide hesaplanır). */
+  counts: Partial<Record<ViewId, number>>;
+  class?: string;
+}
+
+const { counts, class: className } = Astro.props;
+const format = new Intl.NumberFormat('tr-TR').format;
+---
+
+<!-- Görünüm seçici. Hem masaüstü araç çubuğunda hem mobil filtre sayfasında kullanılır;
+     gallery.ts tüm [data-filter] düğmelerini birlikte günceller. -->
+<div role="group" aria-label="Görünüm" class:list={['flex gap-1.5', className]}>
+  {
+    VIEWS.map((view, index) => (
+      <button
+        type="button"
+        data-filter={view.id}
+        aria-pressed={index === 0 ? 'true' : 'false'}
+        class="inline-flex min-h-10 shrink-0 items-center gap-1.5 rounded-full border border-edge px-3.5 text-[0.8rem] font-semibold whitespace-nowrap text-ink transition-colors hover:border-accent/60 aria-pressed:border-accent aria-pressed:bg-accent aria-pressed:text-accent-ink"
+      >
+        {view.label}
+        {counts[view.id] !== undefined && (
+          <span class="text-[0.7rem] font-medium tabular-nums opacity-70">{format(counts[view.id]!)}</span>
+        )}
+      </button>
+    ))
+  }
+</div>

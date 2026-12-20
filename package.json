@@ -7,9 +7,11 @@
   },
   "scripts": {
     "dev": "astro dev",
+    "dev:public": "DEV_PUBLIC=1 astro dev",
     "build": "astro build",
     "preview": "astro preview",
-    "astro": "astro"
+    "astro": "astro",
+    "preview:cs": "SITE_BASE=/absproxy/4321/ astro build && SITE_BASE=/absproxy/4321/ astro preview --host 127.0.0.1 --port 4321"
   },
   "dependencies": {
     "@iconify-json/lucide": "^1.2.166",

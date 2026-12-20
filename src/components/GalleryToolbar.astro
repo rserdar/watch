@@ -1,6 +1,7 @@
 ---
 import { Icon } from 'astro-icon/components';
-import { VIEWS, type ViewId } from '../lib/faces';
+import type { ViewId } from '../lib/faces';
+import ViewChips from './ViewChips.astro';
 
 interface Props {
   /** Derleme anında bilinen görünüm sayıları (Favoriler istemcide hesaplanır). */
@@ -8,11 +9,10 @@ interface Props {
 }
 
 const { counts } = Astro.props;
-const format = new Intl.NumberFormat('tr-TR').format;
 ---
 
 <div
-  class="bleed sticky top-0 z-20 border-b border-edge/60 bg-canvas/80 pt-safe pb-2 backdrop-blur-lg lg:mx-0 lg:px-0 lg:pt-4"
+  class="bleed top-below-header sticky z-20 border-b border-edge/60 bg-canvas/80 pt-2 pb-2 backdrop-blur-lg lg:mx-0 lg:bar-bleed lg:bg-transparent lg:px-0 lg:pt-4"
 >
   <div class="flex gap-2">
     <search class="relative min-w-0 flex-1">
@@ -46,7 +46,7 @@ const format = new Intl.NumberFormat('tr-TR').format;
       class="relative grid size-11 shrink-0 place-items-center rounded-xl border border-edge bg-field text-ink transition-colors hover:border-accent/60 lg:hidden"
     >
       <Icon name="lucide:sliders-horizontal" aria-hidden="true" class="size-5" />
-      <span class="sr-only">Etiket filtreleri</span>
+      <span class="sr-only">Filtreler</span>
       <span
         id="filter-badge"
         hidden
@@ -55,25 +55,5 @@ const format = new Intl.NumberFormat('tr-TR').format;
     </button>
   </div>
 
-  <div
-    role="group"
-    aria-label="Görünüm"
-    class="bleed mt-2 flex snap-x scroll-px-4 gap-1.5 overflow-x-auto scrollbar-none sm:scroll-px-6 lg:mx-0 lg:flex-wrap lg:overflow-visible lg:px-0"
-  >
-    {
-      VIEWS.map((view, index) => (
-        <button
-          type="button"
-          data-filter={view.id}
-          aria-pressed={index === 0 ? 'true' : 'false'}
-          class="inline-flex min-h-10 shrink-0 snap-start items-center gap-1.5 rounded-full border border-edge px-3.5 text-[0.8rem] font-semibold whitespace-nowrap text-ink transition-colors hover:border-accent/60 aria-pressed:border-accent aria-pressed:bg-accent aria-pressed:text-accent-ink"
-        >
-          {view.label}
-          {counts[view.id] !== undefined && (
-            <span class="text-[0.7rem] font-medium tabular-nums opacity-70">{format(counts[view.id]!)}</span>
-          )}
-        </button>
-      ))
-    }
-  </div>
+  <ViewChips counts={counts} class="mt-2 hidden lg:flex lg:flex-wrap" />
 </div>
