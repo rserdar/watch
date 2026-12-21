@@ -73,122 +73,116 @@ const summary = (data.description ?? note).replace(/\s+/g, ' ').slice(0, 155);
     </div>
   </header>
 
-  <main
-    id="main"
-    class="wrap pb-32 lg:grid lg:grid-cols-[minmax(0,28rem)_minmax(0,1fr)] lg:items-start lg:gap-12 lg:pt-10 lg:pb-16"
-  >
-    <FaceThumb
-      face={data}
-      size="detail"
-      priority
-      data-detail-thumb
-      class="bleed aspect-square [view-transition-name:face-thumb] sm:mx-0 sm:mt-6 sm:aspect-[4/3] sm:rounded-3xl lg:sticky lg:top-24 lg:mt-0 lg:aspect-square"
-    />
+  <main id="main" class="wrap pb-32 lg:pt-10 lg:pb-16">
+    <!-- Yapışkan görsel yalnızca bu grid içinde kalır; aşağıdaki bölümle çakışmaz. -->
+    <div class="lg:grid lg:grid-cols-[minmax(0,28rem)_minmax(0,1fr)] lg:items-start lg:gap-12">
+      <FaceThumb
+        face={data}
+        size="detail"
+        priority
+        data-detail-thumb
+        class="bleed aspect-square [view-transition-name:face-thumb] sm:mx-0 sm:mt-6 sm:aspect-[4/3] sm:rounded-3xl lg:sticky lg:top-24 lg:mt-0 lg:aspect-square"
+      />
 
-    <article class="pt-5 lg:pt-0">
-      <TagList tags={displayTags(data)} class="text-[0.72rem]" />
-      <h1 class="mt-2 font-display text-[clamp(1.75rem,7vw,3rem)] leading-tight font-medium tracking-[-0.03em] wrap-anywhere text-balance">
-        {data.title}
-      </h1>
+      <article class="pt-5 lg:pt-0">
+        <TagList tags={displayTags(data)} class="text-[0.72rem]" />
+        <h1 class="mt-2 font-display text-[clamp(1.75rem,7vw,3rem)] leading-tight font-medium tracking-[-0.03em] wrap-anywhere text-balance">
+          {data.title}
+        </h1>
 
-      {
-        archived && (
-          <p class="mt-4 flex gap-2 rounded-xl border border-amber-300/25 bg-amber-300/10 p-3 text-sm text-amber-100">
-            <Icon name="lucide:archive" aria-hidden="true" class="mt-0.5 size-4 shrink-0" />
-            <span>Bu kayıt arşivde: Google Play sayfası artık açılmayabilir.</span>
-          </p>
-        )
-      }
-
-      <div class="mt-5 hidden gap-2 lg:flex">
-        <a
-          href={data.url}
-          target="_blank"
-          rel="noopener noreferrer"
-          class="inline-flex min-h-12 items-center gap-2 rounded-xl bg-accent px-5 text-sm font-bold text-accent-ink transition-opacity hover:opacity-90"
-        >
-          {playLabel(data)}
-          <Icon name="lucide:external-link" aria-hidden="true" class="size-4" />
-        </a>
-        <FavoriteButton faceKey={data.key} title={data.title} variant="label" />
-      </div>
-
-      <p class="mt-6 max-w-prose text-[0.92rem] leading-relaxed whitespace-pre-line text-muted">{note}</p>
-
-      <dl class="mt-6 grid gap-x-4 gap-y-2 border-t border-edge pt-4 text-sm sm:grid-cols-[auto_1fr]">
         {
-          packageId && (
-            <Fragment>
-              <dt class="text-muted">Paket kimliği</dt>
-              <dd class="font-mono text-xs break-all text-soft sm:text-sm">{packageId}</dd>
-            </Fragment>
+          archived && (
+            <p class="mt-4 flex gap-2 rounded-xl border border-amber-300/25 bg-amber-300/10 p-3 text-sm text-amber-100">
+              <Icon name="lucide:archive" aria-hidden="true" class="mt-0.5 size-4 shrink-0" />
+              <span>Bu kayıt arşivde: Google Play sayfası artık açılmayabilir.</span>
+            </p>
           )
         }
-        {
-          developer && (
-            <Fragment>
-              <dt class="text-muted">{developer.source === 'developer' ? 'Geliştirici' : 'Paket ailesi'}</dt>
-              <dd class="text-soft">
-                {siblings.length > 0 ? (
-                  <a href="#developer-heading" class="font-semibold text-accent underline-offset-4 hover:underline">
-                    {developer.name}
-                  </a>
-                ) : (
-                  developer.name
-                )}
-              </dd>
-            </Fragment>
-          )
-        }
-        <dt class="text-muted">Tür</dt>
-        <dd class="text-soft">{data.confidence === 'app' ? 'Uygulama' : 'Saat teması'}</dd>
-      </dl>
 
-      {
-        (prev || next) && (
-          <nav aria-label="Diğer temalar" class="mt-8 grid grid-cols-2 gap-2">
-            {prev ? (
-              <a
-                href={faceUrl(prev.id)}
-                rel="prev"
-                data-astro-prefetch
-                class="group flex min-h-14 min-w-0 items-center gap-2 rounded-xl border border-edge p-3 text-sm hover:border-accent/60"
-              >
-                <Icon name="lucide:chevron-left" aria-hidden="true" class="size-4 shrink-0 text-muted" />
-                <span class="min-w-0">
-                  <span class="block text-xs text-muted">Önceki</span>
-                  <span class="block truncate font-semibold">{prev.data.title}</span>
-                </span>
-              </a>
-            ) : (
-              <span />
-            )}
-            {next && (
-              <a
-                href={faceUrl(next.id)}
-                rel="next"
-                data-astro-prefetch
-                class="group col-start-2 flex min-h-14 min-w-0 items-center justify-end gap-2 rounded-xl border border-edge p-3 text-end text-sm hover:border-accent/60"
-              >
-                <span class="min-w-0">
-                  <span class="block text-xs text-muted">Sonraki</span>
-                  <span class="block truncate font-semibold">{next.data.title}</span>
-                </span>
-                <Icon name="lucide:chevron-right" aria-hidden="true" class="size-4 shrink-0 text-muted" />
-              </a>
-            )}
-          </nav>
-        )
-      }
-    </article>
-
-    {
-      developer && siblings.length > 0 && (
-        <div class="lg:col-span-2">
-          <DeveloperFaces developer={developer} faces={siblings} />
+        <div class="mt-5 hidden gap-2 lg:flex">
+          <a
+            href={data.url}
+            target="_blank"
+            rel="noopener noreferrer"
+            class="inline-flex min-h-12 items-center gap-2 rounded-xl bg-accent px-5 text-sm font-bold text-accent-ink transition-opacity hover:opacity-90"
+          >
+            {playLabel(data)}
+            <Icon name="lucide:external-link" aria-hidden="true" class="size-4" />
+          </a>
+          <FavoriteButton faceKey={data.key} title={data.title} variant="label" />
         </div>
-      )
-    }
+
+        <p class="mt-6 max-w-prose text-[0.92rem] leading-relaxed whitespace-pre-line text-muted">{note}</p>
+
+        <dl class="mt-6 grid gap-x-4 gap-y-2 border-t border-edge pt-4 text-sm sm:grid-cols-[auto_1fr]">
+          {
+            packageId && (
+              <Fragment>
+                <dt class="text-muted">Paket kimliği</dt>
+                <dd class="font-mono text-xs break-all text-soft sm:text-sm">{packageId}</dd>
+              </Fragment>
+            )
+          }
+          {
+            developer && (
+              <Fragment>
+                <dt class="text-muted">{developer.source === 'developer' ? 'Geliştirici' : 'Paket ailesi'}</dt>
+                <dd class="text-soft">
+                  {siblings.length > 0 ? (
+                    <a href="#developer-heading" class="font-semibold text-accent underline-offset-4 hover:underline">
+                      {developer.name}
+                    </a>
+                  ) : (
+                    developer.name
+                  )}
+                </dd>
+              </Fragment>
+            )
+          }
+          <dt class="text-muted">Tür</dt>
+          <dd class="text-soft">{data.confidence === 'app' ? 'Uygulama' : 'Saat teması'}</dd>
+        </dl>
+
+        {
+          (prev || next) && (
+            <nav aria-label="Diğer temalar" class="mt-8 grid grid-cols-2 gap-2">
+              {prev ? (
+                <a
+                  href={faceUrl(prev.id)}
+                  rel="prev"
+                  data-astro-prefetch
+                  class="group flex min-h-14 min-w-0 items-center gap-2 rounded-xl border border-edge p-3 text-sm hover:border-accent/60"
+                >
+                  <Icon name="lucide:chevron-left" aria-hidden="true" class="size-4 shrink-0 text-muted" />
+                  <span class="min-w-0">
+                    <span class="block text-xs text-muted">Önceki</span>
+                    <span class="block truncate font-semibold">{prev.data.title}</span>
+                  </span>
+                </a>
+              ) : (
+                <span />
+              )}
+              {next && (
+                <a
+                  href={faceUrl(next.id)}
+                  rel="next"
+                  data-astro-prefetch
+                  class="group col-start-2 flex min-h-14 min-w-0 items-center justify-end gap-2 rounded-xl border border-edge p-3 text-end text-sm hover:border-accent/60"
+                >
+                  <span class="min-w-0">
+                    <span class="block text-xs text-muted">Sonraki</span>
+                    <span class="block truncate font-semibold">{next.data.title}</span>
+                  </span>
+                  <Icon name="lucide:chevron-right" aria-hidden="true" class="size-4 shrink-0 text-muted" />
+                </a>
+              )}
+            </nav>
+          )
+        }
+      </article>
+    </div>
+
+    {developer && siblings.length > 0 && <DeveloperFaces developer={developer} faces={siblings} />}
   </main>
 
   <!-- Mobil: başparmak erişiminde sabit eylem çubuğu. -->
